@@ -1,0 +1,40 @@
+name: tests-and-reproduction
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Audit for secrets, e-mails and local paths
+        run: python Chemistry_Methods/scripts/cm_deposit_audit.py . > audit.json || (cat audit.json; exit 1)
+      - name: Test suite (tests that need undistributed inputs are skipped with the reason)
+        run: python -m pytest Chemistry_Methods/tests -q -rs
+      - name: Reproduce the scripted data files
+        run: |
+          python Chemistry_Methods/scripts/cm_workflows.py
+          python Chemistry_Methods/scripts/cm_scoring.py
+          python Chemistry_Methods/scripts/cm_agreement.py kappa
+          python Chemistry_Methods/scripts/cm_agreement.py kappa --fonte consenso
+          python Chemistry_Methods/scripts/cm_aggregate.py
+      - name: The regenerated CSV files must be identical to the deposited ones
+        run: |
+          changed="$(git status --porcelain -- '*.csv')"
+          if [ -n "$changed" ]; then
+            echo "Regenerated CSV files differ from the deposited ones:"
+            echo "$changed"
+            git diff --stat -- '*.csv'
+            exit 1
+          fi
+          echo "All regenerated CSV files are byte-identical to the deposited ones."

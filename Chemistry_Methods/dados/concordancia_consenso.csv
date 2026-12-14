@@ -1,0 +1,7 @@
+﻿metrica;kappa;ci_low;ci_high;n_pares;concord_pct;concord_nr_pct;status;n_boot_validos
+cobertura;1.0000;1.0000;1.0000;10;100.00;100.00;ok;1997
+identificacao;1.0000;1.0000;1.0000;16;100.00;100.00;ok;2000
+rigor_quant;1.0000;1.0000;1.0000;13;100.00;100.00;ok;1999
+precisao_qc;1.0000;1.0000;1.0000;12;100.00;100.00;ok;1924
+economia_amostra;1.0000;1.0000;1.0000;14;100.00;100.00;ok;2000
+transferibilidade;1.0000;1.0000;1.0000;17;100.00;100.00;ok;2000

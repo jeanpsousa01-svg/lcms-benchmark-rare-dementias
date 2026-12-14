@@ -1,0 +1,101 @@
+id;decisao;motivo;doenca;omica;matriz;plataforma;observacao
+R0101;INCLUIR;;HD;proteomica;LCR;MS nao-direcionada + MS dirigida;
+R0102;EXCLUIR;E3;AD,MCI;proteomica;plasma;LC-MS/MS (glicoproteomica);sem comparador-alvo e sem ML
+R0103;EXCLUIR;E3;MCI;metabolomica;plasma;UPLC (MS nao confirmada);preprint. MCI/amiloide ADNI sem comparador-alvo nem ML
+R0104;EXCLUIR;E2;FTD,VaD,MCI,AD;proteomica;plasma;NULISA (imunoensaio);ML: XGBoost. Painel NULISA nao e MS
+R0105;EXCLUIR;E1;FTD;lipidomica;outra;HPLC-MS/MS;modelo camundongo TDP-43 intestino
+R0106;INCLUIR;;MCI,AD;proteomica;plasma;MS proteomica profunda;ML: modelo diagnostico de 12 proteinas (bioinformatica e ML)
+R0107;EXCLUIR;E1;HD;metabolomica;outra;SRS microscopia;celulas neuronais vivas, sem MS
+R0108;EXCLUIR;E2;AD,HD,outra;;;nao informado;ML/DL sobre transcriptoma e redes in silico, sem MS. Modelo animal AD de validacao
+R0109;EXCLUIR;E1;VaD;lipidomica;tecido cerebral;LC-MS/MS;modelo rato 2VO
+R0110;EXCLUIR;E3;AD,MCI;metabolomica;tecido cerebral;nano-LC-Orbitrap MS;quantificacao de N6medA em DNA, AD/MCI sem comparador-alvo nem ML. Preprint
+R0111;EXCLUIR;E1;PSP;proteomica;outra;nao informado;neuronios derivados de iPSC
+R0112;INCLUIR;;MCI;metabolomica;soro;plataformas MS (alvo-dirigido);ML: random forest. Controles vs SCI vs MCI
+R0113;EXCLUIR;E3;AD;lipidomica;plasma;LC-MS;ADNI sem comparador-alvo e sem ML
+R0114;EXCLUIR;E3;AD,MCI;proteomica;outra;shotgun MS;biopsia de mucosa olfatoria, sem ML nem comparador-alvo
+R0115;EXCLUIR;E3;AD,MCI;proteomica;LCR;MS;ADNI, sintomas neuropsiquiatricos, sem ML nem comparador-alvo. Preprint
+R0116;EXCLUIR;E2;VaD,AD,MCI;proteomica;plasma;NULISAseq (imunoensaio);ML: random forest. Painel nao e MS. Preprint
+R0117;INCLUIR;;HD,AD;lipidomica;tecido cerebral;LC-MS nao-direcionado;cerebro post-mortem AD vs HD vs PD
+R0118;DUVIDA;;VaD,AD,outra;proteomica;tecido cerebral,plasma;DIA-MS;age-related dementias (AD e VaD) post-mortem em esquizofrenia. Verificar se VaD e grupo de estudo
+R0119;EXCLUIR;E2;HD;;LCR;nao informado;albumina e PDGFR-beta, sem MS/omica
+R0120;DUVIDA;;MCI,AD,outra;proteomica;plasma;nao informado;ML: SVM. Plataforma dos 25 biomarcadores nao informada (MS vs imunoensaio). Sindrome de Down
+R0121;EXCLUIR;E3;AD,MCI;proteomica;outra;MS label-free;fluido lacrimal, sem ML nem comparador-alvo
+R0122;EXCLUIR;E2;VaD;metabolomica;plasma,LCR;GWAS (randomizacao mendeliana);dados geneticos, sem MS na propria analise
+R0123;EXCLUIR;E4;;;;nao informado;sem resumo. Scoping review IA em demencia, fora do tema omico por MS
+R0124;EXCLUIR;E4;MCI;;;nao informado;scoping review IA diagnostico MCI, fora do tema
+R0125;INCLUIR;;AD,MCI,VaD;metabolomica;plasma;LC-MS e GC-MS;VCI como comparador
+R0126;DUVIDA;;outra;metabolomica;sangue total;nao informado;ML: random forest. Fragilidade cognitiva (nao demencia) e plataforma de metabolomica nao informada. Tipo de amostra: sangue
+R0127;EXCLUIR;E3;MCI;proteomica;outra;LC-MS label-free;fluido lacrimal, sem ML nem comparador-alvo
+R0128;EXCLUIR;E2;VaD;;outra;sequenciamento 16S;ML: random forest. Microbioma fecal, sem MS
+R0129;EXCLUIR;E4;;;;nao informado;revisao fora do tema
+R0130;EXCLUIR;E4;MCI;;;nao informado;protocolo de ensaio clinico, fora do tema
+R0131;INCLUIR;;MCI,AD;metabolomica,lipidomica;plasma,LCR;plasma MS + metabolomica/lipidomica ADNI;preprint. ML: benchmark de preditores de conversao MCI-AD (CV aninhada). Inclui SOMAscan nao-MS
+R0132;EXCLUIR;E2;AD,MCI;;;FDG-PET;deep learning em imagem
+R0133;DUVIDA;;PSP;proteomica;tecido cerebral;nao informado;proteomica de cerebro PSP, plataforma nao informada no resumo
+R0134;EXCLUIR;E3;MCI;metabolomica;urina;LC-MS/MS alvo-dirigido;exposoma-metaboloma MCI sem ML nem comparador-alvo
+R0135;EXCLUIR;E1;AD;proteomica;tecido cerebral;cryo-EM + MS;modelo rato TgF344-AD
+R0136;DUVIDA;;AD,MCI;metabolomica;urina;nao informado;dados MetaboLights MTBLS8662. ML: arvore de decisao/modelo preditivo. Plataforma (MS vs NMR) nao informada
+R0137;EXCLUIR;E2;FTD,AD;proteomica;plasma,LCR;NULISA (imunoensaio);painel nao e MS
+R0138;DUVIDA;;VaD,FTD,AD;proteomica;plasma;nao informado;ML: XGBoost. Plataforma proteomica (MS vs painel de afinidade) nao informada. Coortes ELSA e UK Biobank
+R0139;EXCLUIR;E3;outra;proteomica;outra;nao informado;sem resumo. Titulo sobre hipoglicemia e microvasculatura, sem doenca-alvo
+R0140;DUVIDA;;AD,MCI;metabolomica;outra;nao informado;ML: random forest. Plataforma de metabolomica e matriz nao informadas. Multimodal (EEG, MRI)
+R0141;EXCLUIR;E3;AD,MCI;proteomica;tecido cerebral;PRM-MS;preprint. NPTX2 sem ML nem comparador-alvo
+R0142;DUVIDA;;AD,MCI;lipidomica;plasma;nao informado;modelo de classificacao de risco (ML?) e plataforma de lipidomica nao informados no resumo. ADNI
+R0143;INCLUIR;;HD;proteomica;tecido cerebral;MS (EV proteomica);vesiculas extracelulares de estriado e cortex post-mortem
+R0144;EXCLUIR;E4;PSP;proteomica;tecido cerebral,LCR;MS;contexto
+R0145;EXCLUIR;E3;AD;proteomica;tecido cerebral;AP-MS;interactoma pT217 sem ML nem comparador-alvo
+R0146;EXCLUIR;E1;HD;proteomica;tecido cerebral;MS;modelo camundongo
+R0147;EXCLUIR;E2;AD;;LCR,plasma;nao informado;descricao de coorte, sem MS
+R0148;EXCLUIR;E3;outra,AD;proteomica;tecido cerebral;MS;ALS vs PD vs AD, FTD so como contexto
+R0149;EXCLUIR;E1;FTD;proteomica;tecido cerebral;MS;modelo camundongo ALS/FTD. Preprint
+R0150;EXCLUIR;E2;AD,MCI;metabolomica;soro;NMR;ML: LASSO. NMR apenas
+R0151;INCLUIR;;HD;proteomica;soro;proteomica nao-direcionada (plataforma nao informada);validacao ELISA. Assumido MS por ser proteomica nao-direcionada
+R0152;EXCLUIR;E1;HD;;outra;nao informado;modelo camundongo zQ175
+R0153;EXCLUIR;E3;MCI;metabolomica;soro;nao informado;MCI sexo-especifico, sem ML nem comparador-alvo
+R0154;EXCLUIR;E1;FTD;proteomica;outra;nao informado;celulas neuronais, plataforma TDP-43
+R0155;EXCLUIR;E3;MCI;metabolomica;soro;NMR e LC-MS;ensaio VITACOG. Modelagem multivariada (borderline ML) em MCI apenas
+R0156;EXCLUIR;E2;AD;;;nao informado;pipeline EBM sem MS
+R0157;EXCLUIR;E1;AD,PSP;proteomica;outra;MS;linhagem celular, proximity labeling. Preprint
+R0158;EXCLUIR;E1;AD;proteomica;outra;MS;neuronios transdiferenciados de fibroblastos
+R0159;EXCLUIR;E1;outra;proteomica;outra;MS;linhagens celulares
+R0160;EXCLUIR;E1;outra;proteomica;outra;LC-MS/MS;celulas SH-SY5Y
+R0161;INCLUIR;;FTD;proteomica;LCR;TMT-MS;FTD genetica GRN/C9orf72/MAPT
+R0162;EXCLUIR;E2;outra;proteomica;tecido cerebral;PWAS (GWAS);TDAH, sem MS na analise
+R0163;DUVIDA;;AD,MCI;proteomica;LCR;nao informado;ML: aprendizado supervisionado. ADNI, plataforma do proteoma LCR nao informada
+R0164;INCLUIR;;PSP;proteomica;tecido cerebral;LC-MS/MS label-free;ML: classificacao de proteomas de EV (PiD vs PSP vs controle)
+R0165;EXCLUIR;E4;PSP,CBD/CBS;proteomica;;nao informado;protocolo de estudo longitudinal
+R0166;INCLUIR;;CBD/CBS,PSP,AD;proteomica;tecido cerebral;DIA-MS;tauopatias em cerebro FFPE humano
+R0167;EXCLUIR;E3;AD;proteomica;plasma;DI-MS Orbitrap;desenvolvimento de metodo, AD sem ML nem comparador-alvo
+R0168;EXCLUIR;E3;AD,MCI;proteomica;tecido cerebral,outra;top-down MS;plaquetas e lobo frontal, sem ML nem comparador-alvo
+R0169;DUVIDA;;AD,VaD;proteomica;plasma;nao informado;ML: idade cerebral por proteinas. Plataforma (UK Biobank) nao informada no resumo
+R0170;DUVIDA;;AD;proteomica;plasma;nao informado;ML: classificacao. Plataforma nao informada (possivel SomaScan como em R0171)
+R0171;EXCLUIR;E2;AD;proteomica;plasma;SomaScan 7k;aptameros, sem MS. ML em escores
+R0172;DUVIDA;;VaD,AD;metabolomica;plasma;nao informado;ML: elastic net. Plataforma nao informada (UK Biobank)
+R0173;INCLUIR;;FTD;lipidomica;plasma;LC-MS/MS;FTD genetica GRN/C9orf72/MAPT
+R0174;EXCLUIR;E3;MCI,AD;proteomica;plasma;MS nao-direcionada;MCI-AD vs SCI. PLS e clusterizacao (borderline ML)
+R0175;INCLUIR;;AD,MCI;proteomica;plasma;MRM-MS;ML: regressao logistica (paineis). AD/MCI com ML em omica por MS
+R0176;EXCLUIR;E1;FTD;proteomica;outra;MS (fosfoproteoma);neuronios derivados de iPSC
+R0177;EXCLUIR;E1;HD;;outra;nao informado;sem resumo. Titulo indica modelo camundongo
+R0178;DUVIDA;;outra,FTD,AD;proteomica;LCR;MS peptidomica;ALS. FTD e AD como comparadores neurodegenerativos. ML: regressao logistica
+R0179;EXCLUIR;E1;AD,FTD;proteomica;outra;MS;neuronios primarios e modelos de Tau
+R0180;EXCLUIR;E1;HD;proteomica;outra;MS quantitativa;neuronios iPSC e Drosophila
+R0181;DUVIDA;;AD;proteomica;nao informado;nao informado;ML: LightGBM. Plataforma de proteomica nao informada
+R0182;EXCLUIR;E1;VaD;metabolomica;outra;UHPLC-HRMS;modelo rato CCH
+R0183;EXCLUIR;E2;AD;;;nao informado;redes multicamada, sem MS
+R0184;EXCLUIR;E1;AD,VaD;metabolomica;outra;nao informado;modelo camundongo
+R0185;DUVIDA;;MCI,AD;metabolomica;nao informado;nao informado;ML: random forest. Plataforma/matriz de metabolomica nao informadas
+R0186;EXCLUIR;E2;VaD;;tecido cerebral;transcriptoma GEO;ML: LASSO/SVM-RFE/RF sobre transcriptoma, sem MS
+R0187;DUVIDA;;HD;metabolomica;soro;nao informado;plataforma de metabolomica nao informada. AUC integrado (ML?) com metagenomica
+R0188;DUVIDA;;MCI;metabolomica;plasma;nao informado;ML: random forest. Plataforma (MS vs NMR) nao informada
+R0189;DUVIDA;;AD,MCI;proteomica;LCR;nao informado;ML. Plataforma (MS vs aptameros) nao informada
+R0190;EXCLUIR;E1;AD;metabolomica;tecido cerebral;nao informado;modelo camundongo 3xTg-AD
+R0191;EXCLUIR;E1;AD,FTD;;outra;RNA-seq;neuronios iPSC
+R0192;EXCLUIR;E3;outra,MCI;metabolomica;outra;UPLC-Q/TOF-MS;Parkinson, MCI so como subgrupo. Revestimento da lingua
+R0193;EXCLUIR;E2;AD;;outra;metagenomica;microbioma fecal, sem MS
+R0194;EXCLUIR;E4;HD,AD,outra;metabolomica;;MS,NMR;contexto
+R0195;EXCLUIR;E4;HD;metabolomica;outra;LDI-MS;capitulo metodologico (protocolo). Doencas apenas como contexto. Tambem E3
+R0196;INCLUIR;;AD,MCI;metabolomica,lipidomica;soro;nao informado;ML: RF, SVM, Boruta, GB, LR. Plataforma nao informada mas analitos (PC, SM, acilcarnitinas) sugerem MS
+R0197;INCLUIR;;MCI,AD;metabolomica;plasma;alvo-dirigida multiplataforma (nao especificada);ML: elastic net e SVM. Analitos >600 sugerem MS
+R0198;EXCLUIR;E1;VaD;metabolomica;tecido cerebral;UHPLC-HRMS;modelo rato MCAO
+R0199;INCLUIR;;AD,MCI,FTD;proteomica;LCR;label-free/TMT/DIA-MS;ML: SVM-RFECV. Reanalise de datasets, comparador FTD
+R0200;EXCLUIR;E4;HD;lipidomica;;MS,NMR;contexto

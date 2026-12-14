@@ -1,0 +1,47 @@
+{
+ "Q1_raras": {
+  "pubmed": {
+   "total": 138,
+   "baixados": 138
+  },
+  "scopus": {
+   "total": 317,
+   "baixados": 317
+  }
+ },
+ "Q2_nao_proteinopaticas": {
+  "pubmed": {
+   "total": 35,
+   "baixados": 35
+  },
+  "scopus": {
+   "total": 64,
+   "baixados": 64
+  }
+ },
+ "Q3_CCL_vs_DA": {
+  "pubmed": {
+   "total": 122,
+   "baixados": 122
+  },
+  "scopus": {
+   "total": 240,
+   "baixados": 240
+  }
+ },
+ "Q4_ML_omicas_demencias": {
+  "pubmed": {
+   "total": 122,
+   "baixados": 122
+  },
+  "scopus": {
+   "total": 204,
+   "baixados": 204
+  }
+ },
+ "_deduplicacao": {
+  "registros_unicos": 772,
+  "pubmed_e_scopus": 333,
+  "ja_na_biblioteca": 30
+ }
+}

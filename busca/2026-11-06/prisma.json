@@ -1,0 +1,116 @@
+{
+  "status": "provisional — awaiting human verification (Ruling R3)",
+  "identificacao": {
+    "registros_por_base_soma_consultas": {
+      "pubmed": 417,
+      "scopus": 825
+    },
+    "registros_por_base_soma_consultas_nota": "soma dos 'total' de cada consulta (Q1-Q4); um registro que casa em >1 consulta da mesma base conta várias vezes",
+    "registros_unicos_por_base_apos_fusao": {
+      "pubmed": 371,
+      "scopus": 734
+    },
+    "registros_unicos_por_base_nota": "registros únicos presentes em cada base após a fusão; 333 estão nas duas (pubmed_e_scopus)",
+    "total_identificados": 1242,
+    "duplicatas_removidas": {
+      "dedup_entre_bases_e_consultas": 470,
+      "dedup_entre_bases_e_consultas_nota": "total de hits − registros únicos (772): duplicatas entre consultas da mesma base e entre bases",
+      "duplicatas_preprint_ou_titulo_H5": 9,
+      "duplicatas_preprint_ou_titulo_H5_ids": {
+        "R0157": "R0023",
+        "R0211": "R0077",
+        "R0225": "R0104",
+        "R0270": "R0267",
+        "R0272": "R0163",
+        "R0291": "R0290",
+        "R0299": "R0206",
+        "R0347": "R0346",
+        "R0416": "R0415"
+      },
+      "total": 479
+    },
+    "ja_na_biblioteca_nos_registros": 30,
+    "identificados_unicos_por_base": {
+      "PubMed": 371,
+      "Scopus": 734,
+      "total": 1105
+    },
+    "duplicatas_removidas_R16": {
+      "entre_bases": 333,
+      "preprint_H5": 9,
+      "total": 342
+    },
+    "total_identificados_suplementar_nota": "suplementar (soma por consulta): total_identificados e duplicatas_removidas.total"
+  },
+  "triagem": {
+    "registros_triados": 763,
+    "excluidos_titulo_resumo": 549,
+    "excluidos_por_motivo": {
+      "E1": 198,
+      "E2": 66,
+      "E3": 183,
+      "E4": 102,
+      "E5": 0,
+      "E6": 0
+    },
+    "contexto_revisoes_sobre_o_tema_E4": 51,
+    "decisao_final_incluindo_duplicatas": {
+      "INCLUIR": 94,
+      "DUVIDA": 120,
+      "EXCLUIR": 558
+    },
+    "relatorios_buscados_para_texto_completo": 214
+  },
+  "texto_completo": {
+    "relatorios_buscados": 214,
+    "nao_recuperados": 47,
+    "nao_recuperados_nota": "somente resumo disponivel (fonte_extracao=resumo); pendentes de download pelo autor (dados/pendentes_texto_completo.csv), R21a",
+    "avaliados_elegibilidade": 167,
+    "excluidos_texto_completo_por_motivo": {
+      "E1": 1,
+      "E2": 23,
+      "E3": 24,
+      "E4": 2,
+      "dados nao separados por doenca": 2,
+      "sem MS confirmado": 4
+    },
+    "excluidos_texto_completo_total": 56,
+    "estudos_incluidos": 111
+  },
+  "revisao_humana": {
+    "concordancia": null,
+    "planilha": "revisao_humana.csv",
+    "linhas": 228,
+    "duvida": 120,
+    "excluidos_borderline_ou_sem_resumo": 59,
+    "universo_amostra_excluidos_restantes": 490,
+    "amostra_10pct_seed42": 49
+  },
+  "outros_metodos": {
+    "fonte": "biblioteca da autora (Artigos Revisao Qualificacao/01_Pesquisa_Clinica): estudos primarios cujo DOI nao consta em registros.csv",
+    "identificados": 27,
+    "duplicatas_removidas": 1,
+    "duplicatas_removidas_nota": "arquivos PDF repetidos do mesmo DOI na pasta (Staal 2025)",
+    "triados": 26,
+    "excluidos_titulo_resumo": 0,
+    "excluidos_titulo_resumo_nota": "etapa unica: os PDFs ja estavam disponiveis, entao cada registro foi avaliado no texto (mesmo livro de regras, protocolo/criterios_triagem.md, ano 2015-2026)",
+    "relatorios_buscados": 26,
+    "nao_recuperados": 0,
+    "relatorios_avaliados": 26,
+    "excluidos_por_motivo": {
+      "E2": 8,
+      "E3": 5,
+      "E4": 1,
+      "ano fora de 2015-2026": 4,
+      "painel <10 analitos": 1
+    },
+    "excluidos_total": 19,
+    "incluidos": 7,
+    "log": "outros_metodos.csv"
+  },
+  "total_estudos_incluidos": {
+    "bases_de_dados": 111,
+    "outros_metodos": 7,
+    "total": 118
+  }
+}

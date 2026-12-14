@@ -1,0 +1,19 @@
+# [PENDENTE AUTOR: demais autores, ORCID, DOI do Zenodo e citação do artigo]
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and the archived version of this repository."
+title: "Data and code for: Benchmarking Liquid Chromatography–Mass Spectrometry Workflows for Biofluid Proteomics, Metabolomics and Lipidomics in Rare Dementias"
+type: software
+authors:
+  - family-names: "Pereira Sousa"
+    given-names: "Jean Carlos"
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/jeanpsousa01-svg/lcms-benchmark-rare-dementias"
+keywords:
+  - benchmarking
+  - LC-MS
+  - metabolomics
+  - lipidomics
+  - proteomics
+  - rare dementias

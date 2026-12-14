@@ -1,0 +1,859 @@
+﻿id;doi;campo;status;valor;local;nota
+O001;10.1007/s00415-020-09824-1;tipo_qc;FI;;;"SI (Appendix 1 / electronic supplementary material) not obtained (library PDF); not in main text"
+O001;10.1007/s00415-020-09824-1;cv_qc_pct;FI;;;"SI (Appendix 1 / electronic supplementary material) not obtained (library PDF); not in main text"
+O001;10.1007/s00415-020-09824-1;volume_uL;FI;;;"SI (Appendix 1 / electronic supplementary material) not obtained (library PDF); not in main text"
+O001;10.1007/s00415-020-09824-1;lod_loq;FI;;;"SI (Appendix 1 / electronic supplementary material) not obtained (library PDF); not in main text"
+O001;10.1007/s00415-020-09824-1;curva_calibracao;FI;;;"SI (Appendix 1 / electronic supplementary material) not obtained (library PDF); not in main text"
+O001;10.1007/s00415-020-09824-1;n_pontos_curva;FI;;;"SI (Appendix 1 / electronic supplementary material) not obtained (library PDF); not in main text"
+O001;10.1007/s00415-020-09824-1;tipo_padrao;FI;;;"SI (Appendix 1 / electronic supplementary material) not obtained (library PDF); not in main text"
+O001;10.1007/s00415-020-09824-1;fdr;NA;;;
+O001;10.1007/s00415-020-09824-1;min_peptideos;NA;;;
+O001;10.1007/s00415-020-09824-1;jejum;valor;not fasted;Discussion, limitations paragraph;samples taken at variable times of day
+O001;10.1007/s00415-020-09824-1;hemolise_ou_sangue_LCR;FI;;;"SI (Appendix 1 / electronic supplementary material) not obtained (library PDF); not in main text"
+O001;10.1007/s00415-020-09824-1;tempo_ate_congelamento;FI;;;"SI not obtained; main text: plasma obtained by centrifugation and stored at -80 C, no elapsed time"
+O001;10.1007/s00415-020-09824-1;material_tubo;FI;;;"SI (Appendix 1 / electronic supplementary material) not obtained (library PDF); not in main text"
+O002;10.1016/j.freeradbiomed.2018.12.020;tipo_qc;FI;;;"SI (Supplemental Tables S1-S4, Figs S1-S7) nao obtido (PDF da biblioteca); texto principal nao relata QC; pooled CSF aparece apenas na validacao por standard additions"
+O002;10.1016/j.freeradbiomed.2018.12.020;cv_qc_pct;FI;;;"SI (Supplemental Tables S1-S4, Figs S1-S7) nao obtido (PDF da biblioteca); texto principal nao relata"
+O002;10.1016/j.freeradbiomed.2018.12.020;volume_uL;FI;;;"SI (Supplemental Tables S1-S4, Figs S1-S7) nao obtido (PDF da biblioteca); texto principal nao relata volume de LCR; metodo remetido a Abdel-Khalik et al. [9]"
+O002;10.1016/j.freeradbiomed.2018.12.020;lod_loq;valor;LOQ 0.01 ng/mL (dihidroxisterois);Results 3.1;"'limit of quantification of the method, 0.01 ng/mL'; faixa 0.01-0.1 ng/mL"
+O002;10.1016/j.freeradbiomed.2018.12.020;curva_calibracao;valor;standard additions em pool de LCR (0.2-0.8 ng/mL, R2>0.994) validando [2H7]24(R/S)-hidroxicolesterol como padrao interno do 7a,25-diHCA;"Methods 2.2; Results (preambulo)";"curva de adicao de padrao para um analito; quantificacao geral por padrao interno isotopico"
+O002;10.1016/j.freeradbiomed.2018.12.020;n_pontos_curva;FI;;;"SI (Supplemental Tables S1-S4, Figs S1-S7) nao obtido (PDF da biblioteca); texto principal nao relata; faixa 0.2-0.8 ng/mL sem n de niveis"
+O002;10.1016/j.freeradbiomed.2018.12.020;tipo_padrao;valor;padroes isotopicos marcados quando disponiveis, senao analogos estruturais marcados ([2H7]24(R/S)-hidroxicolesterol);"Methods 2.2; Results (preambulo)";"derivatizacao [2H5]GP/[2H0]GP; detalhes em Supp. Tables S2-S4 (nao obtidas)"
+O002;10.1016/j.freeradbiomed.2018.12.020;fdr;NA;;;
+O002;10.1016/j.freeradbiomed.2018.12.020;min_peptideos;NA;;;
+O002;10.1016/j.freeradbiomed.2018.12.020;jejum;NA;;;matriz so LCR
+O002;10.1016/j.freeradbiomed.2018.12.020;hemolise_ou_sangue_LCR;FI;;;"SI (Supplemental Tables S1-S4, Figs S1-S7) nao obtido (PDF da biblioteca); texto principal nao relata criterio de contaminacao por sangue"
+O002;10.1016/j.freeradbiomed.2018.12.020;tempo_ate_congelamento;FI;;;"SI (Supplemental Tables S1-S4, Figs S1-S7) nao obtido (PDF da biblioteca); texto principal nao relata"
+O002;10.1016/j.freeradbiomed.2018.12.020;material_tubo;FI;;;"SI (Supplemental Tables S1-S4, Figs S1-S7) nao obtido (PDF da biblioteca); texto principal nao relata"
+O005;10.1021/acschemneuro.3c00611;tipo_qc;FI;;;"SI (Supporting Information, library) nao obtido; texto principal nao descreve QC"
+O005;10.1021/acschemneuro.3c00611;cv_qc_pct;FI;;;SI (Supporting Information, library) nao obtido
+O005;10.1021/acschemneuro.3c00611;volume_uL;valor;100;Methods 5.3 Sample Preparation;serum or CSF, 100 uL
+O005;10.1021/acschemneuro.3c00611;lod_loq;FI;;;"SI (Supporting Information, library) nao obtido; texto cita 'below the limit of quantification' sem valor; metodo validado em ref. 2"
+O005;10.1021/acschemneuro.3c00611;curva_calibracao;valor;matrix-matched calibration curves (artificial serum 4% BSA in PBS, or CSF calibrator);Methods 5.3 Sample Preparation;
+O005;10.1021/acschemneuro.3c00611;n_pontos_curva;FI;;;"SI (Supporting Information, library) nao obtido; numero de niveis nao dado no texto principal"
+O005;10.1021/acschemneuro.3c00611;tipo_padrao;valor;stable isotope-labeled internal standards (deuterated, 13C/15N);Methods 5.1 and 5.3;e.g. D4-S, D5-TRP, D6-KYN, [13C2 15N1]-3-OH-KYN
+O005;10.1021/acschemneuro.3c00611;fdr;NA;;;sem proteomica
+O005;10.1021/acschemneuro.3c00611;min_peptideos;NA;;;sem proteomica
+O005;10.1021/acschemneuro.3c00611;jejum;valor;18 h;Methods 5.3 Sample Preparation;collection at 10:00 a.m. after 18 h fasting
+O005;10.1021/acschemneuro.3c00611;hemolise_ou_sangue_LCR;FI;;;"SI (Supporting Information, library) nao obtido; nenhum criterio no texto principal"
+O005;10.1021/acschemneuro.3c00611;tempo_ate_congelamento;NR;;;"R32: partial time only: all samples processed within 10 min of collection (centrifugation, vial transfer, 30 C bath 5 min, sonication, argon), then immediately stored at -80 C; collection-to-freezing interval not stated"
+O005;10.1021/acschemneuro.3c00611;material_tubo;valor;"sterile tubes without anticoagulant (collection); dark amber glass vials (serum storage)";Methods 5.3 Sample Preparation;
+O006;10.1007/s00415-025-13268-w;tipo_qc;valor;pooled QC samples in sample queue;Methods, Plasma metabolite extractions and analysis;
+O006;10.1007/s00415-025-13268-w;cv_qc_pct;valor;30;Methods, Plasma metabolite extractions and analysis;limit: metabolites with QC CV <30% kept as reproducible
+O006;10.1007/s00415-025-13268-w;volume_uL;FI;;;"plasma volume not stated in text (400 uL is extraction solvent); SI (Additional file 1) not obtained"
+O006;10.1007/s00415-025-13268-w;lod_loq;FI;;;SI (Additional file 1) not obtained
+O006;10.1007/s00415-025-13268-w;curva_calibracao;FI;;;"absolute quantification with stable-isotope IS mentioned but curve not described; SI not obtained"
+O006;10.1007/s00415-025-13268-w;n_pontos_curva;FI;;;SI not obtained
+O006;10.1007/s00415-025-13268-w;tipo_padrao;valor;stable-isotope internal standards (stock solutions added to extraction solvent);Methods, Plasma metabolite extractions and analysis;
+O006;10.1007/s00415-025-13268-w;fdr;NA;;;
+O006;10.1007/s00415-025-13268-w;min_peptideos;NA;;;
+O006;10.1007/s00415-025-13268-w;jejum;FI;;;"not in main text; SI not obtained"
+O006;10.1007/s00415-025-13268-w;hemolise_ou_sangue_LCR;FI;;;"not in main text; SI not obtained"
+O006;10.1007/s00415-025-13268-w;tempo_ate_congelamento;FI;;;"only ""stored at -80 C""; interval not stated; SI not obtained"
+O006;10.1007/s00415-025-13268-w;material_tubo;valor;acid citrate dextrose (ACD) Vacutainers (BD);Methods, Inflammatory factor analysis;"stated in the inflammatory-factor section as the blood collection for each subject; metabolomics section does not restate"
+O007;10.3233/JAD-170035;tipo_qc;FI;;;"SI da biblioteca nao conferido; texto principal nao descreve QC analitico (apenas padroes internos para massa exata)"
+O007;10.3233/JAD-170035;cv_qc_pct;FI;;;SI da biblioteca nao conferido
+O007;10.3233/JAD-170035;volume_uL;valor;200;Methods, Sample preparation;"serum, lipid extraction; 20 uL of extract infused"
+O007;10.3233/JAD-170035;lod_loq;FI;;;SI da biblioteca nao conferido
+O007;10.3233/JAD-170035;curva_calibracao;valor;"nenhuma (untargeted label-free ESI-TOFMS; peaks normalized)";"Introduction (end); Methods, Mass spectrometry data normalization";"R38: 'untargeted, label free, global lipidomic approach'; 'all MS peaks were normalized'"
+O007;10.3233/JAD-170035;n_pontos_curva;FI;;;SI da biblioteca nao conferido
+O007;10.3233/JAD-170035;tipo_padrao;valor;"internal standards (unspecified) added for exact-mass reference; normalization to 7 endogenous peaks";Methods, Chemical characterization by tandem MS;"""reference to a set of internal standards added to specimens""; identity/labeling not stated"
+O007;10.3233/JAD-170035;fdr;NA;;;
+O007;10.3233/JAD-170035;min_peptideos;NA;;;
+O007;10.3233/JAD-170035;jejum;FI;;;"SI da biblioteca nao conferido; texto principal nao menciona jejum"
+O007;10.3233/JAD-170035;hemolise_ou_sangue_LCR;FI;;;SI da biblioteca nao conferido
+O007;10.3233/JAD-170035;tempo_ate_congelamento;NR;;;"R32: partial time only: serum clotted 30 min at room temperature, then centrifuged, aliquoted and 'immediate freezing'; collection-to-freezing interval not stated"
+O007;10.3233/JAD-170035;material_tubo;FI;;;"SI da biblioteca nao conferido; coleta: apenas ""glass tube"" na extracao lipidica, tubo de coleta nao descrito"
+R0007;10.1186/s12987-026-00771-z;tipo_qc;valor;pooled QC (10 uL aliquots of prepared samples) injected repeatedly + blanks;Methods, Mass spectrometry analysis;weekly LOESS drift correction
+R0007;10.1186/s12987-026-00771-z;cv_qc_pct;NR;;;"metabolites kept if >=90% non-missing; no CV threshold; SI lido"
+R0007;10.1186/s12987-026-00771-z;volume_uL;valor;100;Methods, Sample preparation;100 uL CSF + 300 uL cold MeOH
+R0007;10.1186/s12987-026-00771-z;lod_loq;NR;;;SI lido, sem LOD/LOQ
+R0007;10.1186/s12987-026-00771-z;curva_calibracao;NR;;;"metabolites 'semi-quantified' (Results); no explicit statement of no curve or of relative quantification; no curve described"
+R0007;10.1186/s12987-026-00771-z;n_pontos_curva;NR;;;
+R0007;10.1186/s12987-026-00771-z;tipo_padrao;NR;;;"nenhum padrao/IS citado; metodo previo [21] nao conta"
+R0007;10.1186/s12987-026-00771-z;fdr;NA;;;
+R0007;10.1186/s12987-026-00771-z;min_peptideos;NA;;;
+R0007;10.1186/s12987-026-00771-z;jejum;NA;;;matriz so LCR
+R0007;10.1186/s12987-026-00771-z;hemolise_ou_sangue_LCR;NR;;;
+R0007;10.1186/s12987-026-00771-z;tempo_ate_congelamento;NR;;;"frozen at -70 C; no delay stated"
+R0007;10.1186/s12987-026-00771-z;material_tubo;valor;polypropylene tubes;Methods, Sample collection;"stored at -70 C; aliquoted into microtubes"
+R0014;10.3389/fneur.2026.1882198;tipo_qc;valor;pooled QC (equal aliquots of all study samples), one QC every 6-8 samples;Methods, Quality control, data normalization, and batch effect assessment;
+R0014;10.3389/fneur.2026.1882198;cv_qc_pct;valor;30;Methods, Quality control, data normalization, and batch effect assessment;limit declared: features with QC RSD >30% excluded (per-feature RSD)
+R0014;10.3389/fneur.2026.1882198;volume_uL;valor;50;Methods, Blood sample collection and lipid extraction;50 uL serum + 150 uL extraction reagent
+R0014;10.3389/fneur.2026.1882198;lod_loq;NR;;"Methods; SI Table_1/Table_2 (text read)";
+R0014;10.3389/fneur.2026.1882198;curva_calibracao;valor;"nenhuma (peak-area-based relative quantification; lipidomics)";Methods, Lipid annotation, annotation confidence, and relative quantification;R38: 'peak area-based relative quantification'
+R0014;10.3389/fneur.2026.1882198;n_pontos_curva;NR;;"Methods; SI read";
+R0014;10.3389/fneur.2026.1882198;tipo_padrao;valor;mixed isotope-labeled internal standards (for extraction/signal monitoring and relative quantification correction);Methods, Lipid annotation, annotation confidence, and relative quantification;"no authentic standards for all lipids; composition not listed"
+R0014;10.3389/fneur.2026.1882198;fdr;NA;;;
+R0014;10.3389/fneur.2026.1882198;min_peptideos;NA;;;
+R0014;10.3389/fneur.2026.1882198;jejum;NR;;"Methods; SI read";no mention of fasting
+R0014;10.3389/fneur.2026.1882198;hemolise_ou_sangue_LCR;NR;;"Methods; SI read";
+R0014;10.3389/fneur.2026.1882198;tempo_ate_congelamento;NR;;;"R32: partial time only: aliquots stored at -80 C immediately after serum separation (30 min RT clotting + 10 min centrifugation); collection-to-freezing interval not given"
+R0014;10.3389/fneur.2026.1882198;material_tubo;valor;serum separation tubes (SST);Methods, Blood sample collection and lipid extraction;storage tube material not stated
+R0033;10.1186/s13195-026-02078-5;tipo_qc;valor;lisado de celulas HeLa como QC de desempenho do instrumento (>=3500 proteinas, desvio RT +-3 min, FWHM <0.3 min);Methods, PRM-based targeted MS analysis;"aplicado apos manutencao, na etapa PRM; sem pooled QC de plasma relatado"
+R0033;10.1186/s13195-026-02078-5;cv_qc_pct;NR;;;artigo e SI (MOESM1 metodos suplementares, MOESM2 blots) lidos
+R0033;10.1186/s13195-026-02078-5;volume_uL;valor;100;Methods, EVs isolation and characterization;"100 uL de plasma para isolar EVs; lise em 50 uL PTS"
+R0033;10.1186/s13195-026-02078-5;lod_loq;NR;;;
+R0033;10.1186/s13195-026-02078-5;curva_calibracao;NR;;;
+R0033;10.1186/s13195-026-02078-5;n_pontos_curva;NR;;;
+R0033;10.1186/s13195-026-02078-5;tipo_padrao;NR;;;
+R0033;10.1186/s13195-026-02078-5;fdr;valor;0.01;Methods, LC-MS/MS analysis and data processing;FDR 1% para proteinas e peptideos (Spectronaut 18, Direct-DIA)
+R0033;10.1186/s13195-026-02078-5;min_peptideos;NR;;;
+R0033;10.1186/s13195-026-02078-5;jejum;NR;;;
+R0033;10.1186/s13195-026-02078-5;hemolise_ou_sangue_LCR;NR;;;
+R0033;10.1186/s13195-026-02078-5;tempo_ate_congelamento;NR;;;"R32: partial time only: 'Within two hours, samples were centrifuged'; plasma then aliquoted and immediately stored at -80 C; collection-to-freezing interval not stated"
+R0033;10.1186/s13195-026-02078-5;material_tubo;valor;tubos EDTA (anticoagulante);Methods, Plasma preparation;
+R0037;10.1007/s00216-026-06669-x;tipo_qc;valor;"pooled spQC (processed with each workflow) and pooled msQC every 5 injections; water blanks interleaved";Methods, Sample preparation workflow;
+R0037;10.1007/s00216-026-06669-x;cv_qc_pct;valor;9.7;"Results, Effect of sample preparation workflows (repeatability); SI Table S2";"median CV of sentinel MS1 features in spQC, PLR-Plate; PP-Tube 12.0, PP-Plate 14.3 (all <15); msQC median CV 8.7 (PLR-Plate), 9.95 (PP-Plate), 11.7 (PP-Tube)"
+R0037;10.1007/s00216-026-06669-x;volume_uL;valor;100;Methods, Sample preparation workflow;plasma, all three workflows
+R0037;10.1007/s00216-026-06669-x;lod_loq;NR;;;"untargeted; texto e SI lidos"
+R0037;10.1007/s00216-026-06669-x;curva_calibracao;NR;;;"untargeted; texto e SI lidos"
+R0037;10.1007/s00216-026-06669-x;n_pontos_curva;NR;;;
+R0037;10.1007/s00216-026-06669-x;tipo_padrao;NR;;;nenhum padrao interno descrito no texto nem no SI
+R0037;10.1007/s00216-026-06669-x;fdr;NA;;;sem proteomica
+R0037;10.1007/s00216-026-06669-x;min_peptideos;NA;;;sem proteomica
+R0037;10.1007/s00216-026-06669-x;jejum;valor;fasting (morning, before medications);Methods, Sample collection, pre-processing, and storage;
+R0037;10.1007/s00216-026-06669-x;hemolise_ou_sangue_LCR;NR;;;texto e SI lidos
+R0037;10.1007/s00216-026-06669-x;tempo_ate_congelamento;NR;;;R35: no collection-to-freezing interval: aliquoted and immediately stored at -80 C after centrifugation (tubes on ice packs until pre-processing)
+R0037;10.1007/s00216-026-06669-x;material_tubo;valor;lithium-heparin tubes (5 mL);Methods, Sample collection, pre-processing, and storage;
+R0042;10.3389/fnagi.2026.1942662;tipo_qc;valor;study-pool QC samples per plate (plate factor = overall study-pool median / plate study-pool median);Methods, Sensitivity analyses and software;"secondary analysis of ADNI/ADMC Biocrates Quant 500 data; QC used only in a sensitivity analysis"
+R0042;10.3389/fnagi.2026.1942662;cv_qc_pct;FI;;;"Data Sheets S1-S7 (CSV; article aggregate statistical tables, listed in SI text as 'Data Sheets S2, S6-S7' and 'full-precision values in the CSV') not provided in the SI downloaded; Supplementary_file_1.zip (Code S1-S4) and Supplementary_file_2.DOCX read; field not found there or in main text"
+R0042;10.3389/fnagi.2026.1942662;volume_uL;FI;;;"Data Sheets S1-S7 (CSV; article aggregate statistical tables, listed in SI text as 'Data Sheets S2, S6-S7' and 'full-precision values in the CSV') not provided in the SI downloaded; Supplementary_file_1.zip (Code S1-S4) and Supplementary_file_2.DOCX read; field not found there or in main text"
+R0042;10.3389/fnagi.2026.1942662;lod_loq;FI;;;"Data Sheets S1-S7 (CSV; article aggregate statistical tables, listed in SI text as 'Data Sheets S2, S6-S7' and 'full-precision values in the CSV') not provided in the SI downloaded; Supplementary_file_1.zip (Code S1-S4) and Supplementary_file_2.DOCX read; field not found there or in main text"
+R0042;10.3389/fnagi.2026.1942662;curva_calibracao;FI;;;"Data Sheets S1-S7 (CSV; article aggregate statistical tables, listed in SI text as 'Data Sheets S2, S6-S7' and 'full-precision values in the CSV') not provided in the SI downloaded; Supplementary_file_1.zip (Code S1-S4) and Supplementary_file_2.DOCX read; field not found there or in main text"
+R0042;10.3389/fnagi.2026.1942662;n_pontos_curva;FI;;;"Data Sheets S1-S7 (CSV; article aggregate statistical tables, listed in SI text as 'Data Sheets S2, S6-S7' and 'full-precision values in the CSV') not provided in the SI downloaded; Supplementary_file_1.zip (Code S1-S4) and Supplementary_file_2.DOCX read; field not found there or in main text"
+R0042;10.3389/fnagi.2026.1942662;tipo_padrao;FI;;;"Data Sheets S1-S7 (CSV; article aggregate statistical tables, listed in SI text as 'Data Sheets S2, S6-S7' and 'full-precision values in the CSV') not provided in the SI downloaded; Supplementary_file_1.zip (Code S1-S4) and Supplementary_file_2.DOCX read; field not found there or in main text"
+R0042;10.3389/fnagi.2026.1942662;fdr;NA;;;
+R0042;10.3389/fnagi.2026.1942662;min_peptideos;NA;;;
+R0042;10.3389/fnagi.2026.1942662;jejum;FI;;;"Data Sheets S1-S7 (CSV; article aggregate statistical tables, listed in SI text as 'Data Sheets S2, S6-S7' and 'full-precision values in the CSV') not provided in the SI downloaded; Supplementary_file_1.zip (Code S1-S4) and Supplementary_file_2.DOCX read; field not found there or in main text"
+R0042;10.3389/fnagi.2026.1942662;hemolise_ou_sangue_LCR;FI;;;"Data Sheets S1-S7 (CSV; article aggregate statistical tables, listed in SI text as 'Data Sheets S2, S6-S7' and 'full-precision values in the CSV') not provided in the SI downloaded; Supplementary_file_1.zip (Code S1-S4) and Supplementary_file_2.DOCX read; field not found there or in main text"
+R0042;10.3389/fnagi.2026.1942662;tempo_ate_congelamento;FI;;;"Data Sheets S1-S7 (CSV; article aggregate statistical tables, listed in SI text as 'Data Sheets S2, S6-S7' and 'full-precision values in the CSV') not provided in the SI downloaded; Supplementary_file_1.zip (Code S1-S4) and Supplementary_file_2.DOCX read; field not found there or in main text"
+R0042;10.3389/fnagi.2026.1942662;material_tubo;FI;;;"Data Sheets S1-S7 (CSV; article aggregate statistical tables, listed in SI text as 'Data Sheets S2, S6-S7' and 'full-precision values in the CSV') not provided in the SI downloaded; Supplementary_file_1.zip (Code S1-S4) and Supplementary_file_2.DOCX read; field not found there or in main text"
+R0057;10.3390/ijms27073270;tipo_qc;valor;kit QC (Biocrates MxP Quant 500 XL) acceptance criteria per manufacturer;Methods, 4.3;"""all kit quality-control criteria met the manufacturer specifications""; QC samples not described"
+R0057;10.3390/ijms27073270;cv_qc_pct;NR;;;artigo e SI lidos
+R0057;10.3390/ijms27073270;volume_uL;valor;10;Methods, 4.3;CSF per sample
+R0057;10.3390/ijms27073270;lod_loq;NR;;;"LOD/LLOQ citados (LOD/2 imputation; LOD-LLOQ flagged) mas sem valores; artigo e SI lidos"
+R0057;10.3390/ijms27073270;curva_calibracao;NR;;;"quantificacao absoluta via kit, tipo de curva nao descrito; artigo e SI lidos"
+R0057;10.3390/ijms27073270;n_pontos_curva;NR;;;artigo e SI lidos
+R0057;10.3390/ijms27073270;tipo_padrao;NR;;;"padroes do kit nao descritos; artigo e SI lidos"
+R0057;10.3390/ijms27073270;fdr;NA;;;
+R0057;10.3390/ijms27073270;min_peptideos;NA;;;
+R0057;10.3390/ijms27073270;jejum;valor;not fasting;Methods, 4.2;"LCR; ""Patients were not in fasting condition"""
+R0057;10.3390/ijms27073270;hemolise_ou_sangue_LCR;NR;;;artigo e SI lidos
+R0057;10.3390/ijms27073270;tempo_ate_congelamento;NR;;;"centrifugacao imediata, transporte em gelo, aliquotas em fase vapor de N2 liquido; sem tempo declarado"
+R0057;10.3390/ijms27073270;material_tubo;valor;"polypropylene collection tubes; Matrix ScrewTop V-Bottom polypropylene storage tubes";Methods, 4.2;aliquots 500 uL
+R0076;10.1038/s41398-026-03933-7;tipo_qc;valor;pooled QC (equal aliquots of all samples), inserted every 10 samples;Methods, Plasma collection / Quality control;
+R0076;10.1038/s41398-026-03933-7;cv_qc_pct;valor;30;Methods, Quality control;limite: metabolitos com CV>30% nos QC removidos
+R0076;10.1038/s41398-026-03933-7;volume_uL;valor;50;SI 41398_2026_3933_MOESM1_ESM.docx, Supplementary Methods (extractions);50 uL plasma em ambas as extracoes
+R0076;10.1038/s41398-026-03933-7;lod_loq;NR;;;
+R0076;10.1038/s41398-026-03933-7;curva_calibracao;valor;nenhuma (relative quantification: MRM peak area taken as relative abundance);Methods, metabolite quantification (MRM, before Quality control);'The peak area (Area) of each chromatographic peak represented the relative abundance of the corresponding metabolite'
+R0076;10.1038/s41398-026-03933-7;n_pontos_curva;NR;;;
+R0076;10.1038/s41398-026-03933-7;tipo_padrao;valor;internal standard mixture in lipid extraction (composition not stated);SI 41398_2026_3933_MOESM1_ESM.docx, hydrophobic extraction;hydrophilic extraction: no IS mentioned
+R0076;10.1038/s41398-026-03933-7;fdr;NA;;;
+R0076;10.1038/s41398-026-03933-7;min_peptideos;NA;;;
+R0076;10.1038/s41398-026-03933-7;jejum;NR;;;
+R0076;10.1038/s41398-026-03933-7;hemolise_ou_sangue_LCR;NR;;;
+R0076;10.1038/s41398-026-03933-7;tempo_ate_congelamento;NR;;;"centrifuged then stored -80 C; no delay stated"
+R0076;10.1038/s41398-026-03933-7;material_tubo;NR;;;
+R0100;10.1002/dad2.70278;tipo_qc;NR;;"Methods; SI Supplementary method 1 (read)";pooled CSF used only to build the DIA spectral library, not as analytical QC
+R0100;10.1002/dad2.70278;cv_qc_pct;NR;;"Methods; SI read";
+R0100;10.1002/dad2.70278;volume_uL;valor;35;SI DAD2-18-e70278-s002 Supplementary method 1, Discovery cohort;"discovery (in-gel digestion) 35 uL; replication 1: 40 uL (in-solution); replication 2: 0.5 mL before MARS depletion, 20 uL after concentration"
+R0100;10.1002/dad2.70278;lod_loq;NR;;"Methods; SI read";
+R0100;10.1002/dad2.70278;curva_calibracao;NR;;"Methods; SI read";label-free DIA, median-centered
+R0100;10.1002/dad2.70278;n_pontos_curva;NR;;"Methods; SI read";
+R0100;10.1002/dad2.70278;tipo_padrao;NR;;"Methods; SI Supplementary method 1 (read)";no spiked standards reported
+R0100;10.1002/dad2.70278;fdr;valor;0.01;SI DAD2-18-e70278-s002 Supplementary method 1, Data processing;"1% FDR on peptide and protein IDs (MaxQuant, DDA library); Spectronaut Q-value filter with default settings"
+R0100;10.1002/dad2.70278;min_peptideos;NR;;"Methods; SI read";minimum peptide length 7 aa only
+R0100;10.1002/dad2.70278;jejum;NA;;;
+R0100;10.1002/dad2.70278;hemolise_ou_sangue_LCR;NR;;"Methods; SI read";
+R0100;10.1002/dad2.70278;tempo_ate_congelamento;NR;;;"R32: partial time only: centrifuged within 2 h of collection, then aliquoted and stored at -80 C; collection-to-freezing interval not stated"
+R0100;10.1002/dad2.70278;material_tubo;valor;polypropylene tubes (collection and aliquots);Methods, CSF collection and biomarker measurements;
+R0101;10.1002/acn3.70272;tipo_qc;valor;pooled CSF humano (BioIVT) como Process QC (PQC), intercalado, 3 PQC por lote de deplecao;Methods, Sample Preparation and Analysis;
+R0101;10.1002/acn3.70272;cv_qc_pct;valor;16;Results, Reliability of Proteomic Biomarkers Across Peptide Ions;mediana do CV de intensidade de transicao nos PQC (0.16), analise MRM
+R0101;10.1002/acn3.70272;volume_uL;valor;100;Methods, Sample Preparation and Analysis;100 uL de LCR filtrado e depletado (MARS14)
+R0101;10.1002/acn3.70272;lod_loq;NR;;;"criterio S/N>3 para aceitar transicao, sem LOD/LOQ declarado; artigo e SI (tabela de resultados, uma aba) lidos"
+R0101;10.1002/acn3.70272;curva_calibracao;valor;nenhuma (light/heavy ratio to SIL peptides (log-L/H ratio));Methods, Sample Preparation and Analysis;"R38: 'average log-Light/Heavy-ratio (log-L/H ratio) for each sample'; 'This assay determined relative quantifications of proteins'"
+R0101;10.1002/acn3.70272;n_pontos_curva;NR;;;
+R0101;10.1002/acn3.70272;tipo_padrao;valor;peptideos SIL (JPT), ate 5 por proteina, misturados e adicionados;Methods, Sample Preparation and Analysis;"razao L/H; criterios: S/N>3, co-eluicao, razao de area dentro de 60%"
+R0101;10.1002/acn3.70272;fdr;NR;;;"FDR de Benjamini-Hochberg so para valores de p (LMM); FDR de identificacao nao declarado (discovery remetido a ref. 26)"
+R0101;10.1002/acn3.70272;min_peptideos;NR;;;
+R0101;10.1002/acn3.70272;jejum;NA;;;"matriz so LCR; texto relata LP pela manha apos jejum noturno (Methods, Samples)"
+R0101;10.1002/acn3.70272;hemolise_ou_sangue_LCR;NR;;;artigo e SI lidos
+R0101;10.1002/acn3.70272;tempo_ate_congelamento;NR;;;"so 'samples were centrifuged and aliquoted using a standardized protocol'; sem tempo"
+R0101;10.1002/acn3.70272;material_tubo;NR;;;
+R0106;10.1021/acs.jproteome.6c00231;tipo_qc;NR;;;"texto e SI (PDF) lidos; sem QC pool/replicata descritos"
+R0106;10.1021/acs.jproteome.6c00231;cv_qc_pct;NR;;;
+R0106;10.1021/acs.jproteome.6c00231;volume_uL;valor;100;Methods, Sample Preparation for Deep Plasma Proteomics;plasma, for nanoparticle enrichment
+R0106;10.1021/acs.jproteome.6c00231;lod_loq;NR;;;
+R0106;10.1021/acs.jproteome.6c00231;curva_calibracao;valor;"nenhuma (relative quantification with endogenous peptides; heavy peptides not available)";Methods, PRM Proteomics Analysis;'relative quantification was performed using endogenous peptides, as stable isotope-labeled heavy peptides were not yet available'
+R0106;10.1021/acs.jproteome.6c00231;n_pontos_curva;NR;;;sem curva
+R0106;10.1021/acs.jproteome.6c00231;tipo_padrao;valor;none (no stable isotope-labeled standards used);Methods, PRM Proteomics Analysis;'stable isotope-labeled heavy peptides were not yet available'
+R0106;10.1021/acs.jproteome.6c00231;fdr;valor;0.01;Methods, Data analysis (Spectronaut 17);"1% at peptide level; DIA discovery"
+R0106;10.1021/acs.jproteome.6c00231;min_peptideos;NR;;;
+R0106;10.1021/acs.jproteome.6c00231;jejum;NR;;;
+R0106;10.1021/acs.jproteome.6c00231;hemolise_ou_sangue_LCR;NR;;;
+R0106;10.1021/acs.jproteome.6c00231;tempo_ate_congelamento;NR;;;"SI Supporting Methods 1: centrifuged 3,000 rpm 10 min, aliquoted, stored at -80 C; sem intervalo"
+R0106;10.1021/acs.jproteome.6c00231;material_tubo;valor;EDTA-coated tubes;Methods, Study Population and Sample Collection;SI: plasma transferred to a fresh tube with protease inhibitor cocktail
+R0112;10.1080/19490976.2026.2649487;tipo_qc;valor;"20% of the whole set re-run as repeatability QC; blanks between serum and calibration injections";SI KGMI_A_2649487_SM3838.docx, 1.4 Method Performance;
+R0112;10.1080/19490976.2026.2649487;cv_qc_pct;NR;;;"no CV in article or SI; SI lido (SM3837 xlsb = tabela de correlacao metabolito x genero microbiano; SM3838.docx lido)"
+R0112;10.1080/19490976.2026.2649487;volume_uL;NR;;;"'Serum samples were diluted with methanol at a ratio of 1:10 (v/v)', serum volume not stated; SI lido (SM3837 xlsb = tabela de correlacao metabolito x genero microbiano; SM3838.docx lido)"
+R0112;10.1080/19490976.2026.2649487;lod_loq;NR;;;"'<LOD' used in SI Table S3 without a value; SI lido (SM3837 xlsb = tabela de correlacao metabolito x genero microbiano; SM3838.docx lido)"
+R0112;10.1080/19490976.2026.2649487;curva_calibracao;valor;"external calibration; analyte:IS response ratio; r2 >= 0.99; standards run at start, middle and end of queue";SI KGMI_A_2649487_SM3838.docx, 1.2 and 1.4;
+R0112;10.1080/19490976.2026.2649487;n_pontos_curva;valor;8;SI KGMI_A_2649487_SM3838.docx, 1.2 Sample preparation;eight concentrations of pooled analyte calibration standards
+R0112;10.1080/19490976.2026.2649487;tipo_padrao;valor;isotope-labelled IS (lithocholic acid-d4, cholic acid-d4, TMA-d9 N-oxide, 13C3-15N TMA, L-methionine-d4);"Methods, Metabolite profiling; SI 1.2";p-toluenesulfonic acid (non-labelled) used as IS for p-cresol metabolites
+R0112;10.1080/19490976.2026.2649487;fdr;NA;;;
+R0112;10.1080/19490976.2026.2649487;min_peptideos;NA;;;
+R0112;10.1080/19490976.2026.2649487;jejum;valor;overnight fasted;Methods, 2.1 participants;
+R0112;10.1080/19490976.2026.2649487;hemolise_ou_sangue_LCR;NR;;;"not in text or SI; SI lido (SM3837 xlsb = tabela de correlacao metabolito x genero microbiano; SM3838.docx lido)"
+R0112;10.1080/19490976.2026.2649487;tempo_ate_congelamento;NR;;;"only 'Aliquoted serum was stored at -80 C', no interval; SI lido (SM3837 xlsb = tabela de correlacao metabolito x genero microbiano; SM3838.docx lido)"
+R0112;10.1080/19490976.2026.2649487;material_tubo;valor;clot-activating gel tubes;SI KGMI_A_2649487_SM3838.docx, 1.1 Sample collection;
+R0125;10.3390/metabo16060377;tipo_qc;valor;pooled QC (mix of all samples), processed with study samples;Methods, 2.3;
+R0125;10.3390/metabo16060377;cv_qc_pct;NR;;;artigo e SI (so fluxograma, imagem) lidos
+R0125;10.3390/metabo16060377;volume_uL;NR;;;"volume de plasma para extracao nao declarado (cita SOP [19]); SI e imagem de fluxograma"
+R0125;10.3390/metabo16060377;lod_loq;NR;;;artigo e SI lidos
+R0125;10.3390/metabo16060377;curva_calibracao;NR;;;"artigo e SI lidos; plataforma GC-MS ""targeted analysis methods"" sem curva descrita"
+R0125;10.3390/metabo16060377;n_pontos_curva;NR;;;artigo e SI lidos
+R0125;10.3390/metabo16060377;tipo_padrao;NR;;;"padroes citados apenas como ""QC standards"" para eficiencia de derivatizacao (GC-MS); sem padroes internos descritos"
+R0125;10.3390/metabo16060377;fdr;NA;;;
+R0125;10.3390/metabo16060377;min_peptideos;NA;;;
+R0125;10.3390/metabo16060377;jejum;valor;>=12 h;Methods, 2.2;"""fast overnight (>=12 h)"""
+R0125;10.3390/metabo16060377;hemolise_ou_sangue_LCR;NR;;;"exclusao de 11 por volume insuficiente ou falha de QC, sem criterio de hemolise; artigo e SI lidos"
+R0125;10.3390/metabo16060377;tempo_ate_congelamento;NR;;;"centrifugacao imediata a 4 C, aliquotas a -80 C; tempo ate congelamento nao declarado"
+R0125;10.3390/metabo16060377;material_tubo;valor;"BD vacuum EDTA tube; 1.5 mL Eppendorf aliquots";Methods, 2.2;
+R0140;10.1002/alz.70182;tipo_qc;NR;;;
+R0140;10.1002/alz.70182;cv_qc_pct;NR;;;
+R0140;10.1002/alz.70182;volume_uL;valor;20;Methods, Quantitative measurement of blood metabolites;"HM Meta: 20 uL; lipids: 120 uL; hormones/vitamins 250 uL; water-soluble vit/TMAO 200 uL"
+R0140;10.1002/alz.70182;lod_loq;NR;;;
+R0140;10.1002/alz.70182;curva_calibracao;valor;external calibration curves from serial dilutions of standards (HM Meta and Lipids assays);Methods, Quantitative measurement of blood metabolites;
+R0140;10.1002/alz.70182;n_pontos_curva;NR;;;levels not stated
+R0140;10.1002/alz.70182;tipo_padrao;valor;"internal standard solutions + authentic standards (HM Meta); SPLASH LIPIDOMIX IS (lipids)";Methods, Quantitative measurement of blood metabolites;isotope correction LICAR for lipids
+R0140;10.1002/alz.70182;fdr;NA;;;
+R0140;10.1002/alz.70182;min_peptideos;NA;;;
+R0140;10.1002/alz.70182;jejum;NR;;;
+R0140;10.1002/alz.70182;hemolise_ou_sangue_LCR;valor;hemolyzed samples discarded (criterion not specified);Methods, Blood sample collection;
+R0140;10.1002/alz.70182;tempo_ate_congelamento;NR;;;
+R0140;10.1002/alz.70182;material_tubo;valor;"EDTA tubes (collection); light-protected EP tubes (plasma storage)";Methods, Blood sample collection;
+R0142;10.1016/j.ebiom.2025.105826;tipo_qc;valor;pooled plasma every 20 samples, blanks every 40, NIST SRM 1950 plasma every 40;Methods, Lipidomic profiling;
+R0142;10.1016/j.ebiom.2025.105826;cv_qc_pct;NR;;"Methods; SI mmc1/mmc2 (read)";
+R0142;10.1016/j.ebiom.2025.105826;volume_uL;valor;10;Methods, Lipidomic profiling;"text says serum samples (10 uL) although ADNI samples were plasma; + 90 uL butanol:methanol and 10 uL IS mix"
+R0142;10.1016/j.ebiom.2025.105826;lod_loq;NR;;"Methods; SI mmc2 Supp. Tables 1-14 (read)";
+R0142;10.1016/j.ebiom.2025.105826;curva_calibracao;NR;;"Methods; SI read";"dMRM with class-specific IS; NIST SRM 1950 correction factors; no calibration curve or quantification method described; 'SIM measurements provide better relative quantification' compares SIM vs NL transitions, not the study's method (R38: not described = NR)"
+R0142;10.1016/j.ebiom.2025.105826;n_pontos_curva;NR;;"Methods; SI read";
+R0142;10.1016/j.ebiom.2025.105826;tipo_padrao;valor;mix of non-physiological and stable isotope-labelled lipid standards (class-specific);"Methods, Lipidomic profiling; SI mmc2 Supplementary Table 4";
+R0142;10.1016/j.ebiom.2025.105826;fdr;NA;;;
+R0142;10.1016/j.ebiom.2025.105826;min_peptideos;NA;;;
+R0142;10.1016/j.ebiom.2025.105826;jejum;valor;fasting status recorded as covariate (ADNI baseline: ~95% fasted);Table 1 (Fasting % Yes: 94.8-96.4%);fasting duration not stated
+R0142;10.1016/j.ebiom.2025.105826;hemolise_ou_sangue_LCR;NR;;"Methods; SI read";
+R0142;10.1016/j.ebiom.2025.105826;tempo_ate_congelamento;NR;;"Methods; SI read";
+R0142;10.1016/j.ebiom.2025.105826;material_tubo;NR;;"Methods; SI read";
+R0151;10.3390/cells14151195;tipo_qc;FI;;;"SI (Supplementary Tables S1-S13/Figuras) nao obtido (PDF da biblioteca); nao encontrado no texto principal; ELISA em triplicata"
+R0151;10.3390/cells14151195;cv_qc_pct;FI;;;"SI (Supplementary Tables S1-S13/Figuras) nao obtido (PDF da biblioteca); nao encontrado no texto principal"
+R0151;10.3390/cells14151195;volume_uL;valor;10;Methods 2.5.1 High-Abundance Protein Depletion;10 uL de soro para deplecao
+R0151;10.3390/cells14151195;lod_loq;FI;;;"SI (Supplementary Tables S1-S13/Figuras) nao obtido (PDF da biblioteca); nao encontrado no texto principal"
+R0151;10.3390/cells14151195;curva_calibracao;FI;;;"SI (Supplementary Tables S1-S13/Figuras) nao obtido (PDF da biblioteca); nao encontrado no texto principal; ELISAs in-house descritos sem curva"
+R0151;10.3390/cells14151195;n_pontos_curva;FI;;;"SI (Supplementary Tables S1-S13/Figuras) nao obtido (PDF da biblioteca); nao encontrado no texto principal"
+R0151;10.3390/cells14151195;tipo_padrao;FI;;;"SI (Supplementary Tables S1-S13/Figuras) nao obtido (PDF da biblioteca); nao encontrado no texto principal"
+R0151;10.3390/cells14151195;fdr;FI;;;"SI (Supplementary Tables S1-S13/Figuras) nao obtido (PDF da biblioteca); nao encontrado no texto principal; 'FDR applied for multiple testing' (Methods 2.5.4) so p-valores, FDR de identificacao MaxQuant nao declarado"
+R0151;10.3390/cells14151195;min_peptideos;FI;;;"SI (Supplementary Tables S1-S13/Figuras) nao obtido (PDF da biblioteca); nao encontrado no texto principal"
+R0151;10.3390/cells14151195;jejum;FI;;;"SI (Supplementary Tables S1-S13/Figuras) nao obtido (PDF da biblioteca); nao encontrado no texto principal"
+R0151;10.3390/cells14151195;hemolise_ou_sangue_LCR;FI;;;"SI (Supplementary Tables S1-S13/Figuras) nao obtido (PDF da biblioteca); nao encontrado no texto principal"
+R0151;10.3390/cells14151195;tempo_ate_congelamento;FI;;;"SI (Supplementary Tables S1-S13/Figuras) nao obtido (PDF da biblioteca); nao encontrado no texto principal; texto: coagulacao 30-36 min, centrifugacao, aliquotas a -80 C, sem tempo ate congelamento"
+R0151;10.3390/cells14151195;material_tubo;valor;"soro: tubos red-top com silicone (4 mL); plasma: tubos EDTA 9 mL";Methods 2.4 Blood Collection and Serum Extraction;
+R0173;10.1002/alz.70631;tipo_qc;valor;pooled QC every 20 study samples;Methods, Lipidomics extraction;
+R0173;10.1002/alz.70631;cv_qc_pct;NR;;;texto e SI lidos
+R0173;10.1002/alz.70631;volume_uL;valor;10;Methods, Lipidomics extraction;"10 uL plasma (100 uL of 1:10 dilution); GlcSph 75 uL; gangliosides 100 uL"
+R0173;10.1002/alz.70631;lod_loq;NR;;;
+R0173;10.1002/alz.70631;curva_calibracao;valor;nenhuma (AUC normalized to AUC of internal standards (semi-targeted));Methods, Lipidomics LC-MS/MS analysis;R38: 'Semi-targeted quantification was performed by normalizing the area under the curve (AUC) to the AUC of internal standards'
+R0173;10.1002/alz.70631;n_pontos_curva;NR;;;
+R0173;10.1002/alz.70631;tipo_padrao;valor;"stable isotope-labeled/odd-chain IS: SPLASH II LIPIDOMIX, Cer(d18:1-d7/15:0); GlcSph-d5";"Methods, Lipidomics extraction; Glucosylsphingosine extraction";
+R0173;10.1002/alz.70631;fdr;NA;;;sem proteomica
+R0173;10.1002/alz.70631;min_peptideos;NA;;;sem proteomica
+R0173;10.1002/alz.70631;jejum;NR;;;"amostras de repositorio (NCRAD/UCSF); coleta nao descrita"
+R0173;10.1002/alz.70631;hemolise_ou_sangue_LCR;NR;;;
+R0173;10.1002/alz.70631;tempo_ate_congelamento;NR;;;
+R0173;10.1002/alz.70631;material_tubo;NR;;;polipropileno citado apenas para tubos de extracao, tubo de coleta/armazenamento nao descrito
+R0175;10.3390/ijms27010015;tipo_qc;valor;repeated measurements of samples (intra-sample variability);Results 2.1;"no pooled QC described; also neuroCombat batch correction"
+R0175;10.3390/ijms27010015;cv_qc_pct;NR;;;feature-inclusion filter, not a QC precision figure: proteins 'showed intra-sample variability below 20% in repeated measurements' (Results 2.1)
+R0175;10.3390/ijms27010015;volume_uL;valor;10;Methods 4.2 (plasma, 10 uL);
+R0175;10.3390/ijms27010015;lod_loq;NR;;;"only ""validated according to ICH Bioanalytical Method Validation guidelines [39]"", no values; SI S1-S8 read"
+R0175;10.3390/ijms27010015;curva_calibracao;valor;"calibration curves, 1/(x*x)-weighted linear regression, Skyline; SIS peptide standards (BAK 125)";Methods 4.2;
+R0175;10.3390/ijms27010015;n_pontos_curva;NR;;;SI S1-S8 read
+R0175;10.3390/ijms27010015;tipo_padrao;valor;stable isotope-labelled synthetic peptide standards (SIS, BAK 125 kit);Methods 4.2;
+R0175;10.3390/ijms27010015;fdr;NR;;;"only Benjamini-Hochberg q for differential statistics, not identification FDR; targeted MRM; SI read"
+R0175;10.3390/ijms27010015;min_peptideos;NR;;;SI read
+R0175;10.3390/ijms27010015;jejum;NR;;;"blood collection not described; refs [31,34] cited without data; SI read"
+R0175;10.3390/ijms27010015;hemolise_ou_sangue_LCR;NR;;;SI read
+R0175;10.3390/ijms27010015;tempo_ate_congelamento;NR;;;SI read
+R0175;10.3390/ijms27010015;material_tubo;NR;;;SI read
+R0178;10.1038/s44321-025-00272-w;tipo_qc;valor;"pooled CSF QC samples (n=3 screening; n=7 validation PRM); StdPep spike";"Results (screening and validation); Methods, Statistics";CSF pool also for method evaluation (5 replicates)
+R0178;10.1038/s44321-025-00272-w;cv_qc_pct;valor;15;Results, validation cohort PRM;"""CV < 15%, n = 7"" (QC samples); screening: median CV <22% in QCs (n=3); PRM intra-assay <13% (Table 2)"
+R0178;10.1038/s44321-025-00272-w;volume_uL;valor;200;Methods, Sample preparation;CSF
+R0178;10.1038/s44321-025-00272-w;lod_loq;NR;;;"artigo e SI lidos; so estabilidade, linearidade de diluicao e variacao (Table 2)"
+R0178;10.1038/s44321-025-00272-w;curva_calibracao;valor;"nenhuma (L/H ratio to SISPep stable-isotope standard peptides; no curve)";"Results, Evaluation of candidates by targeted PRM; figure legends";"'normalized to their respective stable isotope-labeled standard peptide (SISPep) indicated as light to heavy ratio (L/H ratio)'; dilution-series linearity 1:2-1:8 only"
+R0178;10.1038/s44321-025-00272-w;n_pontos_curva;NR;;;artigo e SI lidos
+R0178;10.1038/s44321-025-00272-w;tipo_padrao;valor;"stable isotope-labeled standard peptides (SISPep) for PRM; 5 non-human standard peptides (StdPep) for screening";"Methods, Sample preparation; Table EV1";
+R0178;10.1038/s44321-025-00272-w;fdr;valor;0.01;Methods, Screening analysis;"""peptide and protein FDR of 1%""; t-test permutation FDR 0.05 for stats"
+R0178;10.1038/s44321-025-00272-w;min_peptideos;NR;;;"peptidomica sem digestao; sem minimo de peptideos por proteina; artigo e SI lidos"
+R0178;10.1038/s44321-025-00272-w;jejum;NA;;;LCR
+R0178;10.1038/s44321-025-00272-w;hemolise_ou_sangue_LCR;NR;;;"Qalb correlacionado, peptideos de albumina excluidos como derivados do sangue, sem criterio de contaminacao; artigo e SI lidos"
+R0178;10.1038/s44321-025-00272-w;tempo_ate_congelamento;valor;<=2 h;Methods, Patients;"""centrifuged and stored at -80 C within 2 h"""
+R0178;10.1038/s44321-025-00272-w;material_tubo;valor;polypropylene tubes;Methods, Patients;
+R0188;10.1007/s11306-025-02372-7;tipo_qc;NR;;;SI MOESM1-4 lidos: sem QC
+R0188;10.1007/s11306-025-02372-7;cv_qc_pct;NR;;;
+R0188;10.1007/s11306-025-02372-7;volume_uL;valor;50;Methods, Blood sampling and metabolite extraction;
+R0188;10.1007/s11306-025-02372-7;lod_loq;NR;;;
+R0188;10.1007/s11306-025-02372-7;curva_calibracao;valor;one-point calibration with authentic external standards (CE-TOFMS);Methods, Metabolome analysis;
+R0188;10.1007/s11306-025-02372-7;n_pontos_curva;valor;1;Methods, Metabolome analysis;one-point
+R0188;10.1007/s11306-025-02372-7;tipo_padrao;valor;"internal standards (HMT H3304-1002) + authentic external standards; no stable-isotope-labeled";Methods, Blood sampling / Metabolome analysis;
+R0188;10.1007/s11306-025-02372-7;fdr;NA;;;
+R0188;10.1007/s11306-025-02372-7;min_peptideos;NA;;;
+R0188;10.1007/s11306-025-02372-7;jejum;valor;before breakfast;Methods, Blood sampling and metabolite extraction;"jejum nao declarado explicitamente; duracao nao informada"
+R0188;10.1007/s11306-025-02372-7;hemolise_ou_sangue_LCR;NR;;;
+R0188;10.1007/s11306-025-02372-7;tempo_ate_congelamento;NR;;;"centrifuged 1500 g 15 min then -80 C; no delay stated"
+R0188;10.1007/s11306-025-02372-7;material_tubo;NR;;;
+R0196;10.1016/j.neurot.2025.e00756;tipo_qc;NR;;"Methods; SI mmc1 (clinical tables, read)";"only randomized order and one batch per cohort; no QC samples mentioned"
+R0196;10.1016/j.neurot.2025.e00756;cv_qc_pct;NR;;"Methods; SI read";
+R0196;10.1016/j.neurot.2025.e00756;volume_uL;valor;20;Methods, Sample preparation and instrumental analysis;"small-molecule metabolomics 20 uL serum; lipidomics: 10 uL"
+R0196;10.1016/j.neurot.2025.e00756;lod_loq;NR;;"Methods; SI read";
+R0196;10.1016/j.neurot.2025.e00756;curva_calibracao;valor;external calibration with stock calibration solutions of authentic standards (Q600 kit, TMBQ software quantification);"Methods, Chemicals and reagents; Data processing";curve design not described
+R0196;10.1016/j.neurot.2025.e00756;n_pontos_curva;NR;;"Methods; SI read";
+R0196;10.1016/j.neurot.2025.e00756;tipo_padrao;valor;internal standard solution (nature not stated) plus authentic standards for calibration;Methods, Sample preparation and instrumental analysis;isotope labelling not stated
+R0196;10.1016/j.neurot.2025.e00756;fdr;NA;;;
+R0196;10.1016/j.neurot.2025.e00756;min_peptideos;NA;;;
+R0196;10.1016/j.neurot.2025.e00756;jejum;valor;fasting, morning blood draw without any food or drink;Methods, Sample collection;fasting duration not stated
+R0196;10.1016/j.neurot.2025.e00756;hemolise_ou_sangue_LCR;NR;;"Methods; SI read";
+R0196;10.1016/j.neurot.2025.e00756;tempo_ate_congelamento;NR;;;"R32: partial time only: 30 min at room temperature, centrifuged 5 min at 4 C, supernatant stored at -80 C; collection-to-freezing interval not stated"
+R0196;10.1016/j.neurot.2025.e00756;material_tubo;NR;;"Methods; SI read";"""collected with tubes"", type not specified"
+R0199;10.1186/s13195-025-01789-5;tipo_qc;FI;;;"MOESM2.xlsx truncado na origem; texto integral e MOESM1.docx (so legendas de figuras) lidos: campo nao encontrado (analise secundaria de conjuntos proteomicos publicos; so ELISA e feito pelos autores)"
+R0199;10.1186/s13195-025-01789-5;cv_qc_pct;FI;;;"MOESM2.xlsx truncado na origem; texto integral e MOESM1.docx (so legendas de figuras) lidos: campo nao encontrado (analise secundaria de conjuntos proteomicos publicos; so ELISA e feito pelos autores)"
+R0199;10.1186/s13195-025-01789-5;volume_uL;FI;;;"MOESM2.xlsx truncado na origem; texto integral e MOESM1.docx (so legendas de figuras) lidos: campo nao encontrado (analise secundaria de conjuntos proteomicos publicos; so ELISA e feito pelos autores)"
+R0199;10.1186/s13195-025-01789-5;lod_loq;FI;;;"MOESM2.xlsx truncado na origem; texto integral e MOESM1.docx (so legendas de figuras) lidos: campo nao encontrado (analise secundaria de conjuntos proteomicos publicos; so ELISA e feito pelos autores)"
+R0199;10.1186/s13195-025-01789-5;curva_calibracao;FI;;;"secondary analysis; Table 1 lists the source datasets' methods (TMT, DIA, PRM, LFQ, SomaScan), not this study's own quantification; MOESM2.xlsx truncado na origem"
+R0199;10.1186/s13195-025-01789-5;n_pontos_curva;FI;;;"MOESM2.xlsx truncado na origem; texto integral e MOESM1.docx (so legendas de figuras) lidos: campo nao encontrado (analise secundaria de conjuntos proteomicos publicos; so ELISA e feito pelos autores)"
+R0199;10.1186/s13195-025-01789-5;tipo_padrao;FI;;;"MOESM2.xlsx truncado na origem; texto integral e MOESM1.docx (so legendas de figuras) lidos: campo nao encontrado (analise secundaria de conjuntos proteomicos publicos; so ELISA e feito pelos autores)"
+R0199;10.1186/s13195-025-01789-5;fdr;FI;;;"MOESM2.xlsx truncado na origem; texto integral e MOESM1.docx (so legendas de figuras) lidos: campo nao encontrado (analise secundaria de conjuntos proteomicos publicos; so ELISA e feito pelos autores)"
+R0199;10.1186/s13195-025-01789-5;min_peptideos;FI;;;"MOESM2.xlsx truncado na origem; texto integral e MOESM1.docx (so legendas de figuras) lidos: campo nao encontrado (analise secundaria de conjuntos proteomicos publicos; so ELISA e feito pelos autores)"
+R0199;10.1186/s13195-025-01789-5;jejum;NA;;;matriz so LCR
+R0199;10.1186/s13195-025-01789-5;hemolise_ou_sangue_LCR;FI;;;"MOESM2.xlsx truncado na origem; texto integral e MOESM1.docx (so legendas de figuras) lidos: campo nao encontrado (analise secundaria de conjuntos proteomicos publicos; so ELISA e feito pelos autores)"
+R0199;10.1186/s13195-025-01789-5;tempo_ate_congelamento;FI;;;"MOESM2.xlsx truncado na origem; texto integral e MOESM1.docx (so legendas de figuras) lidos: campo nao encontrado (analise secundaria de conjuntos proteomicos publicos; so ELISA e feito pelos autores)"
+R0199;10.1186/s13195-025-01789-5;material_tubo;FI;;;"MOESM2.xlsx truncado na origem; texto integral e MOESM1.docx (so legendas de figuras) lidos: campo nao encontrado (analise secundaria de conjuntos proteomicos publicos; so ELISA e feito pelos autores)"
+R0219;10.1002/ana.27133;tipo_qc;valor;"10 samples prepared in duplicate (independent digestions) across plates; QC by hierarchical clustering vs duplicates";"Methods, Sample Preparation; Statistical Analysis";
+R0219;10.1002/ana.27133;cv_qc_pct;NR;;;"article and SI text read; SI Fig. S1 (embedded image in ANA-97-449-s001.docx) inspected: hierarchical clustering heatmap of duplicate digests, no CV value shown"
+R0219;10.1002/ana.27133;volume_uL;valor;50;Methods, Sample Preparation;CSF
+R0219;10.1002/ana.27133;lod_loq;NR;;;
+R0219;10.1002/ana.27133;curva_calibracao;NR;;;label-free DIA
+R0219;10.1002/ana.27133;n_pontos_curva;NR;;;
+R0219;10.1002/ana.27133;tipo_padrao;NR;;;nenhum padrao descrito
+R0219;10.1002/ana.27133;fdr;valor;0.01;Methods, Mass Spectrometry (DIA-NN v8);1% peptide FDR
+R0219;10.1002/ana.27133;min_peptideos;NR;;;
+R0219;10.1002/ana.27133;jejum;NA;;;matriz so LCR
+R0219;10.1002/ana.27133;hemolise_ou_sangue_LCR;NR;;;
+R0219;10.1002/ana.27133;tempo_ate_congelamento;NR;;;"R32: partial time only: 'All samples are processed within 2 hours from extraction' (centrifuged, transferred to polypropylene cryostorage tubes, stored at -80 C); collection-to-freezing interval not stated"
+R0219;10.1002/ana.27133;material_tubo;valor;polypropylene cryostorage tubes;Methods, Participants and Samples;
+R0244;10.1007/s00726-024-03442-1;tipo_qc;valor;pooled QC (equal volumes of samples mixed), one QC every certain number of samples;Methods, LC-MS analysis;
+R0244;10.1007/s00726-024-03442-1;cv_qc_pct;valor;30;"Methods, Quality control paragraph; SI Fig. S1";limit: RSD of amino acids in all QC samples <30%
+R0244;10.1007/s00726-024-03442-1;volume_uL;valor;100;Methods, sample preparation;
+R0244;10.1007/s00726-024-03442-1;lod_loq;NR;;;SI MOESM1-3 read (figure/table docx)
+R0244;10.1007/s00726-024-03442-1;curva_calibracao;NR;;;"concentrations in umol/L reported but curve not described; SI read"
+R0244;10.1007/s00726-024-03442-1;n_pontos_curva;NR;;;SI read
+R0244;10.1007/s00726-024-03442-1;tipo_padrao;valor;"amino-acid standards and isotopic standards (Sigma-Aldrich); standards used for retention-time adjustment and identification";Methods, Reagents and LC-MS/Statistical analysis;how isotopic standards were used (IS vs calibration) not stated
+R0244;10.1007/s00726-024-03442-1;fdr;NA;;;
+R0244;10.1007/s00726-024-03442-1;min_peptideos;NA;;;
+R0244;10.1007/s00726-024-03442-1;jejum;valor;12 h fasting;Methods, serum collection;
+R0244;10.1007/s00726-024-03442-1;hemolise_ou_sangue_LCR;NR;;;SI read
+R0244;10.1007/s00726-024-03442-1;tempo_ate_congelamento;NR;;;"only clot >= 30 min, centrifuge 10 min, then -80 C; total interval not stated"
+R0244;10.1007/s00726-024-03442-1;material_tubo;NR;;;"only generic ""centrifuge tube"" for extraction; collection tube not described"
+R0256;10.3389/fnagi.2024.1511437;tipo_qc;valor;QC samples in sample queue (composition not stated);Methods, 2.3.2;
+R0256;10.3389/fnagi.2024.1511437;cv_qc_pct;NR;;;artigo e SI lidos
+R0256;10.3389/fnagi.2024.1511437;volume_uL;NR;;;"volume de plasma da extracao nao declarado (1 mL e a aliquota coletada; 100 uL e reconstituicao)"
+R0256;10.3389/fnagi.2024.1511437;lod_loq;NR;;;artigo e SI lidos
+R0256;10.3389/fnagi.2024.1511437;curva_calibracao;valor;standard curves with internal-standard peak-area ratio (absolute quantification, H650 targeted);Methods, 2.5;"""Concentrations were then determined based on standard curves"""
+R0256;10.3389/fnagi.2024.1511437;n_pontos_curva;NR;;;artigo e SI lidos
+R0256;10.3389/fnagi.2024.1511437;tipo_padrao;valor;"internal standards (identity not specified); complete standards for each metabolite (H650 kit)";Methods, 2.3;
+R0256;10.3389/fnagi.2024.1511437;fdr;NA;;;
+R0256;10.3389/fnagi.2024.1511437;min_peptideos;NA;;;
+R0256;10.3389/fnagi.2024.1511437;jejum;valor;12 h;Methods, 2.3.1;"""following a 12-h fasting period"""
+R0256;10.3389/fnagi.2024.1511437;hemolise_ou_sangue_LCR;valor;"hemolysis cited among QC exclusion reasons; criterion not defined";Methods, 2.2;'due to quality control issues, such as hemolysis, only 271 plasma samples met the quality criteria'
+R0256;10.3389/fnagi.2024.1511437;tempo_ate_congelamento;valor;<=4 h;Methods, 2.3.1;"""stored at -80 C within 4 h post-collection""; dry ice"
+R0256;10.3389/fnagi.2024.1511437;material_tubo;NR;;;"tubo de coleta nao descrito; artigo e SI lidos"
+R0313;10.3390/metabo14070394;tipo_qc;valor;QC = pooled plasma spiked at low/mid/high (2.5, 12.5, 50 ng/mL);Methods 2.3;
+R0313;10.3390/metabo14070394;cv_qc_pct;FI;;;"SI nao obtido (library); Quality controls used to evaluate precision, sem CV no texto"
+R0313;10.3390/metabo14070394;volume_uL;valor;100;Methods 2.3;100 uL plasma + 300 uL MeOH
+R0313;10.3390/metabo14070394;lod_loq;FI;;;SI nao obtido (library)
+R0313;10.3390/metabo14070394;curva_calibracao;valor;external calibration (linear regression) with deuterated IS in calibrators;Methods 2.3;
+R0313;10.3390/metabo14070394;n_pontos_curva;valor;14;Methods 2.3;0.025-500 ng/mL
+R0313;10.3390/metabo14070394;tipo_padrao;valor;deuterated IS (d4-DCA, d4-GCA, d4-TCDCA) + authentic BA standards;Methods 2.3;
+R0313;10.3390/metabo14070394;fdr;NA;;;
+R0313;10.3390/metabo14070394;min_peptideos;NA;;;
+R0313;10.3390/metabo14070394;jejum;valor;>=8 h (overnight);Methods 2.2 participants/blood sampling;
+R0313;10.3390/metabo14070394;hemolise_ou_sangue_LCR;FI;;;SI nao obtido (library)
+R0313;10.3390/metabo14070394;tempo_ate_congelamento;FI;;;"SI nao obtido; texto: centrifuged within one hour, then -80 C"
+R0313;10.3390/metabo14070394;material_tubo;valor;"EDTA-containing tubes; plasma in 1.5 mL Eppendorf tube";Methods 2.2;
+R0324;10.1186/s12014-024-09507-3;tipo_qc;valor;QC = separate control CSF split into 10 aliquots (one per batch in 10 of 13 TMT batches), plus master pool in channel 131C for normalization;Methods, Sample preparation for the mass spectrometry analysis;SI MOESM3 Supp. Fig. S1 legend describes QC as equal protein from all 120 samples (inconsistent with Methods)
+R0324;10.1186/s12014-024-09507-3;cv_qc_pct;valor;20;Results, TMT-based quantification (Supplemental Figure S1C);">98.7% of proteins had CV <=20%; Discussion: CV <10% for most proteins"
+R0324;10.1186/s12014-024-09507-3;volume_uL;valor;220;Methods, Sample preparation for the mass spectrometry analysis;
+R0324;10.1186/s12014-024-09507-3;lod_loq;NR;;"Methods; SI MOESM1-4 (read)";
+R0324;10.1186/s12014-024-09507-3;curva_calibracao;valor;nenhuma (TMT 11-plex reporter-ion relative abundance);Methods, Database searches for peptide and protein identification;"R38: 'Reporter ion abundance was computed based on signal-to-noise (S/N) ratios'; 'relative abundance values for each sample were log2-transformed'"
+R0324;10.1186/s12014-024-09507-3;n_pontos_curva;NR;;"Methods; SI read";
+R0324;10.1186/s12014-024-09507-3;tipo_padrao;valor;"TMT master pool (equal-volume mix of all samples) as reference channel; no spiked-in standard reported";Methods, Sample preparation for the mass spectrometry analysis;
+R0324;10.1186/s12014-024-09507-3;fdr;valor;0.01;Methods, Database search / Proteome Discoverer;peptides and proteins filtered at 1% FDR
+R0324;10.1186/s12014-024-09507-3;min_peptideos;valor;1;Methods, Database search / Proteome Discoverer;protein groups with no unique peptides were filtered out (implied minimum of 1 unique peptide, no explicit number)
+R0324;10.1186/s12014-024-09507-3;jejum;NA;;;
+R0324;10.1186/s12014-024-09507-3;hemolise_ou_sangue_LCR;NR;;"Methods; SI read";
+R0324;10.1186/s12014-024-09507-3;tempo_ate_congelamento;NR;;"Methods, Collection of CSF samples; SI read";"spun 10 min, aliquoted, -80 C; no elapsed time; PDBP manual cited, not opened"
+R0324;10.1186/s12014-024-09507-3;material_tubo;valor;polypropylene vials;Methods, Collection of cerebrospinal fluid samples;
+R0334;10.1016/j.xinn.2023.100544;tipo_qc;valor;"replicatas biologicas (1 LCR + 1 soro por tipo de paciente, 7 lotes) e pool de amostra por lote TMT; PRM: replicatas tecnicas (11 LCR/16 soro) e pools de peptideos";Methods, Quality control of TMT-based / PRM proteome data;
+R0334;10.1016/j.xinn.2023.100544;cv_qc_pct;NR;;;CV <0.16 is for 7 biological replicates (TMT) and <0.15 for technical replicates (PRM), not for QC samples/pooled QC: 'median coefficients of variation (CVs) for 7 biological replicates below 0.16' (Methods, Quality control of TMT-based proteome data)
+R0334;10.1016/j.xinn.2023.100544;volume_uL;valor;100;Methods, Proteome analysis;"LCR 100 uL (resina 100 uL); soro: 4 uL"
+R0334;10.1016/j.xinn.2023.100544;lod_loq;NR;;;artigo e 7 arquivos SI lidos (mmc3/mmc5 truncados em 300 linhas)
+R0334;10.1016/j.xinn.2023.100544;curva_calibracao;valor;"nenhuma (TMT-based relative quantification (discovery); PRM)";"Results, Study design; Methods, Untargeted proteome analysis";"R38: 'we performed tandem mass tag (TMT)-based proteomic analysis of paired CSF and serum samples'; Simoa protein concentrations use a standard curve but that is the immunoassay layer, not MS"
+R0334;10.1016/j.xinn.2023.100544;n_pontos_curva;NR;;;
+R0334;10.1016/j.xinn.2023.100544;tipo_padrao;valor;"peptideos CiRT de tempo de retencao (15 LCR/13 soro no PRM); pool TMT como canal de referencia";"Methods, Targeted proteomics analysis; SI mmc1 Detailed methods p.5";nao ha peptideos isotopicos relatados
+R0334;10.1016/j.xinn.2023.100544;fdr;valor;0.01;SI mmc1 Detailed methods p.5;FDR 1% PSM, peptideo e proteina (Proteome Discoverer 2.4)
+R0334;10.1016/j.xinn.2023.100544;min_peptideos;NR;;;"PRM: 1-2 peptideos selecionados por proteina; sem minimo de aceitacao de identificacao"
+R0334;10.1016/j.xinn.2023.100544;jejum;NR;;;
+R0334;10.1016/j.xinn.2023.100544;hemolise_ou_sangue_LCR;NR;;;
+R0334;10.1016/j.xinn.2023.100544;tempo_ate_congelamento;NR;;;
+R0334;10.1016/j.xinn.2023.100544;material_tubo;NR;;;
+R0335;10.3233/jhd-231511;tipo_qc;valor;"pooled QC (extracted in parallel), injected every 5 samples; 10 conditioning injections";Methods, Metabolomic analyses;sem SI listado
+R0335;10.3233/jhd-231511;cv_qc_pct;NR;;;sem SI
+R0335;10.3233/jhd-231511;volume_uL;valor;100;Methods, Metabolomic analyses;CSF
+R0335;10.3233/jhd-231511;lod_loq;NR;;;sem SI
+R0335;10.3233/jhd-231511;curva_calibracao;NR;;;"sem SI; untargeted"
+R0335;10.3233/jhd-231511;n_pontos_curva;NR;;;sem SI
+R0335;10.3233/jhd-231511;tipo_padrao;valor;"isotopically labeled standards (phenylalanine-D8, biotin-D2; carnitine-D9, tryptophan-D3, valine-D8, inosine-15N4)";Methods, Metabolomic analyses;
+R0335;10.3233/jhd-231511;fdr;NA;;;sem proteomica
+R0335;10.3233/jhd-231511;min_peptideos;NA;;;sem proteomica
+R0335;10.3233/jhd-231511;jejum;NA;;;matriz so LCR
+R0335;10.3233/jhd-231511;hemolise_ou_sangue_LCR;NR;;;sem SI
+R0335;10.3233/jhd-231511;tempo_ate_congelamento;NR;;;"'flash frozen and stored at -80 C'; sem intervalo; sem SI"
+R0335;10.3233/jhd-231511;material_tubo;NR;;;sem SI
+R0389;10.1002/dad2.12402;tipo_qc;NR;;;"Table S1 includes a BSA peptide column but no QC described; SI read"
+R0389;10.1002/dad2.12402;cv_qc_pct;NR;;;SI read
+R0389;10.1002/dad2.12402;volume_uL;valor;100;Methods, Pre-analysis sample preparation;100 uL CSF mixed with IS
+R0389;10.1002/dad2.12402;lod_loq;NR;;;SI read
+R0389;10.1002/dad2.12402;curva_calibracao;valor;"nenhuma (peak-area ratio of tryptic to isotope-labelled peptide x IS concentration; no curve)";"Methods, PRM-MS; Immunoprecipitation and PRM-MS";"'The ratio of the sum of the product ion areas of tryptic to isotope-labeled peptide was used for quantification'; 'multiplying the ratio of the LC-MS peak areas with the concentration of the corresponding IS'"
+R0389;10.1002/dad2.12402;n_pontos_curva;NR;;;SI read
+R0389;10.1002/dad2.12402;tipo_padrao;valor;heavy isotope-labelled peptides (13C/15N K and L) for all target peptides plus uniformly 13C-labelled ubiquitin;Methods, Pre-analysis sample preparation;
+R0389;10.1002/dad2.12402;fdr;NR;;;"targeted PRM, no identification FDR reported; SI read"
+R0389;10.1002/dad2.12402;min_peptideos;NR;;;"47 peptides from 20 proteins; no minimum per protein stated; SI read"
+R0389;10.1002/dad2.12402;jejum;NA;;;
+R0389;10.1002/dad2.12402;hemolise_ou_sangue_LCR;NR;;;"CSF/serum albumin ratio reported for BBB, no blood-contamination criterion; SI read"
+R0389;10.1002/dad2.12402;tempo_ate_congelamento;NR;;;R35: no collection-to-freezing interval: immediately (aliquots stored at -80 C after centrifugation 2000 g, 10 min)
+R0389;10.1002/dad2.12402;material_tubo;NR;;;SI read
+R0414;10.3389/fmolb.2023.1305439;tipo_qc;valor;pooled QC (20 uL supernatant of each sample), injected every 6 samples;Methods, 2.4;
+R0414;10.3389/fmolb.2023.1305439;cv_qc_pct;valor;30;Methods, 2.5;limite: ions with RSD >30% in QC filtered
+R0414;10.3389/fmolb.2023.1305439;volume_uL;valor;50;Methods, 2.3;plasma
+R0414;10.3389/fmolb.2023.1305439;lod_loq;NR;;;artigo e SI lidos
+R0414;10.3389/fmolb.2023.1305439;curva_calibracao;NR;;;artigo e SI lidos
+R0414;10.3389/fmolb.2023.1305439;n_pontos_curva;NR;;;artigo e SI lidos
+R0414;10.3389/fmolb.2023.1305439;tipo_padrao;valor;internal standard(s) in acetonitrile (unspecified);Methods, 2.3;
+R0414;10.3389/fmolb.2023.1305439;fdr;NA;;;
+R0414;10.3389/fmolb.2023.1305439;min_peptideos;NA;;;
+R0414;10.3389/fmolb.2023.1305439;jejum;valor;fasting (morning), duration not stated;Methods, 2.2;"""fasting morning blood samples"""
+R0414;10.3389/fmolb.2023.1305439;hemolise_ou_sangue_LCR;NR;;;artigo e SI lidos
+R0414;10.3389/fmolb.2023.1305439;tempo_ate_congelamento;NR;;;"centrifugacao apos coleta, nitrogenio liquido e depois -80 C; tempo nao declarado"
+R0414;10.3389/fmolb.2023.1305439;material_tubo;valor;precooled EDTA anticoagulation tube;Methods, 2.2;
+R0415;10.1186/s13024-023-00657-w;tipo_qc;NR;;;SI MOESM1-6 lidos
+R0415;10.1186/s13024-023-00657-w;cv_qc_pct;NR;;;
+R0415;10.1186/s13024-023-00657-w;volume_uL;valor;15;Methods, SP3 sample preparation;"human CSF 15 uL + 15 uL STET; mouse CSF: 5 uL"
+R0415;10.1186/s13024-023-00657-w;lod_loq;NR;;;
+R0415;10.1186/s13024-023-00657-w;curva_calibracao;valor;nenhuma (label-free quantification (LFQ intensities));"Methods, Mass spectrometry data analysis and label free quantification; Statistical analysis";R38: 'LFQ values were used for relative quantification'
+R0415;10.1186/s13024-023-00657-w;n_pontos_curva;NR;;;
+R0415;10.1186/s13024-023-00657-w;tipo_padrao;valor;none (label-free quantification, LFQ);Methods, Sample preparation for MS / LFQ;
+R0415;10.1186/s13024-023-00657-w;fdr;valor;0.01;Methods, MS data analysis and LFQ;FDR 1% proteins and peptides
+R0415;10.1186/s13024-023-00657-w;min_peptideos;NR;;;"SI Info sheet: proteins in >=3 samples/group (not peptides); peptide counts per sample reported, no criterion"
+R0415;10.1186/s13024-023-00657-w;jejum;valor;"preferably fasted or low-fat diet; CSF 8-10 am";Methods, Human CSF (NCRAD SOP);"matriz so LCR (NA permitido); dado relatado"
+R0415;10.1186/s13024-023-00657-w;hemolise_ou_sangue_LCR;NR;;;"human CSF: none; mouse CSF ""visually controlled for blood contamination"""
+R0415;10.1186/s13024-023-00657-w;tempo_ate_congelamento;valor;<=60 min (snap frozen on dry ice, -80 C);Methods, Human CSF (NCRAD SOP);
+R0415;10.1186/s13024-023-00657-w;material_tubo;NR;;;"human CSF: only ""pre-cooled aliquot tubes"""
+R0427;10.1016/j.ebiom.2021.103793;tipo_qc;valor;pooled CSF QCs (two different QCs x four replicates per plate);"Methods, PRM-MS sample preparation; Assay validation";
+R0427;10.1016/j.ebiom.2021.103793;cv_qc_pct;valor;20;"Results, assay validation; Supp. Table 2/3";"acceptance limit: peptides with QC CV >20% excluded; per-peptide CVs in SI"
+R0427;10.1016/j.ebiom.2021.103793;volume_uL;valor;100;Methods, Sample preparation for PRM-MS;100 uL CSF + 25 uL IS
+R0427;10.1016/j.ebiom.2021.103793;lod_loq;valor;LOQ operationally CV <=20% in QC replicates, peptides below LOD excluded;Results, Peptide selection;no numeric LOD/LOQ given
+R0427;10.1016/j.ebiom.2021.103793;curva_calibracao;valor;method linearity: 4-fold serial dilutions of IS spiked in pooled CSF, 1/X2 weighted linear fit, back-calculated error limit 20%;"Methods, Assay validation; SI mmc1 Supp. Fig. 4-5";samples quantified by light/heavy peak area ratio to IS
+R0427;10.1016/j.ebiom.2021.103793;n_pontos_curva;FI;;SI mmc1 Supp. Fig. 4-5;number of dilution levels may appear only in SI figure plots (EMF graphics not readable)
+R0427;10.1016/j.ebiom.2021.103793;tipo_padrao;valor;31 heavy-isotope-labelled tryptic peptides (13C/15N at C-terminal R/K, JPT);Methods, Peptide standards;
+R0427;10.1016/j.ebiom.2021.103793;fdr;NR;;"Methods; SI read";targeted PRM, Skyline manual inspection
+R0427;10.1016/j.ebiom.2021.103793;min_peptideos;NR;;"Methods; SI read";
+R0427;10.1016/j.ebiom.2021.103793;jejum;NA;;;
+R0427;10.1016/j.ebiom.2021.103793;hemolise_ou_sangue_LCR;NR;;"Methods; SI read";
+R0427;10.1016/j.ebiom.2021.103793;tempo_ate_congelamento;NR;;"Methods, CSF samples; SI read";"centrifuged 2000 g 20 min 4 C, supernatant -80 C; no elapsed time"
+R0427;10.1016/j.ebiom.2021.103793;material_tubo;valor;polypropylene tubes;Methods, CSF samples;
+R0431;10.3390/ijms23147907;tipo_qc;valor;"replicata tecnica (todas as amostras em duplicata); sem pooled QC relatado";Methods 4.3;
+R0431;10.3390/ijms23147907;cv_qc_pct;NR;;;
+R0431;10.3390/ijms23147907;volume_uL;valor;10;Methods 4.2;10 uL de plasma nao depletado
+R0431;10.3390/ijms23147907;lod_loq;valor;LLOQ/ULOQ por proteina em fmol/uL (ex. afamina 31.6 / 32337.5);SI Supplementary Table S2, colunas LLOQ e ULOQ;proteinas fora dos limites excluidas (Methods 4.4)
+R0431;10.3390/ijms23147907;curva_calibracao;valor;curvas externas com mistura de peptideos light do kit, regressao linear ponderada 1/x2 (Skyline);Methods 4.2 e 4.3;calibracao por kit PeptiQuant
+R0431;10.3390/ijms23147907;n_pontos_curva;NR;;;"niveis nao informados; artigo e SI lidos"
+R0431;10.3390/ijms23147907;tipo_padrao;valor;peptideos isotopicos pesados (SIS) do kit PeptiQuant 125-protein (MRM Proteomics), adicionados a cada amostra;Methods 4.2;
+R0431;10.3390/ijms23147907;fdr;NR;;;"MRM direcionado; FDR de Benjamini-Hochberg so para testes estatisticos; sem FDR de identificacao"
+R0431;10.3390/ijms23147907;min_peptideos;NR;;;
+R0431;10.3390/ijms23147907;jejum;NR;;;
+R0431;10.3390/ijms23147907;hemolise_ou_sangue_LCR;NR;;;
+R0431;10.3390/ijms23147907;tempo_ate_congelamento;NR;;;"centrifugacao 4000 g, 10 min, 1 h apos a coleta, depois aliquotas a -80 C; tempo ate congelamento nao declarado"
+R0431;10.3390/ijms23147907;material_tubo;valor;tubos a vacuo K2-EDTA;Methods 4.2;
+R0433;10.3390/metabo12040277;tipo_qc;valor;pooled study QC + commercial pooled lab QC every 10 study samples and at start/end of batches;Methods, 4.1 Metabolomics;"sem SI proprio; detalhes em refs. [20,64]"
+R0433;10.3390/metabo12040277;cv_qc_pct;NR;;;sem SI
+R0433;10.3390/metabo12040277;volume_uL;valor;200;Methods, 4.1 Metabolomics;"untargeted Q-TOF layer, 200 uL CSF; lipidomics 100 uL; targeted volume not stated"
+R0433;10.3390/metabo12040277;lod_loq;NR;;;sem SI
+R0433;10.3390/metabo12040277;curva_calibracao;NR;;;"targeted: 'authentic compounds used to develop the assays' sem descricao de curva; sem SI"
+R0433;10.3390/metabo12040277;n_pontos_curva;NR;;;
+R0433;10.3390/metabo12040277;tipo_padrao;valor;"stable-isotope internal standards: 33 (targeted, Cambridge Isotope Labs); 54 isotope-labeled lipid IS (Sciex)";Methods, 4.1 Metabolomics;untargeted layer: none described
+R0433;10.3390/metabo12040277;fdr;NA;;;sem proteomica
+R0433;10.3390/metabo12040277;min_peptideos;NA;;;sem proteomica
+R0433;10.3390/metabo12040277;jejum;valor;fasting state, 09:00-11:00 h;Methods, 4 Materials and Methods (sample collection);matriz so LCR, mas jejum e relatado
+R0433;10.3390/metabo12040277;hemolise_ou_sangue_LCR;NR;;;sem SI
+R0433;10.3390/metabo12040277;tempo_ate_congelamento;valor;frozen immediately on dry ice at bedside, then -80 C;Methods, 4 Materials and Methods (sample collection);no numeric interval
+R0433;10.3390/metabo12040277;material_tubo;valor;"sterile polypropylene syringes; 0.5 mL polypropylene cryotubes";Methods, 4 Materials and Methods (sample collection);
+R0436;10.1371/journal.pone.0279315;tipo_qc;valor;"no QC sample type described; internal-standard recovery (mean 96%, range 68-129%) and IS CV reported";Methods, Metabolomic analysis;"literal description only; also SPE recovery 88% (68-99.9%); no pooled QC sample reported"
+R0436;10.1371/journal.pone.0279315;cv_qc_pct;NR;;;"no QC-sample CV reported; mean CV of internal standards 6.7% (range 4.4-9.7%) is an IS CV, not a QC CV"
+R0436;10.1371/journal.pone.0279315;volume_uL;valor;100;Methods, Metabolite extraction;
+R0436;10.1371/journal.pone.0279315;lod_loq;NR;;;SI S1-S6 read
+R0436;10.1371/journal.pone.0279315;curva_calibracao;valor;nenhuma (relative quantification: peak area normalized to IS level and sample volume);Methods, Metabolomic analysis;'normalized based on IS level and sample volume for relative quantification'
+R0436;10.1371/journal.pone.0279315;n_pontos_curva;NR;;;"no curve (relative quantification); SI read"
+R0436;10.1371/journal.pone.0279315;tipo_padrao;valor;internal standards by lipid category (sphingolipids: Avanti Cer/Sph Mixture II, 50 uM);"Methods, Metabolomic analysis; SI pone.0279315.s004.docx";labelling of IS not stated
+R0436;10.1371/journal.pone.0279315;fdr;NA;;;
+R0436;10.1371/journal.pone.0279315;min_peptideos;NA;;;
+R0436;10.1371/journal.pone.0279315;jejum;valor;fasting (duration not stated);Methods, Sample collection;
+R0436;10.1371/journal.pone.0279315;hemolise_ou_sangue_LCR;NR;;;SI read
+R0436;10.1371/journal.pone.0279315;tempo_ate_congelamento;NR;;;"plasma centrifuged 10 min, collected 10-12 h; interval to -80 C not stated"
+R0436;10.1371/journal.pone.0279315;material_tubo;valor;"Na-EDTA blood tube; plasma in Sarstedt screw-cap microtubes";Methods, Sample collection;
+R0449;10.1093/brain/awac041;tipo_qc;valor;pooled QC + long-term reference (LTR) serum + QC dilution series (UPLC-MS);"Methods, Metabolomics data; SI File007 p. 3";pooled QC/LTR every five injections (SI p. 5)
+R0449;10.1093/brain/awac041;cv_qc_pct;valor;30;"Methods, Metabolomics data; SI File007 p. 6";limite: RSD in pooled QC <30%
+R0449;10.1093/brain/awac041;volume_uL;valor;50;SI File007 p. 5;"serum, UPLC-MS; NMR: 300 uL"
+R0449;10.1093/brain/awac041;lod_loq;NR;;;artigo e SI lidos
+R0449;10.1093/brain/awac041;curva_calibracao;NR;;;"no calibration curve described (only QC dilution series for linearity); calibration method 'Other' in SI table; artigo e SI lidos"
+R0449;10.1093/brain/awac041;n_pontos_curva;NR;;;"serie de diluicao do QC com 6 niveis (100,80,60,40,20,1%) nao e curva de calibracao; artigo e SI lidos"
+R0449;10.1093/brain/awac041;tipo_padrao;valor;mixtures of method-specific authentic chemical standards (data-quality monitoring);SI File007 p. 5;
+R0449;10.1093/brain/awac041;fdr;NA;;;
+R0449;10.1093/brain/awac041;min_peptideos;NA;;;
+R0449;10.1093/brain/awac041;jejum;NR;;;artigo e SI lidos
+R0449;10.1093/brain/awac041;hemolise_ou_sangue_LCR;NR;;;artigo e SI lidos
+R0449;10.1093/brain/awac041;tempo_ate_congelamento;NR;;;"SI: armazenamento -80 C apos recepcao; coleta nao descrita"
+R0449;10.1093/brain/awac041;material_tubo;NR;;;artigo e SI lidos (96-well plates apenas no aliquotamento)
+R0457;10.1242/dmm.049492;tipo_qc;NR;;;
+R0457;10.1242/dmm.049492;cv_qc_pct;NR;;;
+R0457;10.1242/dmm.049492;volume_uL;valor;50;Methods, Metabolomics, patient serum;LC-MS injection 2 uL
+R0457;10.1242/dmm.049492;lod_loq;NR;;;
+R0457;10.1242/dmm.049492;curva_calibracao;valor;nenhuma (peak intensities normalized to L-tryptophan IS);Results, Metabolomics analysis of HD patients;"R38: 'The peak intensities of the detected metabolites were normalized to L-tryptophan used as the internal standard'; the word 'relative abundance' elsewhere (Discussion) was not used for this decision"
+R0457;10.1242/dmm.049492;n_pontos_curva;NR;;;
+R0457;10.1242/dmm.049492;tipo_padrao;valor;labelled L-tryptophan (normalization);Methods, Metabolomics, patient serum;yeast: 15N2-Trp, 13C3-pyruvate, 13C6-glucose, jasmonic acid
+R0457;10.1242/dmm.049492;fdr;NA;;;
+R0457;10.1242/dmm.049492;min_peptideos;NA;;;
+R0457;10.1242/dmm.049492;jejum;NR;;;
+R0457;10.1242/dmm.049492;hemolise_ou_sangue_LCR;NR;;;
+R0457;10.1242/dmm.049492;tempo_ate_congelamento;NR;;;
+R0457;10.1242/dmm.049492;material_tubo;NR;;;
+R0477;10.3233/jpd-213031;tipo_qc;valor;"pooled randomly selected CSF (5 aliquots in profiling; 8 QC samples in MRM)";"Methods, CSF profiling sample preparation; Results";
+R0477;10.3233/jpd-213031;cv_qc_pct;valor;15.2;Results, CSF profiling;"median CV of 313 proteins in QC; MRM transitions selected at CV <=20%"
+R0477;10.3233/jpd-213031;volume_uL;valor;150;Methods, CSF profiling sample preparation;"profiling 150 uL CSF (HAP depletion); MRM validation: 50 uL"
+R0477;10.3233/jpd-213031;lod_loq;valor;28 MRM peptides: LOD 0.0099-0.85 fmol/uL, LOQ 0.030-2.54 fmol/uL;SI jpd-12-jpd213031-s005.xlsx;LLOQ = lowest level with CV <20%
+R0477;10.3233/jpd-213031;curva_calibracao;valor;standard curves from serially diluted heavy SIS spiked into CSF, log-log linear regression of H/L ratio;"Methods, LC-MRM; SI s005";28 peptides by curves, 4 by L/H ratio, 20 label-free
+R0477;10.3233/jpd-213031;n_pontos_curva;valor;7;SI jpd-12-jpd213031-s005.xlsx (levels column);4-7 levels by peptide: L1-L4 (3), L1-L5 (9), L1-L6 (6), L1-L7 (9), L3-L6 (1)
+R0477;10.3233/jpd-213031;tipo_padrao;valor;stable isotope-labelled peptides (SIS, 13C/15N, Cambridge Research Biochemicals and QPrEST) plus equine cytochrome C;"Methods, MRM peptide standards; Sample preparation";
+R0477;10.3233/jpd-213031;fdr;valor;0.01;Methods, Data processing;FDR <1% (Progenesis QI for Proteomics, profiling)
+R0477;10.3233/jpd-213031;min_peptideos;valor;1;Methods, Data processing;ion matching requirement: 1 peptide/protein (also 2 fragments/peptide, 3 fragments/protein)
+R0477;10.3233/jpd-213031;jejum;NA;;;
+R0477;10.3233/jpd-213031;hemolise_ou_sangue_LCR;valor;samples excluded if hemoglobin >20x median Hemoglobin B (profiling) or >3 SD of high-abundance plasma proteins (MRM);Results, CSF profiling and MRM quality control;"PCA on 7 plasma proteins; also CytC outliers >2 SD"
+R0477;10.3233/jpd-213031;tempo_ate_congelamento;NR;;"Methods; SI read";
+R0477;10.3233/jpd-213031;material_tubo;NR;;"Methods; SI read";
+R0502;10.1002/mds.28391;tipo_qc;NR;;;"artigo lido; sem SI listado"
+R0502;10.1002/mds.28391;cv_qc_pct;NR;;;"artigo lido; sem SI listado"
+R0502;10.1002/mds.28391;volume_uL;valor;250;Experimental Procedures, Sample Preparation;250 uL de LCR carregados na coluna MARS-7 (260 uL filtrados)
+R0502;10.1002/mds.28391;lod_loq;NR;;;"artigo lido; sem SI listado"
+R0502;10.1002/mds.28391;curva_calibracao;valor;"nenhuma (label-free quantification; PENK single-point heavy-peptide spike)";"Methods, Mass Spectrometry Data Handling; Absolute Quantification of Proenkephalin";"R38: 'Label free quantification was applied for comparative proteomics'; PENK: heavy-labeled ELLETGDNR 6.25 pmol/250 uL spiked, peak area extracted, no curve described"
+R0502;10.1002/mds.28391;n_pontos_curva;NR;;;"artigo lido; sem SI listado"
+R0502;10.1002/mds.28391;tipo_padrao;valor;peptideo sintetico pesado ELLETGDNR (PENK) 6.25 pmol/250 uL LCR, so na quantificacao absoluta de PENK;Experimental Procedures, Absolute Quantification of Proenkephalin;descoberta label-free sem padroes
+R0502;10.1002/mds.28391;fdr;valor;0.01;Experimental Procedures, Mass Spectrometry Data Handling;FDR de identificacao 1% (MaxQuant/Andromeda, decoy)
+R0502;10.1002/mds.28391;min_peptideos;valor;2;Experimental Procedures, Mass Spectrometry Data Handling;'at least two matching peptides'
+R0502;10.1002/mds.28391;jejum;NA;;;matriz so LCR
+R0502;10.1002/mds.28391;hemolise_ou_sangue_LCR;NR;;;"artigo lido; sem SI listado; controles excluidos por analises de LCR 'significantly abnormal' (celulas, albumina...), sem criterio de sangue"
+R0502;10.1002/mds.28391;tempo_ate_congelamento;NR;;;"artigo lido; sem SI listado; so efeito de dias armazenados testado nos controles"
+R0502;10.1002/mds.28391;material_tubo;NR;;;"artigo lido; sem SI listado"
+R0508;10.3390/metabo11120860;tipo_qc;NR;;;texto e SI (PDF) lidos
+R0508;10.3390/metabo11120860;cv_qc_pct;NR;;;
+R0508;10.3390/metabo11120860;volume_uL;valor;10;Methods, 4.3 MS Analysis;"AbsoluteIDQ p180 (MS layer); NMR layer 100 uL"
+R0508;10.3390/metabo11120860;lod_loq;NR;;;
+R0508;10.3390/metabo11120860;curva_calibracao;NR;;;"kit p180; curva nao descrita"
+R0508;10.3390/metabo11120860;n_pontos_curva;NR;;;
+R0508;10.3390/metabo11120860;tipo_padrao;valor;"internal standard mix from AbsoluteIDQ p180 kit (composition not stated); NMR: TMSP";"Methods, 4.3 MS Analysis; 4.2 NMR Analysis";
+R0508;10.3390/metabo11120860;fdr;NA;;;sem proteomica
+R0508;10.3390/metabo11120860;min_peptideos;NA;;;sem proteomica
+R0508;10.3390/metabo11120860;jejum;NR;;;
+R0508;10.3390/metabo11120860;hemolise_ou_sangue_LCR;NR;;;
+R0508;10.3390/metabo11120860;tempo_ate_congelamento;NR;;;"stored at -80 C; sem intervalo"
+R0508;10.3390/metabo11120860;material_tubo;valor;EDTA as anticoagulant (plasma per SOP);Methods, 4.1 Participants and Sample Collection;
+R0527;10.3389/fimmu.2021.736260;tipo_qc;NR;;;"sem SI; ""samples with replicates averaged"" is not a QC; analysis ""as previously described (10)"""
+R0527;10.3389/fimmu.2021.736260;cv_qc_pct;NR;;;sem SI
+R0527;10.3389/fimmu.2021.736260;volume_uL;valor;40;Methods, Blood Sampling and Proteomics Analysis;40 uL serum diluted with 120 uL buffer A, MARS depletion
+R0527;10.3389/fimmu.2021.736260;lod_loq;NR;;;sem SI
+R0527;10.3389/fimmu.2021.736260;curva_calibracao;NR;;;"label-free discovery; sem SI"
+R0527;10.3389/fimmu.2021.736260;n_pontos_curva;NR;;;sem SI
+R0527;10.3389/fimmu.2021.736260;tipo_padrao;NR;;;sem SI
+R0527;10.3389/fimmu.2021.736260;fdr;NR;;;"only Benjamini-Hochberg adj. P for limma; no identification FDR; Proteome Discoverer/MaxQuant used; sem SI"
+R0527;10.3389/fimmu.2021.736260;min_peptideos;NR;;;sem SI
+R0527;10.3389/fimmu.2021.736260;jejum;NR;;;sem SI
+R0527;10.3389/fimmu.2021.736260;hemolise_ou_sangue_LCR;NR;;;sem SI
+R0527;10.3389/fimmu.2021.736260;tempo_ate_congelamento;NR;;;"serum centrifuged 10 min then stored -80 C; interval not stated; sem SI"
+R0527;10.3389/fimmu.2021.736260;material_tubo;valor;BD Vacutainer SST II Advance Tube #367958;Methods, Blood Sampling and Proteomics Analysis;
+R0531;10.3390/ijms222010903;tipo_qc;valor;pooled QC (10 uL from each of 61 plasma samples) per batch;Methods, 4.3;
+R0531;10.3390/ijms222010903;cv_qc_pct;NR;;;artigo e SI lidos
+R0531;10.3390/ijms222010903;volume_uL;valor;40;Methods, 4.2;plasma
+R0531;10.3390/ijms222010903;lod_loq;NR;;;artigo e SI lidos
+R0531;10.3390/ijms222010903;curva_calibracao;NR;;;artigo e SI lidos
+R0531;10.3390/ijms222010903;n_pontos_curva;NR;;;artigo e SI lidos
+R0531;10.3390/ijms222010903;tipo_padrao;valor;isotope-labeled internal standards: lysine-13C6, stearic acid-13C18 (1 ppm);Methods, 4.2;
+R0531;10.3390/ijms222010903;fdr;NA;;;
+R0531;10.3390/ijms222010903;min_peptideos;NA;;;
+R0531;10.3390/ijms222010903;jejum;valor;fasting, duration not stated;Methods, 4.2;"""Fasting blood was drawn"""
+R0531;10.3390/ijms222010903;hemolise_ou_sangue_LCR;NR;;;artigo e SI lidos
+R0531;10.3390/ijms222010903;tempo_ate_congelamento;NR;;;"centrifugacao 4 C e depois -80 C; tempo nao declarado"
+R0531;10.3390/ijms222010903;material_tubo;valor;EDTA-coated vacuum tubes;Methods, 4.2;
+R0539;10.1002/dad2.12167;tipo_qc;NR;;;"""after quality control"" sem detalhe; perfil Metabolon em estudo previo"
+R0539;10.1002/dad2.12167;cv_qc_pct;NR;;;
+R0539;10.1002/dad2.12167;volume_uL;NR;;;detalhes em estudo previo (Darst)
+R0539;10.1002/dad2.12167;lod_loq;NR;;;
+R0539;10.1002/dad2.12167;curva_calibracao;NR;;;
+R0539;10.1002/dad2.12167;n_pontos_curva;NR;;;
+R0539;10.1002/dad2.12167;tipo_padrao;NR;;;Metabolon: detalhes em estudo previo
+R0539;10.1002/dad2.12167;fdr;NA;;;
+R0539;10.1002/dad2.12167;min_peptideos;NA;;;
+R0539;10.1002/dad2.12167;jejum;valor;fasting (CSF and blood);Methods, CSF and plasma sample collection;
+R0539;10.1002/dad2.12167;hemolise_ou_sangue_LCR;NR;;;
+R0539;10.1002/dad2.12167;tempo_ate_congelamento;NR;;;"plasma pipetted off within 1 h of collection, stored -80 C; CSF no time"
+R0539;10.1002/dad2.12167;material_tubo;valor;EDTA tubes (plasma, WRAP);Methods, CSF and plasma sample collection;"ADRC heparin tubes (no plasma metabolomics); CSF tube not stated"
+R0557;10.1038/s41598-020-60457-w;tipo_qc;NR;;Methods;sem SI (no mention of Supplementary in text)
+R0557;10.1038/s41598-020-60457-w;cv_qc_pct;NR;;Methods;sem SI (no mention of Supplementary in text)
+R0557;10.1038/s41598-020-60457-w;volume_uL;valor;80;Methods, Lipid extraction;"80 uL serum, Bligh and Dyer; 10 uL injected"
+R0557;10.1038/s41598-020-60457-w;lod_loq;NR;;Methods;sem SI (no mention of Supplementary in text)
+R0557;10.1038/s41598-020-60457-w;curva_calibracao;valor;"nenhuma (peak areas normalized to internal standards; relative abundance)";Methods, Lipidomics mass spectrometry;"R38: 'Relative abundance of lipids was obtained from peak areas normalized to internal standards'; total lipid by SPV standard curve is a colorimetric assay, not MS"
+R0557;10.1038/s41598-020-60457-w;n_pontos_curva;NR;;Methods;sem SI (no mention of Supplementary in text)
+R0557;10.1038/s41598-020-60457-w;tipo_padrao;valor;Avanti lipid internal standard mix (odd-chain, d5- and d3-labelled), 10 pmol/uL;Methods, Lipid internal standards;
+R0557;10.1038/s41598-020-60457-w;fdr;NA;;;
+R0557;10.1038/s41598-020-60457-w;min_peptideos;NA;;;
+R0557;10.1038/s41598-020-60457-w;jejum;NR;;Methods;sem SI (no mention of Supplementary in text)
+R0557;10.1038/s41598-020-60457-w;hemolise_ou_sangue_LCR;NR;;Methods;sem SI (no mention of Supplementary in text)
+R0557;10.1038/s41598-020-60457-w;tempo_ate_congelamento;NR;;Methods;"sem SI (no mention of Supplementary in text); centrifuged 10 min 4 C, aliquoted, -80 C, no elapsed time"
+R0557;10.1038/s41598-020-60457-w;material_tubo;valor;BD Vacutainer SST II Advance tube #367958 (collection);Methods, Serum samples;glass tubes used for lipid extraction
+R0575;10.1016/j.csbj.2020.06.001;tipo_qc;FI;;;"SI (Supplementary Figs 1-2, Tables 1-3) nao obtido (PDF da biblioteca); nao encontrado no texto principal"
+R0575;10.1016/j.csbj.2020.06.001;cv_qc_pct;FI;;;"SI (Supplementary Figs 1-2, Tables 1-3) nao obtido (PDF da biblioteca); nao encontrado no texto principal"
+R0575;10.1016/j.csbj.2020.06.001;volume_uL;valor;10;Methods 2.5 Lipid extraction;"10 uL de plasma + 10 uL de ISTDs; OCR do PDF grafa mL por uL"
+R0575;10.1016/j.csbj.2020.06.001;lod_loq;FI;;;"SI (Supplementary Figs 1-2, Tables 1-3) nao obtido (PDF da biblioteca); nao encontrado no texto principal"
+R0575;10.1016/j.csbj.2020.06.001;curva_calibracao;valor;nenhuma (abundance normalized to class internal standards);Methods 2.4/2.5 (LC-MS data processing);R38: 'normalized by dividing the abundance of internal standards for each lipid class'
+R0575;10.1016/j.csbj.2020.06.001;n_pontos_curva;FI;;;"SI (Supplementary Figs 1-2, Tables 1-3) nao obtido (PDF da biblioteca); nao encontrado no texto principal"
+R0575;10.1016/j.csbj.2020.06.001;tipo_padrao;valor;padroes internos deuterados por classe (Cer d18:1/12:0, PC/PE/PI 15:0-18:1(d7), LPC 18:1(d7), ChE, DG, TG, SM 18:1(d9));Methods 2.6 Internal standards;normalizacao pela abundancia do ISTD de cada classe (Methods 2.8.1)
+R0575;10.1016/j.csbj.2020.06.001;fdr;NA;;;
+R0575;10.1016/j.csbj.2020.06.001;min_peptideos;NA;;;
+R0575;10.1016/j.csbj.2020.06.001;jejum;valor;em jejum (duracao nao especificada);Methods 2.4;'fasting EDTA plasma'
+R0575;10.1016/j.csbj.2020.06.001;hemolise_ou_sangue_LCR;FI;;;"SI (Supplementary Figs 1-2, Tables 1-3) nao obtido (PDF da biblioteca); nao encontrado no texto principal"
+R0575;10.1016/j.csbj.2020.06.001;tempo_ate_congelamento;NR;;;"R32: partial time only: plasma separated within 1 h of venepuncture and immediately stored at -80 C; collection-to-freezing interval not stated"
+R0575;10.1016/j.csbj.2020.06.001;material_tubo;valor;EDTA (plasma);Methods 2.4;"tubo de coleta sem outro detalhe; extracao em tubos Eppendorf e vials de vidro Chromacol"
+R0582;10.1002/dad2.12028;tipo_qc;valor;solvent blanks (carryover) with randomized queue (targeted layer);Methods, Targeted LC-MS/MS metabolomics;untargeted: only 'quality control thresholding' of features mentioned
+R0582;10.1002/dad2.12028;cv_qc_pct;NR;;;texto e SI lidos
+R0582;10.1002/dad2.12028;volume_uL;valor;25;Methods, Targeted LC-MS/MS metabolomics;"targeted layer; untargeted Q-TOF volume not stated"
+R0582;10.1002/dad2.12028;lod_loq;NR;;;
+R0582;10.1002/dad2.12028;curva_calibracao;NR;;;
+R0582;10.1002/dad2.12028;n_pontos_curva;NR;;;
+R0582;10.1002/dad2.12028;tipo_padrao;valor;tyrosine-15N, 1 ug/mL (targeted layer);Methods, Targeted LC-MS/MS metabolomics;untargeted: none stated
+R0582;10.1002/dad2.12028;fdr;NA;;;sem proteomica
+R0582;10.1002/dad2.12028;min_peptideos;NA;;;sem proteomica
+R0582;10.1002/dad2.12028;jejum;valor;not standardized (prandial state not controlled);Methods, Blood collection and processing;'we did not attempt to standardize ... prandial state'
+R0582;10.1002/dad2.12028;hemolise_ou_sangue_LCR;NR;;;
+R0582;10.1002/dad2.12028;tempo_ate_congelamento;valor;<3 h from blood draw to -80 C (estimated);Methods, Blood collection and processing;
+R0582;10.1002/dad2.12028;material_tubo;valor;"10 mL EDTA vacutainer; 500 uL siliconized cryovials";Methods, Blood collection and processing;
+R0593;10.1016/j.jpba.2020.113424;tipo_qc;valor;pooled QC (20 uL of each derivatized sample), injected after every 5 samples;Methods 2.3 Sample processing;
+R0593;10.1016/j.jpba.2020.113424;cv_qc_pct;FI;;;"no CV in main text; Supplemental material not obtained"
+R0593;10.1016/j.jpba.2020.113424;volume_uL;valor;50;Methods 2.3 Sample processing;
+R0593;10.1016/j.jpba.2020.113424;lod_loq;FI;;;Supplemental material not obtained
+R0593;10.1016/j.jpba.2020.113424;curva_calibracao;valor;nenhuma (peak area normalized to extracted area of IS (C18 methyl stearate));Methods, GC-MS sample preparation and data processing;R38: 'the data were normalized by the extracted area of the internal standard (C18: methyl stearate)'
+R0593;10.1016/j.jpba.2020.113424;n_pontos_curva;FI;;;Supplemental material not obtained
+R0593;10.1016/j.jpba.2020.113424;tipo_padrao;valor;"C18 methyl ester (methyl stearate) IS, 10 ppm; FAME mix retention markers";Methods 2.3 Sample processing;non-isotopic
+R0593;10.1016/j.jpba.2020.113424;fdr;NA;;;
+R0593;10.1016/j.jpba.2020.113424;min_peptideos;NA;;;
+R0593;10.1016/j.jpba.2020.113424;jejum;valor;8 h fasting;Methods 2.3 Sample processing;
+R0593;10.1016/j.jpba.2020.113424;hemolise_ou_sangue_LCR;FI;;;"not in main text; Supplemental material not obtained"
+R0593;10.1016/j.jpba.2020.113424;tempo_ate_congelamento;FI;;;"only ""stored at -80 C""; interval not stated; Supplemental material not obtained"
+R0593;10.1016/j.jpba.2020.113424;material_tubo;valor;sodium citrate tubes;Methods 2.3 Sample processing;
+R0602;10.1038/s41598-020-77526-9;tipo_qc;valor;three QC with spiked standards (low, mid, high) for NAD+ panel;Methods, NAD+ metabolome;p180/Lipidyzer: kit QC not described
+R0602;10.1038/s41598-020-77526-9;cv_qc_pct;NR;;;artigo e SI lidos
+R0602;10.1038/s41598-020-77526-9;volume_uL;valor;40;Methods, Kynurenine pathway;"plasma or CSF; D-serine 100 uL; NAD+ 20 uL CSF; p180 not stated"
+R0602;10.1038/s41598-020-77526-9;lod_loq;NR;;;"LOQ citado (lipids included if above LOQ in >90%; glycine near LOQ) sem valores; artigo e SI lidos"
+R0602;10.1038/s41598-020-77526-9;curva_calibracao;valor;"calibration curves in standard solutions (NAD+ panel); matrix effects adjusted with 3 QC";Methods, NAD+ metabolome;kynurenines: relative, standard solution, not matrix
+R0602;10.1038/s41598-020-77526-9;n_pontos_curva;NR;;;artigo e SI lidos
+R0602;10.1038/s41598-020-77526-9;tipo_padrao;valor;stable isotope-labeled internal standards (deuterated kynurenines, 13C-NAD metabolites);"Methods, Kynurenine pathway; NAD+ metabolome";"D-serine IS not specified; p180 kit standards"
+R0602;10.1038/s41598-020-77526-9;fdr;NA;;;
+R0602;10.1038/s41598-020-77526-9;min_peptideos;NA;;;
+R0602;10.1038/s41598-020-77526-9;jejum;valor;advised to arrive fasted (morning);Methods, first paragraph;
+R0602;10.1038/s41598-020-77526-9;hemolise_ou_sangue_LCR;valor;QC for blood contamination of CSF not performed;Methods, first paragraph;
+R0602;10.1038/s41598-020-77526-9;tempo_ate_congelamento;NR;;;"plasma centrifugado e aliquotado a -80 C; tempo nao declarado"
+R0602;10.1038/s41598-020-77526-9;material_tubo;valor;sodium heparin tubes (plasma);Methods, first paragraph;
+R0622;10.1038/s41598-019-50205-0;tipo_qc;NR;;;SI lido
+R0622;10.1038/s41598-019-50205-0;cv_qc_pct;NR;;;
+R0622;10.1038/s41598-019-50205-0;volume_uL;valor;100;Methods, Sample preparation;
+R0622;10.1038/s41598-019-50205-0;lod_loq;NR;;;
+R0622;10.1038/s41598-019-50205-0;curva_calibracao;valor;external calibration standards (processed like samples) with deuterated IS;Methods, Sample preparation;ranges: Arg 5-250 uM, ADMA/SDMA 0.05-2.5, Cit 1-50, DMA 0.14-7.0
+R0622;10.1038/s41598-019-50205-0;n_pontos_curva;NR;;;only ranges
+R0622;10.1038/s41598-019-50205-0;tipo_padrao;valor;deuterated IS (D6-DMA, D7-ADMA, D7-arginine) + unlabeled authentic standards;Methods, Chemicals / Sample preparation;
+R0622;10.1038/s41598-019-50205-0;fdr;NA;;;
+R0622;10.1038/s41598-019-50205-0;min_peptideos;NA;;;
+R0622;10.1038/s41598-019-50205-0;jejum;valor;overnight fasting;Methods, Samples from patients;duracao nao informada
+R0622;10.1038/s41598-019-50205-0;hemolise_ou_sangue_LCR;NR;;;
+R0622;10.1038/s41598-019-50205-0;tempo_ate_congelamento;NR;;;"clotted 30 min, centrifuged, frozen -80 C; no delay stated"
+R0622;10.1038/s41598-019-50205-0;material_tubo;valor;serum-separator tubes;Methods, Samples from patients;2.0 mL polypropylene tubes for preparation
+R0632;10.1371/journal.pone.0223113;tipo_qc;NR;;"Methods; SI s001-s003 (read)";
+R0632;10.1371/journal.pone.0223113;cv_qc_pct;NR;;"Methods; SI read";
+R0632;10.1371/journal.pone.0223113;volume_uL;valor;50;Methods, Metabolome analysis;"CE-TOFMS 50 uL plasma; LC-TOFMS: 500 uL"
+R0632;10.1371/journal.pone.0223113;lod_loq;NR;;"Methods; SI read";
+R0632;10.1371/journal.pone.0223113;curva_calibracao;valor;"nenhuma (peak areas normalized to IS levels and sample volume; relative quantification)";Methods, Metabolome analysis;R38: 'The annotated peak areas were then normalized based on internal standard levels and sample volumes for relative quantification'
+R0632;10.1371/journal.pone.0223113;n_pontos_curva;NR;;"Methods; SI read";
+R0632;10.1371/journal.pone.0223113;tipo_padrao;valor;HMT commercial internal standard solution (H3304-1002);Methods, Metabolome analysis;isotope labelling not stated
+R0632;10.1371/journal.pone.0223113;fdr;NA;;;
+R0632;10.1371/journal.pone.0223113;min_peptideos;NA;;;
+R0632;10.1371/journal.pone.0223113;jejum;valor;overnight fasting;Methods, sample collection;
+R0632;10.1371/journal.pone.0223113;hemolise_ou_sangue_LCR;NR;;"Methods; SI read";
+R0632;10.1371/journal.pone.0223113;tempo_ate_congelamento;NR;;;"R32: partial time only: rest 30-60 min at 4 C, centrifuged 10 min, plasma placed in liquid nitrogen; collection-to-freezing interval not stated"
+R0632;10.1371/journal.pone.0223113;material_tubo;valor;7 mL EDTA-2Na blood tubes (SRL);Methods, sample collection;
+R0637;10.1002/acn3.745;tipo_qc;valor;pool de 80 amostras de LCR, 8 replicatas por placa, injetado a cada 12a corrida (PRM);"Methods, PRM validation; SI ACN3-6-698-s004.doc";QC tecnico
+R0637;10.1002/acn3.745;cv_qc_pct;valor;15;Methods, Statistical analyses of demographic data and PRM validation;"limite declarado: peptideos com CV >15% excluidos; CVs por peptideo em Supp. Table 2a (s004.doc, valores nao recuperaveis do texto)"
+R0637;10.1002/acn3.745;volume_uL;valor;50;Methods, Discovery proteomics;"50 uL na descoberta (deplecao albumina/IgG); PRM: 20 uL"
+R0637;10.1002/acn3.745;lod_loq;valor;LOD (3xSD intercepto/inclinacao) e LLOQ (10x) por peptideo em ng/mL de LCR;"Methods, PRM validation; SI ACN3-6-698-s004.doc Supp. Table 2a";valores numericos por peptideo na tabela do .doc (extracao parcial)
+R0637;10.1002/acn3.745;curva_calibracao;valor;curva de calibracao matrix-matched: serie de diluicao do painel de peptideos em digesto de LCR, triplicata;Methods, PRM validation;
+R0637;10.1002/acn3.745;n_pontos_curva;valor;8;Methods, PRM validation;'eight-point dilutions series'
+R0637;10.1002/acn3.745;tipo_padrao;valor;peptideos SIL (13C/15N Lys/Arg) adicionados para quantificacao absoluta (PRM);"Methods, PRM validation; SI s004.doc Supp. Table 1";
+R0637;10.1002/acn3.745;fdr;valor;0.01;Methods, Discovery proteomics;FDR local <=1% (Scaffold)
+R0637;10.1002/acn3.745;min_peptideos;valor;2;Methods, Statistical analyses of discovery proteomics;"criterio para proteina diferencialmente abundante (>=2 peptideos); selecao para PRM >=4 peptideos"
+R0637;10.1002/acn3.745;jejum;NA;;;matriz so LCR
+R0637;10.1002/acn3.745;hemolise_ou_sangue_LCR;NR;;;"artigo e SI lidos (s001 pdf figura, s003 xlsx GSEA, s004 doc de metodos lido por extracao de texto); s002 tif e figura nao conferida"
+R0637;10.1002/acn3.745;tempo_ate_congelamento;NR;;;"R32: partial time only: stored at -80 C after centrifugation within 2 h after withdrawal; collection-to-freezing interval not stated"
+R0637;10.1002/acn3.745;material_tubo;valor;tubos de polipropileno;Methods, Sample collection;
+R0642;10.3233/jad-180855;tipo_qc;valor;pooled CSF run after every 8 biological samples;Methods, Sample handling and analysis;random run order
+R0642;10.3233/jad-180855;cv_qc_pct;NR;;;feature-filter threshold, not a QC precision figure: 'coefficients of variation (CV) <1 in the QC samples were selected for modeling' (Methods, proteins retained if CV<1 in pooled-CSF QC, i.e. ratio 1 = 100%)
+R0642;10.3233/jad-180855;volume_uL;valor;300;SI Supplementary Material 1, Multiaffinity immunodepletion;300 uL loaded onto depletion cartridge (310 uL aliquot filtered)
+R0642;10.3233/jad-180855;lod_loq;NR;;;
+R0642;10.3233/jad-180855;curva_calibracao;valor;nenhuma (label-free shotgun MS);Results, Integrative multivariate modeling;R38: 'Label free shotgun MS was used to analyze the proteome in all CSF samples'
+R0642;10.3233/jad-180855;n_pontos_curva;NR;;;
+R0642;10.3233/jad-180855;tipo_padrao;valor;"chicken ovalbumin protein spike (0.5 ug) as process control; no isotope-labeled standard";SI Supplementary Material 1, Protein digestion;
+R0642;10.3233/jad-180855;fdr;valor;0.05;"Methods, Sample handling and analysis; SI Data analysis";q-value <0.05 (proteins and peptides, decoy/Percolator/Fido)
+R0642;10.3233/jad-180855;min_peptideos;valor;5;Methods, Sample handling and analysis;'five or more significant peptides (q-value <0.05)'
+R0642;10.3233/jad-180855;jejum;NA;;;matriz so LCR
+R0642;10.3233/jad-180855;hemolise_ou_sangue_LCR;valor;visual inspection for blood contamination;SI Supplementary Material 1, Sample collection and handling;
+R0642;10.3233/jad-180855;tempo_ate_congelamento;NR;;;"centrifuged 'directly' then frozen at -80 C; sem intervalo"
+R0642;10.3233/jad-180855;material_tubo;valor;polypropylene tubes;Methods, Sample handling and analysis;
+R0654;10.1002/acn3.726;tipo_qc;NR;;;"kit ""according to manufacturer instruction""; no QC described; SI (Data S1) read"
+R0654;10.1002/acn3.726;cv_qc_pct;NR;;;SI read
+R0654;10.1002/acn3.726;volume_uL;valor;10;Methods, Analysis of metabolites;10 uL serum supernatant on filter
+R0654;10.1002/acn3.726;lod_loq;NR;;;SI read
+R0654;10.1002/acn3.726;curva_calibracao;NR;;;"AbsoluteIDQ180 kit quantification, curve not described; SI read"
+R0654;10.1002/acn3.726;n_pontos_curva;NR;;;SI read
+R0654;10.1002/acn3.726;tipo_padrao;NR;;;"no internal standard described in text; kit per manufacturer; SI read"
+R0654;10.1002/acn3.726;fdr;NA;;;
+R0654;10.1002/acn3.726;min_peptideos;NA;;;
+R0654;10.1002/acn3.726;jejum;NR;;;SI read
+R0654;10.1002/acn3.726;hemolise_ou_sangue_LCR;NR;;;SI read
+R0654;10.1002/acn3.726;tempo_ate_congelamento;NR;;;SI read
+R0654;10.1002/acn3.726;material_tubo;NR;;;"EDTA blood mentioned only for DNA extraction; serum tube not described; SI read"
+R0655;10.1002/ana.25516;tipo_qc;NR;;;"artigo e SI lidos; coleta/analise global remetem a ref. previa nao aberta"
+R0655;10.1002/ana.25516;cv_qc_pct;NR;;;artigo e SI lidos
+R0655;10.1002/ana.25516;volume_uL;valor;200;Methods, Sample Preparation;"serum, polyamine LC-MS; aliquots stored 500 uL"
+R0655;10.1002/ana.25516;lod_loq;NR;;;artigo e SI lidos
+R0655;10.1002/ana.25516;curva_calibracao;valor;nenhuma (SRM peak area relative to IS (N1-AcSpd-d6));Methods, Sample Preparation;R38: 'The concentration of each compound was estimated by its peak area of selected reaction monitoring (SRM) relative to that of the internal standard (N1-AcSpd-d6)'
+R0655;10.1002/ana.25516;n_pontos_curva;NR;;;artigo e SI lidos
+R0655;10.1002/ana.25516;tipo_padrao;valor;deuterated internal standard N1-AcSpd-d6 (10 pmol);Methods, Sample Preparation;
+R0655;10.1002/ana.25516;fdr;NA;;;
+R0655;10.1002/ana.25516;min_peptideos;NA;;;
+R0655;10.1002/ana.25516;jejum;NR;;;"""extracted as described previously"" (ref. 16 nao aberta); artigo e SI lidos"
+R0655;10.1002/ana.25516;hemolise_ou_sangue_LCR;NR;;;artigo e SI lidos
+R0655;10.1002/ana.25516;tempo_ate_congelamento;NR;;;"plasma/serum ""as described previously""; aliquotas -80 C; tempo nao declarado"
+R0655;10.1002/ana.25516;material_tubo;NR;;;"artigo e SI lidos; coleta por referencia previa"
+R0673;10.3389/fneur.2018.00104;tipo_qc;FI;;;"SI nao obtido (library); texto sem QC"
+R0673;10.3389/fneur.2018.00104;cv_qc_pct;FI;;;SI nao obtido (library)
+R0673;10.3389/fneur.2018.00104;volume_uL;valor;80;Methods, Lipid extraction;
+R0673;10.3389/fneur.2018.00104;lod_loq;FI;;;SI nao obtido (library)
+R0673;10.3389/fneur.2018.00104;curva_calibracao;FI;;;"SI nao obtido; texto: abundancia relativa normalizada a ISTDs"
+R0673;10.3389/fneur.2018.00104;n_pontos_curva;FI;;;SI nao obtido (library)
+R0673;10.3389/fneur.2018.00104;tipo_padrao;valor;"multi-class lipid ISTDs (Avanti; odd-chain and deuterated), 10 uL of 10 pmol/uL mix";Methods, Chemicals and Materials / Lipid extraction;
+R0673;10.3389/fneur.2018.00104;fdr;NA;;;
+R0673;10.3389/fneur.2018.00104;min_peptideos;NA;;;
+R0673;10.3389/fneur.2018.00104;jejum;valor;fasted;Methods, Patient blood collection;duracao nao informada
+R0673;10.3389/fneur.2018.00104;hemolise_ou_sangue_LCR;FI;;;SI nao obtido (library)
+R0673;10.3389/fneur.2018.00104;tempo_ate_congelamento;FI;;;SI nao obtido (library)
+R0673;10.3389/fneur.2018.00104;material_tubo;FI;;;"library study, SI not obtained; collection/storage tube not stated in main text; 'Glass pipettes and tubes were used wherever possible' refers to lipid-extraction labware (Methods, Chemicals and Materials)"
+R0684;10.1016/j.neurobiolaging.2018.08.019;tipo_qc;valor;pooled CSF digests, triplicate at start and every 10 injections;Methods, Targeted proteomics;
+R0684;10.1016/j.neurobiolaging.2018.08.019;cv_qc_pct;valor;15;Methods, Targeted proteomics;acceptance limit CV within +-15% per QC
+R0684;10.1016/j.neurobiolaging.2018.08.019;volume_uL;valor;100;Methods, Targeted proteomics;
+R0684;10.1016/j.neurobiolaging.2018.08.019;lod_loq;NR;;"Methods; SI mmc2/mmc3 (read)";
+R0684;10.1016/j.neurobiolaging.2018.08.019;curva_calibracao;valor;absolute levels from standard curves (heavy peptides / yeast enolase peptide);Methods, Targeted proteomics;curve details deferred to Heywood 2015 (not opened)
+R0684;10.1016/j.neurobiolaging.2018.08.019;n_pontos_curva;NR;;"Methods; SI read";
+R0684;10.1016/j.neurobiolaging.2018.08.019;tipo_padrao;valor;10-50 pmol heavy-labelled peptide standards plus 20 ng yeast enolase protein standard;Methods, Targeted proteomics;
+R0684;10.1016/j.neurobiolaging.2018.08.019;fdr;NR;;"Methods; SI read";targeted MRM
+R0684;10.1016/j.neurobiolaging.2018.08.019;min_peptideos;NR;;"Methods; SI read";
+R0684;10.1016/j.neurobiolaging.2018.08.019;jejum;NA;;;
+R0684;10.1016/j.neurobiolaging.2018.08.019;hemolise_ou_sangue_LCR;NR;;"Methods; SI read";only BBB damage exclusion (albumin quotient, IgG index), no blood-contamination criterion
+R0684;10.1016/j.neurobiolaging.2018.08.019;tempo_ate_congelamento;NR;;"Methods; SI read";"centrifuged at 4 C, stored at <= -30 C; no elapsed time"
+R0684;10.1016/j.neurobiolaging.2018.08.019;material_tubo;valor;polypropylene tubes;Methods, Clinical CSF;
+R0685;10.1371/journal.pmed.1002482;tipo_qc;valor;QC comercial: plasma humano pooled enriquecido com metabolitos definidos, usado em todos os lotes;Methods, Brain and blood metabolomics in BLSA and ADNI;"camada soro; BLSA em 6 lotes; amostras CN para controle de lote"
+R0685;10.1371/journal.pmed.1002482;cv_qc_pct;NR;;;
+R0685;10.1371/journal.pmed.1002482;volume_uL;NR;;;"aliquota de soro de 0.5 mL e de armazenamento, nao de preparo; volume do ensaio p180 remetido a ref. publicada; cerebro: punch de 4 mm; artigo e 14 SI lidos"
+R0685;10.1371/journal.pmed.1002482;lod_loq;NR;;;"LOD so no tratamento de valores abaixo do LOD (LOD/2 no ADNI), sem valores; artigo e 14 SI lidos"
+R0685;10.1371/journal.pmed.1002482;curva_calibracao;NR;;;"kit Biocrates p180 com padroes isotopicos; calibracao nao descrita (remetida a ref. 24); artigo e 14 SI lidos"
+R0685;10.1371/journal.pmed.1002482;n_pontos_curva;NR;;;
+R0685;10.1371/journal.pmed.1002482;tipo_padrao;valor;padroes internos marcados com isotopos e outros (kit Biocrates AbsoluteIDQ p180);Methods, Brain and blood metabolomics in BLSA and ADNI;
+R0685;10.1371/journal.pmed.1002482;fdr;NA;;;
+R0685;10.1371/journal.pmed.1002482;min_peptideos;NA;;;
+R0685;10.1371/journal.pmed.1002482;jejum;valor;jejum noturno;Methods, Blood samples in BLSA and ADNI;"BLSA 6-7 AM; ADNI 8 AM apos jejum noturno"
+R0685;10.1371/journal.pmed.1002482;hemolise_ou_sangue_LCR;NR;;;
+R0685;10.1371/journal.pmed.1002482;tempo_ate_congelamento;NR;;;"aliquotas a -80 C, sem tempo; ADNI: gelo seco e envio no mesmo dia; artigo e 14 SI lidos"
+R0685;10.1371/journal.pmed.1002482;material_tubo;valor;tubos criogenicos Nunc (aliquotas de soro de 0.5 mL);Methods, Blood samples in BLSA and ADNI;tubo de coleta nao especificado
+R0718;10.1016/j.dadm.2015.12.004;tipo_qc;NR;;;"camada proteomica (GeLC-MS/MS DDA): sem QC; camada ELISA: controles do kit + pool de LCR in-house (SI Supp File 1)"
+R0718;10.1016/j.dadm.2015.12.004;cv_qc_pct;NR;;;"proteomica sem CV de QC; ELISA: Table 2 (precisao intra/inter-ensaio), p.ex. FABP4 inter-assay 5.7-8.8 %"
+R0718;10.1016/j.dadm.2015.12.004;volume_uL;valor;1000;SI Supplementary File 1, CSF sample preparation;1 mL CSF aliquots for depletion
+R0718;10.1016/j.dadm.2015.12.004;lod_loq;NR;;;"MS layer (GeLC-MS/MS DDA): no LOD/LOQ. ELISA validation layer only (SI mmc1.docx, ELISA validation): LLOD FABP4 0.18 ng/mL; YKL-40 0.12 ng/mL"
+R0718;10.1016/j.dadm.2015.12.004;curva_calibracao;valor;nenhuma (spectral counting, label-free (MaxQuant));"Results, Identification of discriminatory CSF biomarkers and functions; Methods (SI mmc1)";"R38: 'The beta binomial test for comparison of the protein spectral counts in the three patient groups'; selection by 'mean spectral count'"
+R0718;10.1016/j.dadm.2015.12.004;n_pontos_curva;NR;;;
+R0718;10.1016/j.dadm.2015.12.004;tipo_padrao;NR;;;"proteomica sem padrao; ELISA: recombinant protein standards"
+R0718;10.1016/j.dadm.2015.12.004;fdr;valor;0.01;SI Supplementary File 1, Database Searching and Statistics;peptide and protein FDR 1% (MaxQuant)
+R0718;10.1016/j.dadm.2015.12.004;min_peptideos;NR;;;"apenas comprimento minimo de 7 aa por peptideo; criterio de validacao exigia cobertura >=20 %"
+R0718;10.1016/j.dadm.2015.12.004;jejum;NA;;;matriz so LCR
+R0718;10.1016/j.dadm.2015.12.004;hemolise_ou_sangue_LCR;NR;;;blood contamination citada so na discussao
+R0718;10.1016/j.dadm.2015.12.004;tempo_ate_congelamento;NR;;;"R32: partial time only: CSF and blood stored at -80 C after centrifugation within 1 h after withdrawal; collection-to-freezing interval not stated"
+R0718;10.1016/j.dadm.2015.12.004;material_tubo;valor;polypropylene tubes (Sarstedt);Methods, CSF biobanking and proteomics analysis;
+R0728;10.1007/s11306-016-1084-8;tipo_qc;valor;reference plasma pool, 5 aliquots per plate;Methods 2.3 Quality controls;
+R0728;10.1007/s11306-016-1084-8;cv_qc_pct;valor;25;Methods 2.3 Quality controls;CV from five aliquots of a reference plasma pool per plate: 'All metabolites with a mean coefficient of variance of all plates, higher than 25 % were excluded'
+R0728;10.1007/s11306-016-1084-8;volume_uL;valor;10;Methods 2.1 Metabolite measurements;
+R0728;10.1007/s11306-016-1084-8;lod_loq;FI;;;LOD/LLOQ in Supplementary File 3, not obtained
+R0728;10.1007/s11306-016-1084-8;curva_calibracao;FI;;;"kit IS-based; curve not described in main text; Supplementary Files not obtained"
+R0728;10.1007/s11306-016-1084-8;n_pontos_curva;FI;;;Supplementary Files not obtained
+R0728;10.1007/s11306-016-1084-8;tipo_padrao;valor;kit internal standards (Biocrates AbsoluteIDQ p150);Methods 2.1 Metabolite measurements;"""Internal standards served as reference for the calculation of metabolite concentrations"""
+R0728;10.1007/s11306-016-1084-8;fdr;NA;;;
+R0728;10.1007/s11306-016-1084-8;min_peptideos;NA;;;
+R0728;10.1007/s11306-016-1084-8;jejum;valor;non-fasting;Methods 2.2 Serum collection;
+R0728;10.1007/s11306-016-1084-8;hemolise_ou_sangue_LCR;FI;;;"not in main text; Supplementary Files not obtained"
+R0728;10.1007/s11306-016-1084-8;tempo_ate_congelamento;FI;;;"clot 1 h RT, spin 10 min, then -80 C; total interval not stated; Supplementary Files not obtained"
+R0728;10.1007/s11306-016-1084-8;material_tubo;valor;BD vacutainer Z tubes (no additives);Methods 2.2 Serum collection;
+R0769;10.1002/prca.201400178;tipo_qc;valor;"in-run QC: 3 HGS-CSF (commercial human gold standard CSF) per depletion day; 16 blinded technical replicates";"Methods, CSF Sample Processing; Results, Technical Reproducibility";
+R0769;10.1002/prca.201400178;cv_qc_pct;valor;22.7;Results, Data Quality Control;"median peak-area CV of transitions in 45 HGS-CSF <=22.7% (22.6% across all QC); ISP median CV 14.8%; depletion FT AUC CV 4.9%"
+R0769;10.1002/prca.201400178;volume_uL;valor;100;Methods, CSF Sample Processing;CSF depleted with MARS-14
+R0769;10.1002/prca.201400178;lod_loq;FI;;;"SI nao obtido (PMC-noOA); texto principal so tem limiares de area (7,500 deteccao, 10,000 quantitacao), sem LOD/LOQ"
+R0769;10.1002/prca.201400178;curva_calibracao;valor;"nenhuma (no calibration curve; single-level unlabeled synthetic peptide mix, 200 pmol/mL, for illustrative transition-level estimates)";Methods, Data Processing, Normalization, and Peptide Quantitation;"literal: 'The reported protein concentrations at the transition level are considered as an illustrative estimate and have not been demonstrated to be accurate or precise'; 'heavy isotope peptide standards ... to provide absolute abundance measures as opposed to relative' (Discussion)"
+R0769;10.1002/prca.201400178;n_pontos_curva;FI;;;"SI nao obtido (PMC-noOA); texto principal descreve um unico nivel (200 pmol/mL), sem curva"
+R0769;10.1002/prca.201400178;tipo_padrao;valor;5 internal standard peptides (ISP, 100 ng/mL) + unlabeled synthetic reference peptide mix;Methods, CSF multiplex MRM panel;heavy-labeled IS reserved for future studies
+R0769;10.1002/prca.201400178;fdr;FI;;;"SI nao obtido (PMC-noOA); MRM alvo, sem FDR de identificacao no texto principal (BH FDR so para estatistica)"
+R0769;10.1002/prca.201400178;min_peptideos;valor;1;Results, Data Quality Control;"""protein detected if at least one of its peptides was detected""; peptide needs both transitions"
+R0769;10.1002/prca.201400178;jejum;NA;;;LCR
+R0769;10.1002/prca.201400178;hemolise_ou_sangue_LCR;valor;"blood-contamination markers HBB, HBA, APOB in panel; 2 pink samples (high hemoglobin) excluded";"Methods, Unblinded Statistical Analysis; Results, Data Quality Control";
+R0769;10.1002/prca.201400178;tempo_ate_congelamento;FI;;;"SI nao obtido (PMC-noOA); texto principal nao informa (aliquotas 0.5 mL a -80 C; ADNI)"
+R0769;10.1002/prca.201400178;material_tubo;FI;;;"SI nao obtido (PMC-noOA); texto principal nao descreve tubo"
+R0772;10.1002/acn3.214;tipo_qc;valor;"duplicate samples interleaved; sample pool every 14 runs; standard of 60 metabolites";Methods, Sample preparation and metabolomics analysis;
+R0772;10.1002/acn3.214;cv_qc_pct;NR;;;
+R0772;10.1002/acn3.214;volume_uL;valor;125;Methods, Sample preparation and metabolomics analysis;
+R0772;10.1002/acn3.214;lod_loq;NR;;;
+R0772;10.1002/acn3.214;curva_calibracao;NR;;;
+R0772;10.1002/acn3.214;n_pontos_curva;NR;;;
+R0772;10.1002/acn3.214;tipo_padrao;valor;external standard mix of 60 metabolites;Methods, Sample preparation and metabolomics analysis;
+R0772;10.1002/acn3.214;fdr;NA;;;
+R0772;10.1002/acn3.214;min_peptideos;NA;;;
+R0772;10.1002/acn3.214;jejum;NR;;;
+R0772;10.1002/acn3.214;hemolise_ou_sangue_LCR;NR;;;
+R0772;10.1002/acn3.214;tempo_ate_congelamento;NR;;;centrifuged within 3 h, aliquoted, frozen -80 C
+R0772;10.1002/acn3.214;material_tubo;valor;EDTA tubes;Methods, Patients and sample processing;

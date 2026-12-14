@@ -1,0 +1,10 @@
+{
+  "title": "Data and code for: Benchmarking Liquid Chromatography–Mass Spectrometry Workflows for Biofluid Proteomics, Metabolomics and Lipidomics in Rare Dementias",
+  "upload_type": "software",
+  "license": "CC-BY-4.0",
+  "creators": [
+    {"name": "Pereira Sousa, Jean Carlos"}
+  ],
+  "description": "Derived data, rules and code of a reported-practice benchmark of 88 analytical workflows (metabolomics, lipidomics and proteomics, mostly LC-MS) from 66 studies of plasma, serum or cerebrospinal fluid in rare dementias and related conditions, scored on six figures of merit. Includes the search, screening and extraction records of the parent systematic review. The scores describe what the studies reported, not how their instruments performed.",
+  "keywords": ["benchmarking", "LC-MS", "metabolomics", "lipidomics", "proteomics", "rare dementias"]
+}

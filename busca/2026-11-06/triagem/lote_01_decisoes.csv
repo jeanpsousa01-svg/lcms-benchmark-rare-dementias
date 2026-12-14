@@ -1,0 +1,101 @@
+id;decisao;motivo;doenca;omica;matriz;plataforma;observacao
+R0001;EXCLUIR;E3;AD;proteomica;plasma;nao informado;"AD apenas sem comparador-alvo nem ML; plataforma MS nao explicita"
+R0002;EXCLUIR;E1;HD;;outra;nao informado;modelo celular
+R0003;EXCLUIR;E2;MCI;;outra;transcriptomica;"transcriptomica com ML; sem MS"
+R0004;EXCLUIR;E4;"PSP;CBD/CBS";proteomica;outra;nao informado;contexto
+R0005;INCLUIR;;"PSP;AD;outra";proteomica;tecido cerebral;IP-HRMS;"vesiculas extracelulares de cerebro; AD vs PSP vs Pick"
+R0006;EXCLUIR;E3;"AD;MCI";proteomica;soro;MS proteomica;"AD/CCL sem comparador-alvo; ML nao explicito (borderline)"
+R0007;INCLUIR;;"FTD;AD;MCI;outra";metabolomica;LCR;LC-HRMS;"ML: PLS-DA e conformal prediction; iNPH vs FTD/AD/MCI"
+R0008;EXCLUIR;E2;"FTD;outra";proteomica;plasma;UK Biobank (Olink);"proteomica por painel de afinidade; ML so em NEFL"
+R0009;DUVIDA;;"AD;MCI";proteomica;outra;nao informado;"retina post-mortem; MS nao explicito; ML multivariado em AD/MCI; preprint"
+R0010;EXCLUIR;E1;;lipidomica;tecido cerebral;MALDI-MSI;modelo de rato
+R0011;EXCLUIR;E2;"AD;MCI";;soro;nano-flow cytometry;sem MS
+R0012;EXCLUIR;E3;AD;metabolomica;soro;UHPLC-MS/MS;AD apenas sem comparador-alvo nem ML
+R0013;EXCLUIR;E3;MCI;metabolomica;soro;MS;"MCI/dieta; sem comparador-alvo; regressao penalizada nao e ML diagnostico (borderline)"
+R0014;INCLUIR;;VaD;lipidomica;soro;UHPLC-HRMS;"comprometimento cognitivo pos-AVC (VCI); ML: LASSO; borderline escopo"
+R0015;EXCLUIR;E3;"AD;MCI";metabolomica;soro;nao informado;AD/CCL sem comparador-alvo nem ML
+R0016;EXCLUIR;E1;FTD;lipidomica;tecido cerebral;nao informado;camundongo
+R0017;INCLUIR;;"VaD;AD";metabolomica;saliva;"LC-MS;NMR";"VCI vs controles; ML: modelos preditivos"
+R0018;EXCLUIR;E3;MCI;proteomica;plasma;proteomica profunda;MCI apenas sem comparador-alvo nem ML
+R0019;EXCLUIR;E1;HD;;outra;nao informado;C. elegans
+R0020;EXCLUIR;E3;"AD;MCI";"metabolomica;lipidomica";plasma;UHPLC-QTOF;"AD/MCI sem comparador-alvo; ML nao explicito"
+R0021;EXCLUIR;E1;HD;metabolomica;tecido cerebral;nao informado;camundongo R6/2
+R0022;EXCLUIR;E1;VaD;metabolomica;soro;UHPLC-QTOF;rato
+R0023;EXCLUIR;E1;"AD;PSP";proteomica;outra;proximity labeling MS;sistema celular recombinante
+R0024;DUVIDA;;AD;proteomica;LCR;nao informado;"plataforma nao informada (MS vs aptameros); ML para subtipos de AD"
+R0025;EXCLUIR;E2;"VaD;AD";proteomica;plasma;UK Biobank PPP (Olink);"painel de afinidade; sem MS"
+R0026;EXCLUIR;E3;outra;proteomica;outra;MS;"exfoliados nasais em queixa cognitiva subjetiva; sem doenca-alvo nem ML"
+R0027;EXCLUIR;E1;PSP;proteomica;outra;nao informado;modelo celular e mosca
+R0028;DUVIDA;;MCI;metabolomica;outra;nao informado;"fezes; plataforma nao informada; ML integrando microbiota e metabolitos em MCI"
+R0029;EXCLUIR;E1;HD;proteomica;tecido cerebral;nao informado;camundongo
+R0030;EXCLUIR;E3;"MCI;AD";proteomica;outra;LC-MS/MS TMT;"plaquetas; AD/CCL sem comparador-alvo nem ML"
+R0031;EXCLUIR;E2;"FTD;AD;outra";proteomica;plasma;SomaScan 7k;aptameros
+R0032;EXCLUIR;E3;AD;proteomica;plasma;nao informado;"ADAD/MCI sem comparador-alvo nem ML; vesiculas extracelulares"
+R0033;INCLUIR;;"VaD;AD";proteomica;plasma;"LC-MS/MS;PRM";"CSVD-CI vs AD-CI; ML: combinacoes diagnosticas"
+R0034;EXCLUIR;E3;"AD;MCI";proteomica;plasma;4D-DIA;AD/CCL sem comparador-alvo nem ML
+R0035;EXCLUIR;E2;"AD;MCI";proteomica;plasma;"Luminex;SomaScan";sem MS
+R0036;EXCLUIR;E3;"AD;MCI";proteomica;plasma;DIA-MS;"AD/CCL; painel de 10 proteinas sem ML explicito (borderline)"
+R0037;INCLUIR;;"PSP;outra";metabolomica;plasma;LC-HRMS;PD vs MSA-P vs PSP-P
+R0038;EXCLUIR;E1;HD;proteomica;outra;P-MS;neuronios induzidos de pacientes (fibroblastos)
+R0039;EXCLUIR;E2;"AD;MCI";;outra;modelagem in silico;modelos metabolicos sem MS
+R0040;INCLUIR;;"AD;FTD;PSP;VaD;outra";proteomica;tecido cerebral;MS proteomica profunda;"atlas pan-neurodegeneracao; fosfo e ubiquitinacao"
+R0041;EXCLUIR;E2;"AD;MCI";;outra;nao informado;ML multimodal neuroimagem/transcriptomica
+R0042;DUVIDA;;"AD;MCI";metabolomica;soro;Biocrates Quant 500;"plataforma MS nao explicita no resumo; LASSO para prognostico em CCL (ML borderline)"
+R0043;EXCLUIR;E4;outra;"metabolomica;proteomica";outra;nao informado;"contexto; revisao de omicas e IA em neurodegeneracao"
+R0044;EXCLUIR;E3;"AD;MCI";proteomica;LCR;TMT;AD/CCL sem comparador-alvo nem ML
+R0045;EXCLUIR;E3;"AD;MCI";lipidomica;soro;MS;AD/CCL sem comparador-alvo nem ML
+R0046;EXCLUIR;E3;MCI;proteomica;plasma;LC-MS/MS;CCL sem comparador-alvo nem ML
+R0047;EXCLUIR;E2;"VaD;AD";metabolomica;plasma;NMR;"NMR-only; ML: LASSO/XGBoost"
+R0048;DUVIDA;;"AD;MCI";proteomica;LCR;nao informado;"plataforma nao informada; ML: LASSO e random forest"
+R0049;EXCLUIR;E1;VaD;metabolomica;soro;nao informado;rato e celulas
+R0050;EXCLUIR;E1;VaD;proteomica;tecido cerebral;nao informado;camundongo CADASIL
+R0051;EXCLUIR;E2;"AD;MCI";metabolomica;"plasma;urina;saliva";NMR;NMR-only
+R0052;INCLUIR;;"CBD/CBS;PSP;AD;outra";proteomica;tecido cerebral;FLEXITau MS;ML: supervisionado
+R0053;EXCLUIR;E1;FTD;;tecido cerebral;nao informado;camundongo
+R0054;EXCLUIR;E1;HD;proteomica;outra;LC-ESI-MS;camundongo
+R0055;INCLUIR;;"PSP;outra";metabolomica;soro;GC-MS;ML: ensemble + SHAP
+R0056;EXCLUIR;E2;"AD;VaD";metabolomica;plasma;nao informado;"UK Biobank (NMR); sem foco em demencia-alvo; ML em imagem"
+R0057;INCLUIR;;"PSP;outra";metabolomica;LCR;MS alvo-dirigida;PSP vs MSA
+R0058;EXCLUIR;E1;HD;metabolomica;outra;UPLC-QTOF;C. elegans
+R0059;EXCLUIR;E3;"AD;MCI";"metabolomica;lipidomica";plasma;MS alvo-dirigida;AD/CCL sem comparador-alvo nem ML
+R0060;INCLUIR;;"CBD/CBS;PSP;AD";proteomica;tecido cerebral;MS;
+R0061;EXCLUIR;E1;MCI;proteomica;outra;nao informado;neuronios primarios
+R0062;EXCLUIR;E1;HD;metabolomica;tecido cerebral;nao informado;camundongo Arg2 KO
+R0063;EXCLUIR;E3;outra;metabolomica;"plasma;LCR";UHPLC-MS;"participantes saudaveis; estabilidade longitudinal; sem doenca"
+R0064;DUVIDA;;"MCI;AD";"metabolomica;lipidomica";"plasma;soro";nao informado;"metodo estatistico de fatores latentes (ML borderline); plataforma MS nao explicita"
+R0065;EXCLUIR;E4;outra;lipidomica;outra;nao informado;revisao fora do tema
+R0066;EXCLUIR;E1;AD;lipidomica;plasma;nao informado;rato
+R0067;EXCLUIR;E3;"AD;MCI";lipidomica;"plasma;tecido cerebral";nao informado;"humano AD/CCL sem comparador-alvo nem ML; tambem camundongo"
+R0068;EXCLUIR;E3;"MCI;AD";metabolomica;sangue total;nao informado;"AD/CCL sem comparador-alvo; elastic net para escore de estilo de vida"
+R0069;DUVIDA;;"AD;FTD;outra";proteomica;"LCR;plasma";nao informado;"plataforma nao informada; FTD incluida; modelos preditivos"
+R0070;EXCLUIR;E1;VaD;"metabolomica;lipidomica";plasma;HPLC-QQQ-MS;rato
+R0071;EXCLUIR;E1;VaD;metabolomica;"plasma;tecido cerebral";nao informado;rato e celulas
+R0072;EXCLUIR;E3;"AD;MCI";proteomica;"soro;LCR";"LiP-MS;DIA";AD/CCL sem comparador-alvo nem ML
+R0073;EXCLUIR;E3;MCI;metabolomica;soro;nao informado;"insonia/MCI incidente; sem doenca-alvo; ML nao em demencia"
+R0074;EXCLUIR;E1;outra;proteomica;outra;nao informado;cultura celular
+R0075;EXCLUIR;E2;"MCI;AD";proteomica;"LCR;plasma";Olink PEA;sem MS
+R0076;DUVIDA;;"AD;MCI";"metabolomica;lipidomica";plasma;nao informado;"plataforma nao informada; modelo diagnostico por regressao logistica (ML borderline)"
+R0077;EXCLUIR;E3;"AD;MCI";proteomica;tecido cerebral;nao informado;"retina AD; ML nao aplicado a omica MS; AD sem comparador-alvo"
+R0078;EXCLUIR;E3;"AD;MCI";metabolomica;soro;nao informado;AD/CCL sem comparador-alvo nem ML
+R0079;EXCLUIR;E3;outra;metabolomica;plasma;nao informado;"obesidade/atencao; sem demencia"
+R0080;EXCLUIR;E3;"MCI;AD";metabolomica;plasma;LC-MS/MS;"MCI sem comparador-alvo; OPLS-DA"
+R0081;DUVIDA;;FTD;metabolomica;plasma;nao informado;"bvFTD; plataforma de metabolomica nao informada"
+R0082;EXCLUIR;E4;"HD;AD";metabolomica;outra;nao informado;revisao fora do tema (glicolise)
+R0083;EXCLUIR;E2;"FTD;AD;outra";proteomica;outra;NULISA;"imunoensaio; ML"
+R0084;EXCLUIR;E2;"VaD;AD";proteomica;plasma;UK Biobank PPP (Olink);"painel de afinidade; sem MS"
+R0085;INCLUIR;;AD;metabolomica;outra;GC-MS;"unhas; ML aplicado a DEMs em AD"
+R0086;EXCLUIR;E4;outra;proteomica;outra;nao informado;revisao/meta-analise fora do tema (ELA)
+R0087;EXCLUIR;E1;"FTD;AD";proteomica;outra;nao informado;sistema celular reporter
+R0088;EXCLUIR;E4;"HD;FTD;AD";;outra;nao informado;revisao genetica fora do tema
+R0089;EXCLUIR;E4;AD;lipidomica;outra;nao informado;"contexto; revisao de ceramidas em AD (escopo borderline)"
+R0090;DUVIDA;;VaD;"proteomica;metabolomica";plasma;nao informado;"VCI; plataformas nao informadas; validacao por ELISA"
+R0091;EXCLUIR;E4;VaD;;outra;nao informado;revisao fora do tema (modelos de cSVD)
+R0092;EXCLUIR;E3;outra;proteomica;LCR;MS;desenvolvimento de metodo sem doenca-alvo
+R0093;EXCLUIR;E4;"HD;AD";;outra;nao informado;revisao fora do tema
+R0094;DUVIDA;;"AD;MCI";proteomica;outra;nao informado;"retina post-mortem; MS nao explicito; ML (UCHL1 preditor)"
+R0095;EXCLUIR;E3;"AD;MCI";metabolomica;tecido cerebral;LC-MS;AD/CCL sem comparador-alvo nem ML
+R0096;EXCLUIR;E1;VaD;metabolomica;tecido cerebral;MALDI-MSI;rato
+R0097;EXCLUIR;E2;FTD;proteomica;LCR;Olink PEA;sem MS
+R0098;EXCLUIR;E1;FTD;proteomica;tecido cerebral;TMT;"camundongo; preprint"
+R0099;INCLUIR;;"AD;PSP;outra";proteomica;tecido cerebral;"AP-MS;PRM";"ML: selecao de features; AD vs PSP vs DLB"
+R0100;INCLUIR;;"AD;FTD;MCI;outra";proteomica;LCR;MS proteomica;AD vs DLB vs FTD

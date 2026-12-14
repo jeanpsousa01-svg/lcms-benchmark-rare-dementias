@@ -1,0 +1,89 @@
+﻿wf_id;id;camada;etapa;tipo;regra;origem
+O001-M1;O001;metabolomica;unica;M-UNT;R4: metabolomica nao-alvo/semi -> M-UNT;regra
+O002-L1;O002;lipidomica;unica;O-ORT;R3: derivatizacao em preparo_amostra -> O-ORT;regra
+O005-M1;O005;metabolomica;unica;M-TGT;R4: metabolomica alvo -> M-TGT;regra
+O006-M1;O006;metabolomica;unica;M-TGT;R4: metabolomica alvo -> M-TGT;regra
+O007-L1;O007;lipidomica;unica;O-ORT;R3: separacao nenhuma (infusao direta) -> O-ORT;regra
+R0007-M1;R0007;metabolomica;unica;M-TGT;R4: metabolomica alvo -> M-TGT;regra
+R0014-L1;R0014;lipidomica;unica;L-UNT;R5: lipidomica nao-alvo/semi -> L-UNT;regra
+R0033-P1;R0033;proteomica;descoberta;P-DIA;R1: DDA/DIA + PRM/MRM -> descoberta (DIA->P-DIA, senao P-DDA) + verificacao P-TGT;regra
+R0033-P2;R0033;proteomica;verificacao;P-TGT;R1: DDA/DIA + PRM/MRM -> verificacao P-TGT;regra
+R0037-M1;R0037;metabolomica;unica;M-UNT;R4: metabolomica nao-alvo/semi -> M-UNT;regra
+R0042-M1;R0042;metabolomica;unica;K-KIT;R2/R10: kit comercial (Biocrates/AbsoluteIDQ/MxP/p150/p180/Lipidyzer/HM/Q###) -> K-KIT;regra
+R0042-L1;R0042;lipidomica;unica;K-KIT;R2/R10: kit comercial (Biocrates/AbsoluteIDQ/MxP/p150/p180/Lipidyzer/HM/Q###) -> K-KIT;regra
+R0057-M1;R0057;metabolomica;unica;K-KIT;R2/R10: kit comercial (Biocrates/AbsoluteIDQ/MxP/p150/p180/Lipidyzer/HM/Q###) -> K-KIT;regra
+R0057-L1;R0057;lipidomica;unica;K-KIT;R2/R10: kit comercial (Biocrates/AbsoluteIDQ/MxP/p150/p180/Lipidyzer/HM/Q###) -> K-KIT;regra
+R0076-M1;R0076;metabolomica;unica;M-UNT;R4: metabolomica nao-alvo/semi -> M-UNT;regra
+R0076-L1;R0076;lipidomica;unica;L-UNT;R5: lipidomica nao-alvo/semi -> L-UNT;regra
+R0100-P1;R0100;proteomica;unica;P-DIA;R1: so DIA -> P-DIA;regra
+R0101-P1;R0101;proteomica;unica;P-TGT;R1: so PRM/MRM -> P-TGT;regra
+R0106-P1;R0106;proteomica;descoberta;P-DIA;R1: DDA/DIA + PRM/MRM -> descoberta (DIA->P-DIA, senao P-DDA) + verificacao P-TGT;regra
+R0106-P2;R0106;proteomica;verificacao;P-TGT;R1: DDA/DIA + PRM/MRM -> verificacao P-TGT;regra
+R0112-M1;R0112;metabolomica;unica;M-TGT;R4: metabolomica alvo -> M-TGT;regra
+R0125-M1;R0125;metabolomica;unica;O-ORT;R3: separacao GC/CE -> O-ORT;regra
+R0125-L1;R0125;lipidomica;unica;L-UNT;override (ver overrides_tipos.csv);override
+R0140-M1;R0140;metabolomica;unica;K-KIT;R2/R10: kit comercial (Biocrates/AbsoluteIDQ/MxP/p150/p180/Lipidyzer/HM/Q###) -> K-KIT;regra
+R0140-L1;R0140;lipidomica;unica;K-KIT;R2/R10: kit comercial (Biocrates/AbsoluteIDQ/MxP/p150/p180/Lipidyzer/HM/Q###) -> K-KIT;regra
+R0142-L1;R0142;lipidomica;unica;L-CLS;R5: lipidomica alvo -> L-CLS;regra
+R0151-P1;R0151;proteomica;unica;P-DDA;R1: DDA -> P-DDA;regra
+R0173-L1;R0173;lipidomica;unica;L-UNT;R5: lipidomica nao-alvo/semi -> L-UNT;regra
+R0175-P1;R0175;proteomica;unica;P-TGT;R1: so PRM/MRM -> P-TGT;regra
+R0178-P1;R0178;proteomica;descoberta;P-DDA;R1: DDA/DIA + PRM/MRM -> descoberta (DIA->P-DIA, senao P-DDA) + verificacao P-TGT;regra
+R0178-P2;R0178;proteomica;verificacao;P-TGT;R1: DDA/DIA + PRM/MRM -> verificacao P-TGT;regra
+R0188-M1;R0188;metabolomica;unica;O-ORT;R3: separacao GC/CE -> O-ORT;regra
+R0196-M1;R0196;metabolomica;unica;K-KIT;R2/R10: kit comercial (Biocrates/AbsoluteIDQ/MxP/p150/p180/Lipidyzer/HM/Q###) -> K-KIT;regra
+R0196-L1;R0196;lipidomica;unica;K-KIT;R2/R10: kit comercial (Biocrates/AbsoluteIDQ/MxP/p150/p180/Lipidyzer/HM/Q###) -> K-KIT;regra
+R0199-P1;R0199;proteomica;descoberta;P-DIA;R1: DDA/DIA + PRM/MRM -> descoberta (DIA->P-DIA, senao P-DDA) + verificacao P-TGT;regra
+R0199-P2;R0199;proteomica;verificacao;P-TGT;R1: DDA/DIA + PRM/MRM -> verificacao P-TGT;regra
+R0219-P1;R0219;proteomica;unica;P-DIA;R1: so DIA -> P-DIA;regra
+R0244-M1;R0244;metabolomica;unica;M-TGT;R4: metabolomica alvo -> M-TGT;regra
+R0256-M1;R0256;metabolomica;unica;M-TGT;R4: metabolomica alvo -> M-TGT;regra
+R0313-M1;R0313;metabolomica;unica;M-TGT;R4: metabolomica alvo -> M-TGT;regra
+R0324-P1;R0324;proteomica;unica;P-DDA;R1: DDA -> P-DDA;regra
+R0334-P1;R0334;proteomica;descoberta;P-DDA;R1: DDA/DIA + PRM/MRM -> descoberta (DIA->P-DIA, senao P-DDA) + verificacao P-TGT;regra
+R0334-P2;R0334;proteomica;verificacao;P-TGT;R1: DDA/DIA + PRM/MRM -> verificacao P-TGT;regra
+R0335-M1;R0335;metabolomica;unica;M-UNT;R4: metabolomica nao-alvo/semi -> M-UNT;regra
+R0389-P1;R0389;proteomica;unica;P-TGT;R1: so PRM/MRM -> P-TGT;regra
+R0414-M1;R0414;metabolomica;unica;M-UNT;R4: metabolomica nao-alvo/semi -> M-UNT;regra
+R0414-L1;R0414;lipidomica;unica;L-UNT;R5: lipidomica nao-alvo/semi -> L-UNT;regra
+R0415-P1;R0415;proteomica;unica;P-DIA;R1: so DIA -> P-DIA;regra
+R0427-P1;R0427;proteomica;unica;P-TGT;R1: so PRM/MRM -> P-TGT;regra
+R0431-P1;R0431;proteomica;unica;P-TGT;R1: so PRM/MRM -> P-TGT;regra
+R0433-M1;R0433;metabolomica;descoberta;M-UNT;R11 (nao-alvo): R4: metabolomica nao-alvo/semi -> M-UNT;regra
+R0433-M2;R0433;metabolomica;verificacao;M-TGT;R11 (alvo): R4: metabolomica alvo -> M-TGT;regra
+R0433-L1;R0433;lipidomica;unica;O-ORT;R3: separacao nenhuma (infusao direta) -> O-ORT;regra
+R0436-L1;R0436;lipidomica;unica;L-CLS;R5: lipidomica alvo -> L-CLS;regra
+R0449-M1;R0449;metabolomica;unica;M-UNT;R4: metabolomica nao-alvo/semi -> M-UNT;regra
+R0449-L1;R0449;lipidomica;unica;L-UNT;R5: lipidomica nao-alvo/semi -> L-UNT;regra
+R0457-M1;R0457;metabolomica;unica;M-TGT;R4: metabolomica alvo -> M-TGT;regra
+R0477-P1;R0477;proteomica;descoberta;P-DIA;R1: DDA/DIA + PRM/MRM -> descoberta (DIA->P-DIA, senao P-DDA) + verificacao P-TGT;regra
+R0477-P2;R0477;proteomica;verificacao;P-TGT;R1: DDA/DIA + PRM/MRM -> verificacao P-TGT;regra
+R0502-P1;R0502;proteomica;unica;P-DDA;R1: DDA -> P-DDA;regra
+R0508-M1;R0508;metabolomica;unica;K-KIT;R2/R10: kit comercial (Biocrates/AbsoluteIDQ/MxP/p150/p180/Lipidyzer/HM/Q###) -> K-KIT;regra
+R0527-P1;R0527;proteomica;unica;P-DDA;override (ver overrides_tipos.csv);override
+R0531-M1;R0531;metabolomica;unica;M-UNT;R4: metabolomica nao-alvo/semi -> M-UNT;regra
+R0539-M1;R0539;metabolomica;unica;M-UNT;R4: metabolomica nao-alvo/semi -> M-UNT;regra
+R0557-L1;R0557;lipidomica;unica;L-UNT;R5: lipidomica nao-alvo/semi -> L-UNT;regra
+R0575-L1;R0575;lipidomica;unica;L-UNT;R5: lipidomica nao-alvo/semi -> L-UNT;regra
+R0582-M1;R0582;metabolomica;unica;M-UNT;R4: metabolomica nao-alvo/semi -> M-UNT;regra
+R0593-M1;R0593;metabolomica;unica;O-ORT;R3: separacao GC/CE -> O-ORT;regra
+R0602-M1;R0602;metabolomica;unica;K-KIT;R2/R10: kit comercial (Biocrates/AbsoluteIDQ/MxP/p150/p180/Lipidyzer/HM/Q###) -> K-KIT;regra
+R0602-L1;R0602;lipidomica;unica;K-KIT;R2/R10: kit comercial (Biocrates/AbsoluteIDQ/MxP/p150/p180/Lipidyzer/HM/Q###) -> K-KIT;regra
+R0622-M1;R0622;metabolomica;unica;O-ORT;R3: derivatizacao em preparo_amostra -> O-ORT;regra
+R0632-M1;R0632;metabolomica;unica;O-ORT;R9: plataforma ortogonal (GC/CE/nenhuma) + modo LC na mesma camada -> O-ORT;regra
+R0632-M2;R0632;metabolomica;unica;M-UNT;R9: R4: metabolomica nao-alvo/semi -> M-UNT;regra
+R0637-P1;R0637;proteomica;descoberta;P-DDA;R1: DDA/DIA + PRM/MRM -> descoberta (DIA->P-DIA, senao P-DDA) + verificacao P-TGT;regra
+R0637-P2;R0637;proteomica;verificacao;P-TGT;R1: DDA/DIA + PRM/MRM -> verificacao P-TGT;regra
+R0642-P1;R0642;proteomica;unica;P-DDA;R1: DDA -> P-DDA;regra
+R0654-M1;R0654;metabolomica;unica;K-KIT;R2/R10: kit comercial (Biocrates/AbsoluteIDQ/MxP/p150/p180/Lipidyzer/HM/Q###) -> K-KIT;regra
+R0654-L1;R0654;lipidomica;unica;K-KIT;R2/R10: kit comercial (Biocrates/AbsoluteIDQ/MxP/p150/p180/Lipidyzer/HM/Q###) -> K-KIT;regra
+R0655-M1;R0655;metabolomica;unica;O-ORT;R9: plataforma ortogonal (GC/CE/nenhuma) + modo LC na mesma camada -> O-ORT;regra
+R0655-M2;R0655;metabolomica;unica;M-UNT;R9: R4: metabolomica nao-alvo/semi -> M-UNT;regra
+R0673-L1;R0673;lipidomica;unica;L-UNT;R5: lipidomica nao-alvo/semi -> L-UNT;regra
+R0684-P1;R0684;proteomica;unica;P-TGT;R1: so PRM/MRM -> P-TGT;regra
+R0685-M1;R0685;metabolomica;unica;K-KIT;R2/R10: kit comercial (Biocrates/AbsoluteIDQ/MxP/p150/p180/Lipidyzer/HM/Q###) -> K-KIT;regra
+R0685-L1;R0685;lipidomica;unica;K-KIT;R2/R10: kit comercial (Biocrates/AbsoluteIDQ/MxP/p150/p180/Lipidyzer/HM/Q###) -> K-KIT;regra
+R0718-P1;R0718;proteomica;unica;P-DDA;override (ver overrides_tipos.csv);override
+R0728-M1;R0728;metabolomica;unica;K-KIT;R2/R10: kit comercial (Biocrates/AbsoluteIDQ/MxP/p150/p180/Lipidyzer/HM/Q###) -> K-KIT;regra
+R0769-P1;R0769;proteomica;unica;P-TGT;R1: so PRM/MRM -> P-TGT;regra
+R0772-M1;R0772;metabolomica;unica;M-TGT;R4: metabolomica alvo -> M-TGT;regra

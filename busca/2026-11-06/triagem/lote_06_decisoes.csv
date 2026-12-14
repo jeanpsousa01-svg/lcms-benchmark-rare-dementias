@@ -1,0 +1,101 @@
+id;decisao;motivo;doenca;omica;matriz;plataforma;observacao
+R0501;EXCLUIR;E3;outra;proteomica;tecido cerebral;iTRAQ 2D LC-MS/MS;Cortex de pacientes com TCE, sem doenca-alvo nem ML
+R0502;INCLUIR;;HD;proteomica;LCR;MS nao dirigida + quantificacao absoluta;
+R0503;DUVIDA;;outra;metabolomica;plasma;MS (kit AbsoluteIDQ p400 HR);CAA hereditaria pre-sintomatica (causa de demencia vascular) mas VaD/VCI nao explicito
+R0504;EXCLUIR;E1;HD;proteomica;outra;SILAC-MS;Celulas SH-SY5Y apenas
+R0505;EXCLUIR;E3;MCI;proteomica;outra;nao informado;Plaquetas em DM2 com MCI, sem comparador-alvo nem ML explicito, plataforma nao informada
+R0506;INCLUIR;;"MCI;AD";proteomica;outra;TMT-LC-MS/MS;Plaquetas, ML: PLS-DA e aprendizado de maquina nao especificado
+R0507;EXCLUIR;E3;"AD;MCI";metabolomica;plasma;MS alvo-dirigida;Sem comparador-alvo nem ML
+R0508;INCLUIR;;PSP;metabolomica;plasma;NMR + MS;PD MSA PSP vs controles
+R0509;EXCLUIR;E4;;proteomica;outra;LC-MS;Revisao de peptidomica geral fora do tema
+R0510;DUVIDA;;"AD;VaD";proteomica;tecido cerebral;nao informado;Demencia mista (AD+vascular) em bulbo olfatorio, plataforma MS nao explicita, VaD como componente misto
+R0511;EXCLUIR;E2;"AD;MCI";proteomica;LCR;Olink PEA;ML: regressao logistica penalizada, imunoensaio sem MS
+R0512;EXCLUIR;E1;HD;metabolomica;plasma;CE-MS, LC-MS;Camundongo R6/2
+R0513;EXCLUIR;E4;FTD;proteomica;tecido cerebral;MS;contexto
+R0514;EXCLUIR;E4;"HD;AD";metabolomica;outra;MS, NMR;contexto
+R0515;EXCLUIR;E3;"AD;MCI";metabolomica;tecido cerebral;GC-MS, LC-MS;PLS-DA sem ML formal e sem comparador-alvo, borderline
+R0516;EXCLUIR;E3;"AD;MCI";proteomica;LCR;MS alvo-dirigida;Sem comparador-alvo nem ML
+R0517;EXCLUIR;E3;MCI;lipidomica;plasma;MS;Sem comparador-alvo nem ML
+R0518;INCLUIR;;"FTD;outra";lipidomica;tecido cerebral;nao informado;FTLD-TDP e ALS, plataforma MS nao citada mas lipidomica, transcriptomica associada
+R0519;INCLUIR;;VaD;proteomica;urina;LC-MS/MS label-free;
+R0520;EXCLUIR;E1;outra;metabolomica;soro;UPLC-Q-TOF-MS;Ratos
+R0521;INCLUIR;;PSP;proteomica;LCR;shotgun + SRM;ML: random forest, PD MSA PSP
+R0522;EXCLUIR;E1;HD;proteomica;tecido cerebral;LC-MS/MS;Camundongos
+R0523;EXCLUIR;E1;FTD;proteomica;outra;MS;Modelo celular
+R0524;EXCLUIR;E1;HD;proteomica;outra;nao informado;Celulas e moscas
+R0525;EXCLUIR;E3;outra;metabolomica;plasma;HRMS;Parkinson inicial, sem demencia-alvo nem ML
+R0526;INCLUIR;;"AD;MCI";metabolomica;plasma;UPLC-QTOF-MS;ML: random forest, borderline (ML modela idade)
+R0527;DUVIDA;;FTD;proteomica;soro;nao informado;bvFTD, plataforma da proteomica (MS vs outra) nao citada
+R0528;EXCLUIR;E3;outra;proteomica;tecido cerebral;nao informado;pQTL em idosos, sem doenca-alvo
+R0529;EXCLUIR;E3;AD;proteomica;tecido cerebral;label-free e SWATH-MS;Sem comparador-alvo nem ML
+R0530;EXCLUIR;E1;VaD;proteomica;tecido cerebral;SWATH LC-MS/MS;Modelo de rato de CAA
+R0531;INCLUIR;;"MCI;AD";metabolomica;plasma;nao informado;ML: random forest, plataforma nao citada
+R0532;EXCLUIR;E3;"MCI;AD";proteomica;outra;TMT;Exossomos neuronais, clustering fuzzy c-means nao tratado como ML, borderline
+R0533;EXCLUIR;E2;"AD;MCI";;;;Apenas MRI com ML
+R0534;INCLUIR;;"AD;VaD";proteomica;tecido cerebral;TMT 16-plex LC/LC-MS/MS;Protocolo metodologico aplicado a cerebro AD e VaD
+R0535;EXCLUIR;E1;HD;proteomica;outra;MS;Modelo celular
+R0536;EXCLUIR;E3;"AD;MCI";metabolomica;soro;LC-MS, NMR;Sem comparador-alvo nem ML
+R0537;EXCLUIR;E4;AD;metabolomica;;LC-MS;contexto
+R0538;EXCLUIR;E3;"AD;MCI";lipidomica;LCR;MS;Sem comparador-alvo nem ML
+R0539;DUVIDA;;"AD;MCI";metabolomica;LCR;nao informado;ML: LASSO, plataforma dos metabolitos nao informada
+R0540;DUVIDA;;"outra;FTD";proteomica;outra;nao informado;Fibroblastos de ALS C9ORF72 comparados com FTD C9ORF72, celulas primarias humanas
+R0541;EXCLUIR;E4;"AD;HD";proteomica;tecido cerebral;MS;contexto
+R0542;EXCLUIR;E1;HD;metabolomica;plasma;nao informado;Camundongo R6/1
+R0543;INCLUIR;;HD;lipidomica;tecido cerebral;MALDI-IMS, FT-ICR, LC-MS/MS;
+R0544;EXCLUIR;E1;FTD;proteomica;outra;MS;Neuronios de camundongo
+R0545;EXCLUIR;E3;"AD;MCI";metabolomica;outra;LC-MS, GC-MS;Fezes, sem comparador-alvo nem ML
+R0546;EXCLUIR;E1;AD;lipidomica;tecido cerebral;MS imaging;Camundongos
+R0547;EXCLUIR;E1;AD;metabolomica;outra;nao informado;Camundongos
+R0548;EXCLUIR;E1;HD;proteomica;tecido cerebral;IP-MS;Camundongos
+R0549;DUVIDA;;outra;proteomica;outra;MudPIT;Nasu-Hakola (demencia frontotemporal presenil rara) em linfoblastoides humanos, escopo incerto
+R0550;INCLUIR;;FTD;proteomica;tecido cerebral;TMT-MS;CTE e FTLD-MAPT, comparacao com AD
+R0551;EXCLUIR;E2;FTD;proteomica;LCR;suspension bead array;ML: LASSO e random forest, imunoensaio sem MS
+R0552;EXCLUIR;E3;"MCI;AD";proteomica;LCR;nao informado;Ensaio de viabilidade de estimulacao, proteomica secundaria
+R0553;EXCLUIR;E4;AD;;;;Revisao fora do tema
+R0554;EXCLUIR;E2;MCI;metabolomica;urina;NMR;NMR apenas, E3 tambem
+R0555;INCLUIR;;"AD;MCI";metabolomica;urina;NMR + UHPLC-MS;ML: random forest
+R0556;EXCLUIR;E3;"MCI;AD";metabolomica;LCR;LC-HRMS;PLS-DA sem comparador-alvo nem ML
+R0557;INCLUIR;;FTD;lipidomica;soro;MS;
+R0558;EXCLUIR;E1;AD;proteomica;tecido cerebral;MS;Camundongos
+R0559;DUVIDA;;"MCI;AD";proteomica;outra;nao informado;ML: SVM, plataforma proteomica nao informada
+R0560;EXCLUIR;E1;HD;proteomica;outra;MS;Estudo de ligante em celulas
+R0561;INCLUIR;;"MCI;AD";metabolomica;urina;NMR + MS;ML: LASSO SVM regressao logistica
+R0562;EXCLUIR;E4;"AD;outra";lipidomica;outra;MS;contexto
+R0563;EXCLUIR;E3;"AD;MCI";metabolomica;soro;GC-MS;Sem comparador-alvo nem ML
+R0564;DUVIDA;;outra;metabolomica;"soro;LCR";LC-MS/MS;Risco vascular e cognicao em pacientes sem AVC, VCI nao explicito
+R0565;EXCLUIR;E3;"AD;MCI";proteomica;tecido cerebral;TMT LC-MS/MS;S-nitrosilacao, modelo murino mais cerebro humano AD sem comparador-alvo
+R0566;EXCLUIR;E4;"HD;AD";proteomica;outra;MS;contexto
+R0567;DUVIDA;;"AD;MCI";proteomica;plasma;nao informado;ML: SVM em Down syndrome, plataforma nao informada
+R0568;DUVIDA;;"AD;MCI";proteomica;"soro;plasma";nao informado;Down syndrome, analitos citados sugerem imunoensaio mas plataforma nao informada
+R0569;EXCLUIR;E4;HD;proteomica;outra;MS;contexto
+R0570;EXCLUIR;E3;"AD;MCI";proteomica;LCR;label-free e TMT;Vesiculas extracelulares, sem comparador-alvo nem ML
+R0571;EXCLUIR;E1;outra;proteomica;plasma;nao informado;Rato modelo de PD
+R0572;EXCLUIR;E1;HD;proteomica;tecido cerebral;LC-MS/MS;Camundongos
+R0573;DUVIDA;;"CBD/CBS;AD";proteomica;tecido cerebral;cryo-EM + MS;Filamentos de tau CBD vs AD, MS para PTMs, estudo estrutural
+R0574;EXCLUIR;E3;"AD;MCI";proteomica;plasma;HRMS;Sem comparador-alvo nem ML
+R0575;INCLUIR;;VaD;lipidomica;plasma;LC-MS/MS;ML: elastic net e random forest
+R0576;EXCLUIR;E1;outra;proteomica;tecido cerebral;iTRAQ;Ratos
+R0577;EXCLUIR;E1;"FTD;outra";proteomica;outra;MS;Celulas e iPSC, tecido post-mortem apenas validacao
+R0578;EXCLUIR;E1;HD;proteomica;tecido cerebral;LC-MS label-free;Camundongo zQ175
+R0579;DUVIDA;;FTD;proteomica;tecido cerebral;TMT-MS;Proteoma murino Grn-/-, amostras humanas FTD-GRN apenas validacao possivel, metodo humano nao claro
+R0580;EXCLUIR;E4;;;;;Revisao de ML multiomica fora do tema
+R0581;EXCLUIR;E1;VaD;metabolomica;soro;UPLC-QTOFMS;Ratos
+R0582;DUVIDA;;"AD;MCI";metabolomica;sangue total;MS nao dirigida;Down syndrome, classificador de features pode ser ML mas nao especificado
+R0583;EXCLUIR;E2;"AD;MCI";metabolomica;"soro;LCR";NMR;ML: DSI, NMR apenas
+R0584;EXCLUIR;E4;"VaD;AD";lipidomica;;;contexto
+R0585;EXCLUIR;E3;AD;proteomica;"tecido cerebral;LCR";MS quantitativa;Sem comparador-alvo nem ML
+R0586;EXCLUIR;E3;"AD;MCI";proteomica;"tecido cerebral;LCR;soro";TMT, TOMAHAQ;Sem comparador-alvo nem ML
+R0587;EXCLUIR;E1;HD;metabolomica;plasma;LC-MS;Ovelhas
+R0588;DUVIDA;;"outra;FTD;AD";proteomica;LCR;SWATH LC-MS/MS;ALS com FTD e AD como comparadores (validacao por ELISA), escopo incerto
+R0589;EXCLUIR;E1;FTD;proteomica;tecido cerebral;MS;Camundongos
+R0590;EXCLUIR;E3;"AD;MCI";metabolomica;plasma;LC-MS;Sem comparador-alvo nem ML
+R0591;EXCLUIR;E1;FTD;"proteomica;metabolomica";outra;MS;Neuronios iPSC
+R0592;EXCLUIR;E3;outra;proteomica;outra;LC-MS shotgun;Glioblastoma
+R0593;INCLUIR;;"FTD;AD";metabolomica;plasma;GC-MS;bvFTD vs AD
+R0594;EXCLUIR;E2;"AD;MCI";metabolomica;LCR;NMR;NMR apenas
+R0595;DUVIDA;;FTD;proteomica;tecido cerebral;nao informado;Tauopatia GGT com MAPT, proteomica e fosfoproteomica sem plataforma explicita
+R0596;EXCLUIR;E3;"MCI;AD";lipidomica;plasma;RP-LC-MS;Sem comparador-alvo nem ML
+R0597;EXCLUIR;E2;FTD;;"plasma;tecido cerebral";nao informado;Contagem de EVs em humanos sem MS, camundongo tambem
+R0598;EXCLUIR;E1;FTD;proteomica;outra;MS;Neuronios iPSC
+R0599;EXCLUIR;E3;"AD;MCI";proteomica;tecido cerebral;LC-MS/MS;Sem comparador-alvo nem ML
+R0600;EXCLUIR;E1;outra;proteomica;outra;MS;Gado e iaque

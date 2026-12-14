@@ -1,0 +1,101 @@
+id;decisao;motivo;doenca;omica;matriz;plataforma;observacao
+R0201;EXCLUIR;E2;"FTD;PSP";proteomica;LCR;aptamero (SomaScan);"Proteomica por aptameros sem MS; coorte FTLD genetica"
+R0202;EXCLUIR;E1;outra;proteomica;outra;MS imunopeptidomica;"Microglia derivada de iPSC; preprint"
+R0203;EXCLUIR;E3;MCI;proteomica;plasma;LC-MS/MS TMT;"Declinio cognitivo em idosos; sem doenca-alvo e sem ML"
+R0204;EXCLUIR;E1;HD;lipidomica;"plasma;tecido cerebral";LC-MS;Camundongos zQ175DN
+R0205;EXCLUIR;E1;HD;proteomica;outra;nao informado;Neuronios derivados de celulas-tronco embrionarias humanas
+R0206;DUVIDA;;"AD;MCI";proteomica;tecido cerebral;nao informado;"Deep learning BIONIC sobre proteomica ROSMAP; plataforma MS nao citada no resumo; so DA/MCI. ML: deep learning"
+R0207;DUVIDA;;"MCI;AD";proteomica;LCR;nao informado;"Peptidomica/proteomica CSF ADNI com integracao multimodal e clusterizacao; plataforma e ML nao explicitos"
+R0208;EXCLUIR;E3;"MCI;AD";lipidomica;"plasma;outra";nao informado;"DA/aMCI sem comparador-alvo; PLS-DA apenas (borderline ML); plataforma lipidica nao citada"
+R0209;EXCLUIR;E1;outra;metabolomica;outra;UHPLC-MS/MS;Camundongos PD-MCI
+R0210;EXCLUIR;E3;"MCI;outra";metabolomica;soro;ESI-MS/MS;"MCI e demencia inespecifica vs controles; PLS-DA; sem doenca-alvo nem ML"
+R0211;EXCLUIR;E3;"AD;MCI";proteomica;"tecido cerebral;outra";nao informado;"Retina/cerebro post-mortem DA; ML aplicado a Cp/NLRP3/Abeta42 e nao a omica MS; preprint"
+R0212;EXCLUIR;E3;MCI;metabolomica;plasma;MS;"MCI em sindrome metabolica; sem doenca-alvo nem ML"
+R0213;EXCLUIR;E1;outra;proteomica;outra;proteomica por afinidade MS;"Celulas linfoblastoides PD e modelos celulares HD; tambem E3"
+R0214;EXCLUIR;E1;VaD;metabolomica;"soro;tecido cerebral";UPLC-LTQ-Orbitrap MS;Modelo de rato 2-VO
+R0215;EXCLUIR;E2;"AD;outra";proteomica;plasma;Olink;Imunoensaio Olink em sindrome de Down
+R0216;EXCLUIR;E3;outra;"metabolomica;lipidomica";sangue total;LC-MS;"Parkinsonismo por manganes; sem demencia-alvo nem ML"
+R0217;DUVIDA;;PSP;proteomica;tecido cerebral;nao informado;"PSP post-mortem; proteomica citada sem plataforma e foco em imagem/slices; verificar MS"
+R0218;EXCLUIR;E1;FTD;proteomica;outra;MS;"Modelo celular iTau e neuronios iPSC MAPT; preprint"
+R0219;INCLUIR;;"FTD;outra";proteomica;LCR;DIA-MS;"Portadores C9orf72 assintomaticos e FTD/ALS; NfL por ECL como complemento"
+R0220;EXCLUIR;E1;VaD;proteomica;tecido cerebral;4D DIA;Modelo de rato 4-VO
+R0221;EXCLUIR;E1;HD;proteomica;tecido cerebral;MS;Camundongos R6/2
+R0222;DUVIDA;;HD;proteomica;tecido cerebral;nao informado;"Analise de dados proteomicos de HD juvenil humano; plataforma MS nao citada (provavel MS)"
+R0223;INCLUIR;;"CBD/CBS;PSP;outra";proteomica;tecido cerebral;nao informado;"Proteoma global de cerebro post-mortem CBD/PSP/PiD; MS inferida pois nao explicitada"
+R0224;EXCLUIR;E3;outra;proteomica;saliva;nao informado;"Calculo dentario; sem demencia"
+R0225;EXCLUIR;E2;"FTD;VaD;AD;MCI";proteomica;plasma;NULISA;Painel NULISA (imunoensaio com sequenciamento) sem MS. ML: XGBoost
+R0226;EXCLUIR;E1;outra;proteomica;outra;MS in vitro;"Ensaios in vitro da quinase DCLK3; deep learning de predicao de substrato"
+R0227;EXCLUIR;E3;outra;metabolomica;soro;nao informado;"Sindrome de Sjogren; ML de selecao de metabolitos mas sem demencia"
+R0228;DUVIDA;;"MCI;AD";proteomica;plasma;nao informado;"146 biomarcadores plasmaticos ADNI com ML; plataforma nao citada (pode ser imunoensaio multiplex). ML: DNN, SVM, RF, XGBoost"
+R0229;EXCLUIR;E1;VaD;"metabolomica;proteomica";tecido cerebral;TMT LC-MS/MS;Ratos hipertensos SHR
+R0230;EXCLUIR;E1;outra;metabolomica;soro;nao informado;"Ratos; modelo de comprometimento reprodutivo masculino"
+R0231;DUVIDA;;AD;proteomica;LCR;nao informado;"Mais de 6000 proteinas CSF ADNI com ML; plataforma nao citada (aptamero vs MS). ML: nao especificado"
+R0232;EXCLUIR;E3;"AD;MCI";proteomica;LCR;TMT MS;"APOE em DA/MCI; sem doenca-alvo nem ML"
+R0233;EXCLUIR;E3;"AD;MCI";proteomica;LCR;TMT MS;"Continuo DA; WGCNA sem ML"
+R0234;EXCLUIR;E3;"AD;MCI";proteomica;LCR;MS;"Sintomas depressivos em DA/MCI; sem ML"
+R0235;EXCLUIR;E2;AD;proteomica;LCR;SomaScan 7K;Aptameros sem MS. ML aplicado
+R0236;EXCLUIR;E3;"MCI;AD";proteomica;LCR;TMT MS;"Ensaio com dispositivo Spectris em MCI; sem ML"
+R0237;EXCLUIR;E3;MCI;proteomica;LCR;TMT MS;"MCI A+; validacao SomaScan; sem ML"
+R0238;EXCLUIR;E3;AD;proteomica;"plasma;tecido cerebral;outra";nao informado;"Foco em CLU/DA com modelos celulares e murinos; humano plasma/cerebro DA apenas; sem ML"
+R0239;INCLUIR;;"PSP;outra";proteomica;tecido cerebral;nao informado;"Proteoma cortex pre-frontal PD/MSA/PSP; MS inferida pois nao explicitada"
+R0240;EXCLUIR;E2;"MCI;AD";proteomica;plasma;Olink PEA;Imunoensaio
+R0241;EXCLUIR;E3;"MCI;AD";proteomica;outra;nao informado;"Leucocitos perifericos em MCI/DA; sem comparador-alvo nem ML; plataforma nao citada"
+R0242;EXCLUIR;E3;"MCI;AD";metabolomica;plasma;UHPLC;"Aminoacidos ADNI vs DTI; sem ML"
+R0243;EXCLUIR;E4;"FTD;AD";;;;"Perspectiva sobre splicing alternativo; fora do tema MS"
+R0244;DUVIDA;;"AD;VaD";metabolomica;soro;nao informado;"Aminoacidos em DA e VaD; plataforma nao citada (MS vs analisador de aminoacidos)"
+R0245;EXCLUIR;E4;"HD;outra";;;;"Revisao de docking molecular; fora do tema"
+R0246;EXCLUIR;E4;AD;"proteomica;metabolomica";outra;nao informado;"contexto; revisao multi-omica e ML em DA"
+R0247;EXCLUIR;E3;MCI;metabolomica;"soro;outra";"LC-MS/MS;NMR";"SCFAs em SCI/MCI; sem doenca-alvo nem ML"
+R0248;EXCLUIR;E2;"AD;FTD;outra";proteomica;"LCR;plasma";SomaScan;Aptameros sem MS. ML aplicado
+R0249;EXCLUIR;E2;outra;proteomica;plasma;Olink;"ALS; imunoensaio; tambem E3"
+R0250;EXCLUIR;E4;"AD;MCI";proteomica;tecido cerebral;"STC-DESI;LCM-MS";"contexto; comentario sobre omicas espaciais por MS e ML em DA"
+R0251;DUVIDA;;"AD;MCI";proteomica;"LCR;plasma";nao informado;"Proteomica CSF de 3397 individuos com ML; plataforma nao citada. ML: nao especificado"
+R0252;EXCLUIR;E1;VaD;proteomica;tecido cerebral;"TMT;PRM";Ratos 4-VO
+R0253;INCLUIR;;FTD;proteomica;tecido cerebral;"MS alta resolucao;MS alvo";FTLD-TDP vs demencias nao-TDP
+R0254;EXCLUIR;E1;VaD;metabolomica;plasma;LC-MS/QTOF;Ratos 2-VO
+R0255;EXCLUIR;E4;"AD;HD;outra";lipidomica;plasma;nao informado;"contexto; capitulo de revisao sobre oxisteróis plasmaticos"
+R0256;DUVIDA;;MCI;metabolomica;plasma;nao informado;"Metabolomica alvo em MCI com random forest; plataforma nao citada. ML: random forest"
+R0257;EXCLUIR;E4;outra;;saliva;;"Revisao sistematica PD saliva; fora do tema"
+R0258;EXCLUIR;E4;AD;;saliva;;"Revisao sistematica DA saliva; nao especifica MS; fora do tema"
+R0259;EXCLUIR;E3;"MCI;AD";"proteomica;metabolomica";saliva;nao informado;"Saliva em DA/MCI sem comparador-alvo; WGCNA sem ML"
+R0260;EXCLUIR;E1;HD;proteomica;outra;TMT MS;Modelo celular estriatal
+R0261;DUVIDA;;MCI;proteomica;plasma;nao informado;"E6: sem resumo; proteinas plasmaticas e clusterizacao em MCI, plataforma e ML nao verificaveis"
+R0262;EXCLUIR;E3;outra;proteomica;tecido cerebral;nao informado;"Experiencias psicossociais e cerebro de idosos; sem doenca-alvo nem ML"
+R0263;EXCLUIR;E2;"PSP;outra";proteomica;soro;"PEA;ELISA";Imunoensaio sem MS. ML: XGBoost e random forest
+R0264;EXCLUIR;E1;"FTD;outra";proteomica;outra;SILAC;"Protocolo de celulas C9orf72; tambem E4"
+R0265;INCLUIR;;"CBD/CBS;PSP;FTD;AD";proteomica;tecido cerebral;TMT MS;Tauopatias post-mortem substancia cinzenta e branca
+R0266;EXCLUIR;E1;outra;proteomica;outra;DIA-MS;"Celulas musculares LMNA; fora do tema"
+R0267;INCLUIR;;"PSP;AD";proteomica;"tecido cerebral;plasma;LCR";nao informado;"PSP e DA; proteomica quantitativa de cerebro e cerebrovasculatura; MS inferida"
+R0268;EXCLUIR;E1;outra;proteomica;outra;DIA-MS Orbitrap;Neuronios iPSC XDP
+R0269;EXCLUIR;E3;AD;proteomica;plasma;nao informado;"ML aplicado a imagem (atrofia) e nao a omica; plataforma nao citada"
+R0270;INCLUIR;;"PSP;AD";proteomica;"tecido cerebral;plasma;LCR";nao informado;"Preprint; versao do R0267; MS inferida"
+R0271;EXCLUIR;E3;AD;proteomica;tecido cerebral;TMT LC-MS/MS;"ADRD post-mortem; sem ML"
+R0272;DUVIDA;;"AD;MCI";proteomica;LCR;nao informado;"Preprint; proteoma CSF ADNI com ML; plataforma nao citada. ML: supervisionado"
+R0273;EXCLUIR;E3;"MCI;AD";metabolomica;outra;LC-MS/MS;"Fluido gengival em aMCI/DA; DIABLO integrativo (borderline ML); sem doenca-alvo"
+R0274;EXCLUIR;E3;AD;;;;"sem resumo; titulo indica previsao com fatores clinicos, nao omica MS"
+R0275;EXCLUIR;E2;outra;;;;"Predicao computacional de variantes; sem MS"
+R0276;EXCLUIR;E1;"FTD;outra";proteomica;tecido cerebral;MS quantitativa;Camundongos knock-in C9orf72 e iPSC
+R0277;EXCLUIR;E2;"VaD;AD";proteomica;plasma;Olink;"UK Biobank; imunoensaio. ML aplicado"
+R0278;EXCLUIR;E2;"VaD;AD";metabolomica;plasma;NMR;UK Biobank NMR apenas. ML aplicado
+R0279;EXCLUIR;E1;FTD;lipidomica;tecido cerebral;nao informado;Camundongos FTLD-GRN e iPSC
+R0280;EXCLUIR;E3;AD;proteomica;tecido cerebral;TMT;"GFAP em DA post-mortem; sem ML"
+R0281;DUVIDA;;"MCI;AD";"metabolomica;lipidomica;proteomica";plasma;nao informado;"ML sobre omicas em MCI/DA (EMIF-AD); plataformas nao citadas. ML: selecao com 4 algoritmos"
+R0282;EXCLUIR;E4;outra;;;;"Revisao de oculomica; fora do tema"
+R0283;EXCLUIR;E3;outra;proteomica;LCR;nao informado;"ALS; sem demencia-alvo nem ML"
+R0284;EXCLUIR;E2;HD;;;nanopore computacional;Estudo computacional sem MS. ML aplicado
+R0285;DUVIDA;;"MCI;AD";"metabolomica;lipidomica";plasma;"MS nao-alvo;lipidomica alvo";"ADNI reanalise MS de pMCI; modelo preditivo sem ML explicito; verificar ML"
+R0286;EXCLUIR;E1;outra;"proteomica;metabolomica";outra;nao informado;Peixe bagre
+R0287;DUVIDA;;AD;metabolomica;tecido cerebral;nao informado;"ROSMAP metaboloma e transcriptoma com classificador ML; plataforma nao citada. ML: nao especificado"
+R0288;INCLUIR;;HD;lipidomica;tecido cerebral;nao informado;"Cerebro HD post-mortem; lipidomica (MS inferida) com snRNA-seq"
+R0289;EXCLUIR;E1;HD;proteomica;outra;nao informado;Camundongos R6/1
+R0290;EXCLUIR;E2;"outra;MCI";proteomica;LCR;Olink;"Hidrocefalia de pressao normal; imunoensaio"
+R0291;EXCLUIR;E2;"outra;MCI";proteomica;LCR;Olink;"Preprint; imunoensaio"
+R0292;EXCLUIR;E1;AD;metabolomica;plasma;nao informado;Camundongos 5xFAD
+R0293;EXCLUIR;E1;HD;metabolomica;outra;nao informado;Levedura modelo de HD
+R0294;DUVIDA;;"outra;HD;AD";metabolomica;tecido cerebral;UHPLC-MS/MS;"DLB com comparacao a dados previos de HD e DA; comparador-alvo so da literatura"
+R0295;EXCLUIR;E3;"AD;MCI";lipidomica;plasma;LC-MS/MS;DA/aMCI sem comparador-alvo nem ML
+R0296;EXCLUIR;E4;"HD;AD;MCI";;;;"Revisao de homeostase mitocondrial; fora do tema"
+R0297;EXCLUIR;E1;"AD;PSP;outra";proteomica;outra;MS;"MS em celulas e zebrafish; dosagem serica humana de proteina unica sem omica"
+R0298;EXCLUIR;E1;AD;proteomica;outra;LC-MS/MS;Camundongos AD
+R0299;DUVIDA;;"AD;MCI";proteomica;tecido cerebral;nao informado;"Preprint do R0206; plataforma MS nao citada. ML: deep learning"
+R0300;EXCLUIR;E1;VaD;metabolomica;outra;GC-MS;Ratos VaD

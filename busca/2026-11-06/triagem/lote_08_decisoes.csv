@@ -1,0 +1,73 @@
+id;decisao;motivo;doenca;omica;matriz;plataforma;observacao
+R0701;INCLUIR;;"PSP;CBD/CBS;outra";proteomica;LCR;LC-MS isobaric labelling;
+R0702;EXCLUIR;E3;"HD;AD;outra";proteomica;tecido cerebral;nao informado;Proteomica funcional de cerebro (especie nao clara) sem coorte humana de doenca-alvo. DH so como contexto
+R0703;EXCLUIR;E1;HD;proteomica;tecido cerebral;affinity chromatography+MS;Cerebro de rato e celulas
+R0704;EXCLUIR;E3;"MCI;AD;VaD";metabolomica;"plasma;LCR";UPLC-MS/MS;Metodo analitico sem coorte clinica. VaD/AD apenas na introducao. Borderline
+R0705;EXCLUIR;E1;VaD;proteomica;tecido cerebral;nao informado;Modelo de rato
+R0706;EXCLUIR;E1;outra;proteomica;outra;MS quantitativa;Modelo celular ALS
+R0707;EXCLUIR;E3;"MCI;AD";lipidomica;plasma;HRMS;AD/MCI sem comparador-alvo nem ML
+R0708;EXCLUIR;E2;"MCI;AD";proteomica;soro;ensaio multiplex eletroquimioluminescencia;Imunoensaio. ML: random forest (sem MS)
+R0709;EXCLUIR;E1;HD;metabolomica;outra;LC-MS;Modelo celular de DH, algoritmo de rede
+R0710;EXCLUIR;E1;HD;proteomica;tecido cerebral;nao informado;Camundongos
+R0711;INCLUIR;;HD;proteomica;tecido cerebral;MS marcacao isotopica estavel;Cortex humano HD e HDL2
+R0712;EXCLUIR;E4;FTD;proteomica;;;contexto
+R0713;EXCLUIR;E1;outra;proteomica;tecido cerebral;"LC-MS/MS;MALDI-MSI";Camundongo
+R0714;EXCLUIR;E1;HD;proteomica;outra;nao informado;Levedura
+R0715;EXCLUIR;E1;"AD;MCI";proteomica;outra;SILAC LC-MS;MS so em celulas. Tecido humano por western blot. Tambem E3
+R0716;EXCLUIR;E3;"MCI;AD";proteomica;soro;LC-MS/MS isobaric tagging;AD/MCI sem comparador-alvo nem ML
+R0717;EXCLUIR;E3;"MCI;AD";proteomica;LCR;redox proteomics;AD/aMCI sem comparador-alvo nem ML
+R0718;INCLUIR;;"FTD;AD;VaD";proteomica;LCR;MS alta resolucao;Comparadores AD, DLB, VaD na validacao
+R0719;INCLUIR;;HD;metabolomica;tecido cerebral;LC-LTQ-Orbitrap-MS;
+R0720;EXCLUIR;E4;AD;proteomica;;;contexto
+R0721;EXCLUIR;E1;outra;proteomica;outra;MS label-free;Neuronios de rato em cultura
+R0722;EXCLUIR;E2;MCI;proteomica;soro;ensaio multiplex;Imunoensaio. ML: random forest (sem MS)
+R0723;EXCLUIR;E3;"AD;MCI";metabolomica;soro;UHPLC-MS;AD/MCI sem comparador-alvo nem ML
+R0724;INCLUIR;;HD;metabolomica;tecido cerebral;GC-MS;
+R0725;EXCLUIR;E1;HD;metabolomica;plasma;SPE-CE-MS;Camundongos R6/1
+R0726;DUVIDA;;HD;metabolomica;"plasma;outra";nao informado;Metabolomica global em plasma HD, plataforma nao mencionada (MS vs outra)
+R0727;DUVIDA;;"AD;VaD;FTD";metabolomica;sangue total;HPLC;HPLC de 3 metabolitos de tiamina, deteccao nao informada. Comparadores VaD/FTD. Verificar se e omica
+R0728;INCLUIR;;HD;metabolomica;soro;FIA-ESI-MS/MS;
+R0729;EXCLUIR;E4;"AD;outra";proteomica;;;contexto
+R0730;INCLUIR;;HD;metabolomica;tecido cerebral;MS;Cerebro humano HD e camundongo R6/1
+R0731;DUVIDA;;"AD;MCI";metabolomica;saliva;nao informado;E6: resumo quase vazio. Plataforma e ML (preditores) nao verificaveis
+R0732;EXCLUIR;E4;AD;proteomica;;;Revisao de biomarcadores de AD, fora do tema estrito
+R0733;EXCLUIR;E1;HD;proteomica;outra;2D-DIGE MALDI-MS;Linhagem celular de camundongo
+R0734;EXCLUIR;E3;"AD;MCI";proteomica;tecido cerebral;MS label-free;AD/MCI sem comparador-alvo nem ML
+R0735;EXCLUIR;E3;"AD;MCI";proteomica;LCR;MALDI-MS;N-glicoma. AD/MCI sem comparador-alvo nem ML
+R0736;EXCLUIR;E1;VaD;proteomica;plasma;MS;Camundongo CADASIL
+R0737;EXCLUIR;E3;"AD;MCI";proteomica;"LCR;soro";nao informado;Imunoproteomica AD/aMCI sem comparador-alvo nem ML
+R0738;EXCLUIR;E3;AD;proteomica;tecido cerebral;MS alvo-dirigida;AD sem comparador-alvo nem ML
+R0739;DUVIDA;;"MCI;AD";proteomica;plasma;nao informado;ML: lasso+rede bayesiana sobre MRI e proteomica ADNI. Plataforma proteomica nao informada (MS vs imunoensaio)
+R0740;DUVIDA;;"AD;MCI";proteomica;soro;nao informado;ML: random forest, painel de 21 proteinas. Plataforma nao informada (provavel imunoensaio)
+R0741;EXCLUIR;E3;"MCI;AD";metabolomica;plasma;UPLC-QTOF;AD/MCI sem comparador-alvo. OPLS-DA considerado quimiometria, nao ML. Borderline
+R0742;EXCLUIR;E1;HD;metabolomica;outra;UPLC-IM-MS;Neuronios estriatais de camundongo
+R0743;INCLUIR;;HD;proteomica;LCR;SELDI-TOF MS;
+R0744;EXCLUIR;E1;AD;proteomica;soro;2DE LC-MS/MS;MS so em cerebro de camundongo. Soro humano validado sem MS evidente. Tambem E3
+R0745;EXCLUIR;E4;HD;lipidomica;;;contexto
+R0746;EXCLUIR;E4;"HD;AD;outra";proteomica;;;contexto
+R0747;EXCLUIR;E1;"FTD;PSP";proteomica;outra;isobaric labeling LC-MS/MS;Celulas de neuroblastoma
+R0748;EXCLUIR;E4;AD;;;;Revisao ADNI imunoensaio, fora do tema
+R0749;EXCLUIR;E3;"MCI;AD";lipidomica;"plasma;tecido cerebral";MS/MS;AD/MCI sem comparador-alvo nem ML
+R0750;EXCLUIR;E1;ARD;proteomica;tecido cerebral;2DE MS;Rato Wernicke-Korsakoff
+R0751;EXCLUIR;E1;AD;proteomica;tecido cerebral;redox proteomics;Camundongos 3xTg-AD
+R0752;EXCLUIR;E1;"HD;AD";proteomica;outra;MS quantitativa;Interactoma em celulas
+R0753;EXCLUIR;E1;"HD;AD";proteomica;outra;MS alta resolucao;C. elegans
+R0754;EXCLUIR;E3;"AD;MCI";lipidomica;plasma;UPLC-MS;AD/MCI sem comparador-alvo. Analise multivariada, sem ML explicito
+R0755;EXCLUIR;E2;MCI;proteomica;plasma;imunoensaio multiplex;Depressao tardia com MCI, sem MS
+R0756;EXCLUIR;E1;AD;proteomica;outra;MS;Estudo in vitro de proteina recombinante, sem amostra humana. Tambem E3
+R0757;INCLUIR;;"AD;FTD;PSP";proteomica;tecido cerebral;MS quantitativa;Bulbo olfatorio post-mortem, AD e coorte FTLD/PSP/LBD
+R0758;EXCLUIR;E3;"MCI;AD";lipidomica;"LCR;tecido cerebral";MS alta resolucao;AD/MCI/demencia sem comparador-alvo nem ML
+R0759;EXCLUIR;E4;AD;;LCR;;Revisao fora do tema (neurotransmissores)
+R0760;EXCLUIR;E4;;metabolomica;;;Revisao geral de metabolomica, fora do tema
+R0761;EXCLUIR;E4;;proteomica;;MS;Revisao de MS de proteinas oxidadas, fora de demencias
+R0762;EXCLUIR;E1;HD;lipidomica;tecido cerebral;LC-MS/MS;Camundongos knock-in
+R0763;EXCLUIR;E1;HD;proteomica;outra;HDX-MS;Peptideo sintetico in vitro
+R0764;EXCLUIR;E1;FTD;proteomica;outra;AP-MS;Celulas
+R0765;EXCLUIR;E4;"AD;outra";proteomica;;;contexto
+R0766;INCLUIR;;HD;metabolomica;tecido cerebral;GC-MS;
+R0767;EXCLUIR;E1;VaD;proteomica;tecido cerebral;2DE MS;Modelo de rato
+R0768;DUVIDA;;"AD;FTD";proteomica;LCR;proteomica+ELISA;Proteomica de LCR para Abeta-associadas (plataforma MS nao explicita). FTD apenas comparador por ELISA
+R0769;DUVIDA;;"AD;MCI";proteomica;LCR;MS multiplexada alvo-dirigida;AD/MCI. Analise multivariada supervisionada: ML? Verificar no texto completo
+R0770;EXCLUIR;E2;"MCI;AD";proteomica;plasma;ELISA;Imunoensaio
+R0771;EXCLUIR;E4;"HD;AD";proteomica;;;Revisao fora do tema (nanotecnologia)
+R0772;INCLUIR;;HD;metabolomica;plasma;LC com detecao eletroquimica;Cromatografia sem MS, aceita pelo criterio. PHD e HD sintomatico

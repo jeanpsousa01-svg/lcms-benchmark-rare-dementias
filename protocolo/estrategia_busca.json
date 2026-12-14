@@ -1,0 +1,24 @@
+{
+  "_descricao": "Blocos de termos (PubMed [tiab] / Scopus TITLE-ABS-KEY). Consultas = combinação AND de blocos. Editar aqui e reexecutar scripts/search_databases.py.",
+  "periodo": {"de": 2015, "ate": 2026},
+  "blocos": {
+    "D_raras": ["frontotemporal dementia", "frontotemporal lobar degeneration", "FTLD", "bvFTD", "primary progressive aphasia", "semantic dementia", "corticobasal degeneration", "corticobasal syndrome", "progressive supranuclear palsy", "Huntington disease", "Huntington's disease"],
+    "D_nao_proteinopaticas": ["vascular dementia", "vascular cognitive impairment", "subcortical ischemic vascular", "alcohol-related dementia", "alcohol-related brain damage", "alcoholic dementia", "Wernicke-Korsakoff", "Korsakoff syndrome"],
+    "D_CCL": ["mild cognitive impairment"],
+    "D_DA": ["Alzheimer's disease", "Alzheimer disease"],
+    "O_omicas": ["metabolomic*", "metabonomic*", "lipidomic*", "proteomic*", "metabolic profiling", "lipid profiling", "metabolic signature"],
+    "T_cromatografia_MS": ["mass spectrometry", "mass spectrometric", "LC-MS", "LC-MS/MS", "GC-MS", "UHPLC", "UPLC", "liquid chromatography", "gas chromatography", "capillary electrophoresis", "MALDI", "Orbitrap", "time-of-flight", "tandem mass"],
+    "ML": ["machine learning", "deep learning", "random forest", "support vector", "XGBoost", "gradient boosting", "LASSO", "elastic net", "neural network", "PLS-DA", "OPLS-DA", "artificial intelligence"]
+  },
+  "consultas": {
+    "Q1_raras": ["D_raras", "O_omicas", "T_cromatografia_MS"],
+    "Q2_nao_proteinopaticas": ["D_nao_proteinopaticas", "O_omicas", "T_cromatografia_MS"],
+    "Q3_CCL_vs_DA": ["D_CCL", "D_DA", "O_omicas", "T_cromatografia_MS"],
+    "Q4_ML_omicas_demencias": [["D_raras", "D_nao_proteinopaticas", "D_CCL"], "O_omicas", "ML"]
+  },
+  "filtros": {
+    "pubmed_excluir_somente_animais": true,
+    "scopus_doctypes": ["ar", "re"],
+    "scopus_idioma": "english"
+  }
+}

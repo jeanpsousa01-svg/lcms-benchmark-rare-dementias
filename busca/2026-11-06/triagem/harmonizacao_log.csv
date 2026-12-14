@@ -1,0 +1,465 @@
+﻿id;campo;antes;depois;regra
+R0004;doenca;"PSP;CBD/CBS";PSP,CBD/CBS;H1
+R0005;doenca;"PSP;AD;outra";PSP,AD,outra;H1
+R0006;doenca;"AD;MCI";AD,MCI;H1
+R0007;doenca;"FTD;AD;MCI;outra";FTD,AD,MCI,outra;H1
+R0008;doenca;"FTD;outra";FTD,outra;H1
+R0009;doenca;"AD;MCI";AD,MCI;H1
+R0011;doenca;"AD;MCI";AD,MCI;H1
+R0015;doenca;"AD;MCI";AD,MCI;H1
+R0017;doenca;"VaD;AD";VaD,AD;H1
+R0017;plataforma;"LC-MS;NMR";LC-MS,NMR;H1
+R0020;doenca;"AD;MCI";AD,MCI;H1
+R0020;omica;"metabolomica;lipidomica";metabolomica,lipidomica;H1
+R0023;doenca;"AD;PSP";AD,PSP;H1
+R0025;doenca;"VaD;AD";VaD,AD;H1
+R0030;doenca;"MCI;AD";MCI,AD;H1
+R0031;doenca;"FTD;AD;outra";FTD,AD,outra;H1
+R0033;doenca;"VaD;AD";VaD,AD;H1
+R0033;plataforma;"LC-MS/MS;PRM";LC-MS/MS,PRM;H1
+R0034;doenca;"AD;MCI";AD,MCI;H1
+R0035;doenca;"AD;MCI";AD,MCI;H1
+R0035;plataforma;"Luminex;SomaScan";Luminex,SomaScan;H1
+R0036;doenca;"AD;MCI";AD,MCI;H1
+R0037;doenca;"PSP;outra";PSP,outra;H1
+R0039;doenca;"AD;MCI";AD,MCI;H1
+R0040;doenca;"AD;FTD;PSP;VaD;outra";AD,FTD,PSP,VaD,outra;H1
+R0041;doenca;"AD;MCI";AD,MCI;H1
+R0042;doenca;"AD;MCI";AD,MCI;H1
+R0043;omica;"metabolomica;proteomica";metabolomica,proteomica;H1
+R0044;doenca;"AD;MCI";AD,MCI;H1
+R0045;doenca;"AD;MCI";AD,MCI;H1
+R0047;doenca;"VaD;AD";VaD,AD;H1
+R0048;doenca;"AD;MCI";AD,MCI;H1
+R0051;doenca;"AD;MCI";AD,MCI;H1
+R0051;matriz;"plasma;urina;saliva";plasma,urina,saliva;H1
+R0052;doenca;"CBD/CBS;PSP;AD;outra";CBD/CBS,PSP,AD,outra;H1
+R0055;doenca;"PSP;outra";PSP,outra;H1
+R0056;doenca;"AD;VaD";AD,VaD;H1
+R0057;doenca;"PSP;outra";PSP,outra;H1
+R0059;doenca;"AD;MCI";AD,MCI;H1
+R0059;omica;"metabolomica;lipidomica";metabolomica,lipidomica;H1
+R0060;doenca;"CBD/CBS;PSP;AD";CBD/CBS,PSP,AD;H1
+R0063;matriz;"plasma;LCR";plasma,LCR;H1
+R0064;doenca;"MCI;AD";MCI,AD;H1
+R0064;omica;"metabolomica;lipidomica";metabolomica,lipidomica;H1
+R0064;matriz;"plasma;soro";plasma,soro;H1
+R0067;doenca;"AD;MCI";AD,MCI;H1
+R0067;matriz;"plasma;tecido cerebral";plasma,tecido cerebral;H1
+R0068;doenca;"MCI;AD";MCI,AD;H1
+R0069;doenca;"AD;FTD;outra";AD,FTD,outra;H1
+R0069;matriz;"LCR;plasma";LCR,plasma;H1
+R0070;omica;"metabolomica;lipidomica";metabolomica,lipidomica;H1
+R0071;matriz;"plasma;tecido cerebral";plasma,tecido cerebral;H1
+R0072;doenca;"AD;MCI";AD,MCI;H1
+R0072;matriz;"soro;LCR";soro,LCR;H1
+R0072;plataforma;"LiP-MS;DIA";LiP-MS,DIA;H1
+R0075;doenca;"MCI;AD";MCI,AD;H1
+R0075;matriz;"LCR;plasma";LCR,plasma;H1
+R0076;doenca;"AD;MCI";AD,MCI;H1
+R0076;omica;"metabolomica;lipidomica";metabolomica,lipidomica;H1
+R0077;doenca;"AD;MCI";AD,MCI;H1
+R0078;doenca;"AD;MCI";AD,MCI;H1
+R0080;doenca;"MCI;AD";MCI,AD;H1
+R0082;doenca;"HD;AD";HD,AD;H1
+R0083;doenca;"FTD;AD;outra";FTD,AD,outra;H1
+R0084;doenca;"VaD;AD";VaD,AD;H1
+R0087;doenca;"FTD;AD";FTD,AD;H1
+R0088;doenca;"HD;FTD;AD";HD,FTD,AD;H1
+R0090;omica;"proteomica;metabolomica";proteomica,metabolomica;H1
+R0093;doenca;"HD;AD";HD,AD;H1
+R0094;doenca;"AD;MCI";AD,MCI;H1
+R0095;doenca;"AD;MCI";AD,MCI;H1
+R0099;doenca;"AD;PSP;outra";AD,PSP,outra;H1
+R0099;plataforma;"AP-MS;PRM";AP-MS,PRM;H1
+R0100;doenca;"AD;FTD;MCI;outra";AD,FTD,MCI,outra;H1
+R0201;doenca;"FTD;PSP";FTD,PSP;H1
+R0204;matriz;"plasma;tecido cerebral";plasma,tecido cerebral;H1
+R0206;doenca;"AD;MCI";AD,MCI;H1
+R0207;doenca;"MCI;AD";MCI,AD;H1
+R0208;doenca;"MCI;AD";MCI,AD;H1
+R0208;matriz;"plasma;outra";plasma,outra;H1
+R0210;doenca;"MCI;outra";MCI,outra;H1
+R0211;doenca;"AD;MCI";AD,MCI;H1
+R0211;matriz;"tecido cerebral;outra";tecido cerebral,outra;H1
+R0214;matriz;"soro;tecido cerebral";soro,tecido cerebral;H1
+R0215;doenca;"AD;outra";AD,outra;H1
+R0216;omica;"metabolomica;lipidomica";metabolomica,lipidomica;H1
+R0219;doenca;"FTD;outra";FTD,outra;H1
+R0223;doenca;"CBD/CBS;PSP;outra";CBD/CBS,PSP,outra;H1
+R0225;doenca;"FTD;VaD;AD;MCI";FTD,VaD,AD,MCI;H1
+R0228;doenca;"MCI;AD";MCI,AD;H1
+R0229;omica;"metabolomica;proteomica";metabolomica,proteomica;H1
+R0232;doenca;"AD;MCI";AD,MCI;H1
+R0233;doenca;"AD;MCI";AD,MCI;H1
+R0234;doenca;"AD;MCI";AD,MCI;H1
+R0236;doenca;"MCI;AD";MCI,AD;H1
+R0238;matriz;"plasma;tecido cerebral;outra";plasma,tecido cerebral,outra;H1
+R0239;doenca;"PSP;outra";PSP,outra;H1
+R0240;doenca;"MCI;AD";MCI,AD;H1
+R0241;doenca;"MCI;AD";MCI,AD;H1
+R0242;doenca;"MCI;AD";MCI,AD;H1
+R0243;doenca;"FTD;AD";FTD,AD;H1
+R0244;doenca;"AD;VaD";AD,VaD;H1
+R0245;doenca;"HD;outra";HD,outra;H1
+R0246;omica;"proteomica;metabolomica";proteomica,metabolomica;H1
+R0247;matriz;"soro;outra";soro,outra;H1
+R0247;plataforma;"LC-MS/MS;NMR";LC-MS/MS,NMR;H1
+R0248;doenca;"AD;FTD;outra";AD,FTD,outra;H1
+R0248;matriz;"LCR;plasma";LCR,plasma;H1
+R0250;doenca;"AD;MCI";AD,MCI;H1
+R0250;plataforma;"STC-DESI;LCM-MS";STC-DESI,LCM-MS;H1
+R0251;doenca;"AD;MCI";AD,MCI;H1
+R0251;matriz;"LCR;plasma";LCR,plasma;H1
+R0252;plataforma;"TMT;PRM";TMT,PRM;H1
+R0253;plataforma;"MS alta resolucao;MS alvo";MS alta resolucao,MS alvo;H1
+R0255;doenca;"AD;HD;outra";AD,HD,outra;H1
+R0259;doenca;"MCI;AD";MCI,AD;H1
+R0259;omica;"proteomica;metabolomica";proteomica,metabolomica;H1
+R0263;doenca;"PSP;outra";PSP,outra;H1
+R0263;plataforma;"PEA;ELISA";PEA,ELISA;H1
+R0264;doenca;"FTD;outra";FTD,outra;H1
+R0265;doenca;"CBD/CBS;PSP;FTD;AD";CBD/CBS,PSP,FTD,AD;H1
+R0267;doenca;"PSP;AD";PSP,AD;H1
+R0267;matriz;"tecido cerebral;plasma;LCR";tecido cerebral,plasma,LCR;H1
+R0270;doenca;"PSP;AD";PSP,AD;H1
+R0270;matriz;"tecido cerebral;plasma;LCR";tecido cerebral,plasma,LCR;H1
+R0272;doenca;"AD;MCI";AD,MCI;H1
+R0273;doenca;"MCI;AD";MCI,AD;H1
+R0276;doenca;"FTD;outra";FTD,outra;H1
+R0277;doenca;"VaD;AD";VaD,AD;H1
+R0278;doenca;"VaD;AD";VaD,AD;H1
+R0281;doenca;"MCI;AD";MCI,AD;H1
+R0281;omica;"metabolomica;lipidomica;proteomica";metabolomica,lipidomica,proteomica;H1
+R0285;doenca;"MCI;AD";MCI,AD;H1
+R0285;omica;"metabolomica;lipidomica";metabolomica,lipidomica;H1
+R0285;plataforma;"MS nao-alvo;lipidomica alvo";MS nao-alvo,lipidomica alvo;H1
+R0286;omica;"proteomica;metabolomica";proteomica,metabolomica;H1
+R0290;doenca;"outra;MCI";outra,MCI;H1
+R0291;doenca;"outra;MCI";outra,MCI;H1
+R0294;doenca;"outra;HD;AD";outra,HD,AD;H1
+R0295;doenca;"AD;MCI";AD,MCI;H1
+R0296;doenca;"HD;AD;MCI";HD,AD,MCI;H1
+R0297;doenca;"AD;PSP;outra";AD,PSP,outra;H1
+R0299;doenca;"AD;MCI";AD,MCI;H1
+R0301;doenca;"FTD;outra";FTD,outra;H1
+R0303;doenca;"outra;VaD;HD;AD";outra,VaD,HD,AD;H1
+R0304;doenca;"FTD;outra";FTD,outra;H1
+R0306;doenca;"AD;MCI";AD,MCI;H1
+R0311;omica;"proteomica;metabolomica";proteomica,metabolomica;H1
+R0312;doenca;"AD;MCI";AD,MCI;H1
+R0317;doenca;"FTD;AD";FTD,AD;H1
+R0319;doenca;"PSP;AD";PSP,AD;H1
+R0321;doenca;"AD;MCI";AD,MCI;H1
+R0322;doenca;"AD;MCI";AD,MCI;H1
+R0323;doenca;"MCI;AD";MCI,AD;H1
+R0323;matriz;"tecido cerebral;soro";tecido cerebral,soro;H1
+R0328;doenca;"MCI;AD";MCI,AD;H1
+R0328;matriz;"plasma;LCR";plasma,LCR;H1
+R0333;doenca;"AD;MCI";AD,MCI;H1
+R0334;doenca;"MCI;AD";MCI,AD;H1
+R0334;matriz;"LCR;soro";LCR,soro;H1
+R0336;doenca;"MCI;AD";MCI,AD;H1
+R0336;omica;"lipidomica;metabolomica";lipidomica,metabolomica;H1
+R0338;doenca;"MCI;AD";MCI,AD;H1
+R0340;doenca;"MCI;AD";MCI,AD;H1
+R0342;doenca;"VaD;AD";VaD,AD;H1
+R0343;doenca;"MCI;AD";MCI,AD;H1
+R0345;doenca;"AD;MCI";AD,MCI;H1
+R0346;omica;"proteomica;lipidomica";proteomica,lipidomica;H1
+R0347;omica;"proteomica;lipidomica";proteomica,lipidomica;H1
+R0353;doenca;"AD;MCI";AD,MCI;H1
+R0355;plataforma;"NMR;MS";NMR,MS;H1
+R0358;doenca;"AD;VaD";AD,VaD;H1
+R0360;doenca;"AD;VaD;FTD";AD,VaD,FTD;H1
+R0361;doenca;"AD;outra";AD,outra;H1
+R0364;doenca;"AD;FTD";AD,FTD;H1
+R0368;doenca;"AD;MCI";AD,MCI;H1
+R0373;doenca;"AD;MCI";AD,MCI;H1
+R0373;plataforma;"GC-MS;LC-MS";GC-MS,LC-MS;H1
+R0375;doenca;"FTD;outra";FTD,outra;H1
+R0379;doenca;"MCI;AD";MCI,AD;H1
+R0382;doenca;"HD;AD";HD,AD;H1
+R0384;doenca;"MCI;AD";MCI,AD;H1
+R0386;doenca;"MCI;AD";MCI,AD;H1
+R0394;doenca;"AD;MCI";AD,MCI;H1
+R0394;matriz;"plasma;LCR";plasma,LCR;H1
+R0396;doenca;"AD;MCI";AD,MCI;H1
+R0401;doenca;"AD;MCI";AD,MCI;H1
+R0402;doenca;"MCI;AD";MCI,AD;H1
+R0403;doenca;"AD;MCI";AD,MCI;H1
+R0406;doenca;"MCI;AD";MCI,AD;H1
+R0408;doenca;"MCI;outra";MCI,outra;H1
+R0409;doenca;"MCI;AD";MCI,AD;H1
+R0410;doenca;"MCI;AD";MCI,AD;H1
+R0411;omica;"proteomica;metabolomica";proteomica,metabolomica;H1
+R0411;matriz;"LCR;plasma";LCR,plasma;H1
+R0413;matriz;"plasma;tecido cerebral";plasma,tecido cerebral;H1
+R0415;doenca;"FTD;AD;MCI";FTD,AD,MCI;H1
+R0416;doenca;"FTD;AD;MCI";FTD,AD,MCI;H1
+R0417;omica;"proteomica;metabolomica";proteomica,metabolomica;H1
+R0417;matriz;"saliva;urina;outra";saliva,urina,outra;H1
+R0419;doenca;"MCI;AD";MCI,AD;H1
+R0420;doenca;"FTD;AD";FTD,AD;H1
+R0425;doenca;"AD;MCI";AD,MCI;H1
+R0425;matriz;"saliva;LCR";saliva,LCR;H1
+R0427;doenca;"AD;MCI;outra";AD,MCI,outra;H1
+R0428;doenca;"FTD;outra";FTD,outra;H1
+R0429;doenca;"FTD;PPA";FTD,PPA;H1
+R0430;doenca;"HD;AD;outra";HD,AD,outra;H1
+R0431;doenca;"AD;MCI;VaD;FTD";AD,MCI,VaD,FTD;H1
+R0433;doenca;"AD;outra";AD,outra;H1
+R0433;omica;"metabolomica;lipidomica";metabolomica,lipidomica;H1
+R0436;doenca;"PSP;AD;outra";PSP,AD,outra;H1
+R0437;doenca;"FTD;AD";FTD,AD;H1
+R0438;doenca;"AD;MCI";AD,MCI;H1
+R0439;doenca;"AD;MCI";AD,MCI;H1
+R0441;doenca;"AD;outra";AD,outra;H1
+R0442;omica;"proteomica;metabolomica";proteomica,metabolomica;H1
+R0443;doenca;"AD;MCI";AD,MCI;H1
+R0444;matriz;"LCR;plasma";LCR,plasma;H1
+R0444;plataforma;SomaScan, Olink, TMT-MS;SomaScan,Olink,TMT-MS;H1
+R0445;doenca;"AD;MCI";AD,MCI;H1
+R0445;omica;"metabolomica;proteomica";metabolomica,proteomica;H1
+R0446;doenca;"AD;FTD";AD,FTD;H1
+R0449;omica;"metabolomica;lipidomica";metabolomica,lipidomica;H1
+R0452;doenca;"FTD;AD;outra";FTD,AD,outra;H1
+R0455;doenca;"FTD;outra";FTD,outra;H1
+R0456;doenca;"AD;PSP";AD,PSP;H1
+R0458;doenca;"AD;MCI";AD,MCI;H1
+R0461;doenca;"HD;AD;outra";HD,AD,outra;H1
+R0462;doenca;"AD;MCI";AD,MCI;H1
+R0467;doenca;"MCI;outra";MCI,outra;H1
+R0470;matriz;"tecido cerebral;LCR";tecido cerebral,LCR;H1
+R0472;doenca;"FTD;outra";FTD,outra;H1
+R0475;doenca;"VaD;AD";VaD,AD;H1
+R0476;omica;"proteomica;metabolomica";proteomica,metabolomica;H1
+R0477;doenca;"PSP;outra";PSP,outra;H1
+R0481;doenca;"MCI;AD";MCI,AD;H1
+R0483;doenca;"MCI;AD";MCI,AD;H1
+R0483;matriz;"LCR;plasma";LCR,plasma;H1
+R0484;doenca;"MCI;AD";MCI,AD;H1
+R0485;doenca;"MCI;AD";MCI,AD;H1
+R0486;doenca;"MCI;AD";MCI,AD;H1
+R0486;matriz;"plasma;LCR";plasma,LCR;H1
+R0490;doenca;"AD;FTD;PSP;outra";AD,FTD,PSP,outra;H1
+R0492;doenca;"AD;MCI";AD,MCI;H1
+R0494;doenca;"MCI;AD";MCI,AD;H1
+R0495;doenca;"AD;MCI";AD,MCI;H1
+R0495;omica;"metabolomica;lipidomica";metabolomica,lipidomica;H1
+R0496;doenca;"MCI;AD";MCI,AD;H1
+R0497;doenca;"AD;MCI";AD,MCI;H1
+R0497;omica;"metabolomica;proteomica";metabolomica,proteomica;H1
+R0506;doenca;"MCI;AD";MCI,AD;H1
+R0507;doenca;"AD;MCI";AD,MCI;H1
+R0510;doenca;"AD;VaD";AD,VaD;H1
+R0511;doenca;"AD;MCI";AD,MCI;H1
+R0512;plataforma;CE-MS, LC-MS;CE-MS,LC-MS;H1
+R0514;doenca;"HD;AD";HD,AD;H1
+R0514;plataforma;MS, NMR;MS,NMR;H1
+R0515;doenca;"AD;MCI";AD,MCI;H1
+R0515;plataforma;GC-MS, LC-MS;GC-MS,LC-MS;H1
+R0516;doenca;"AD;MCI";AD,MCI;H1
+R0518;doenca;"FTD;outra";FTD,outra;H1
+R0526;doenca;"AD;MCI";AD,MCI;H1
+R0531;doenca;"MCI;AD";MCI,AD;H1
+R0532;doenca;"MCI;AD";MCI,AD;H1
+R0533;doenca;"AD;MCI";AD,MCI;H1
+R0534;doenca;"AD;VaD";AD,VaD;H1
+R0536;doenca;"AD;MCI";AD,MCI;H1
+R0536;plataforma;LC-MS, NMR;LC-MS,NMR;H1
+R0538;doenca;"AD;MCI";AD,MCI;H1
+R0539;doenca;"AD;MCI";AD,MCI;H1
+R0540;doenca;"outra;FTD";outra,FTD;H1
+R0541;doenca;"AD;HD";AD,HD;H1
+R0543;plataforma;MALDI-IMS, FT-ICR, LC-MS/MS;MALDI-IMS,FT-ICR,LC-MS/MS;H1
+R0545;doenca;"AD;MCI";AD,MCI;H1
+R0545;plataforma;LC-MS, GC-MS;LC-MS,GC-MS;H1
+R0552;doenca;"MCI;AD";MCI,AD;H1
+R0555;doenca;"AD;MCI";AD,MCI;H1
+R0556;doenca;"MCI;AD";MCI,AD;H1
+R0559;doenca;"MCI;AD";MCI,AD;H1
+R0561;doenca;"MCI;AD";MCI,AD;H1
+R0562;doenca;"AD;outra";AD,outra;H1
+R0563;doenca;"AD;MCI";AD,MCI;H1
+R0564;matriz;"soro;LCR";soro,LCR;H1
+R0565;doenca;"AD;MCI";AD,MCI;H1
+R0566;doenca;"HD;AD";HD,AD;H1
+R0567;doenca;"AD;MCI";AD,MCI;H1
+R0568;doenca;"AD;MCI";AD,MCI;H1
+R0568;matriz;"soro;plasma";soro,plasma;H1
+R0570;doenca;"AD;MCI";AD,MCI;H1
+R0573;doenca;"CBD/CBS;AD";CBD/CBS,AD;H1
+R0574;doenca;"AD;MCI";AD,MCI;H1
+R0577;doenca;"FTD;outra";FTD,outra;H1
+R0582;doenca;"AD;MCI";AD,MCI;H1
+R0583;doenca;"AD;MCI";AD,MCI;H1
+R0583;matriz;"soro;LCR";soro,LCR;H1
+R0584;doenca;"VaD;AD";VaD,AD;H1
+R0585;matriz;"tecido cerebral;LCR";tecido cerebral,LCR;H1
+R0586;doenca;"AD;MCI";AD,MCI;H1
+R0586;matriz;"tecido cerebral;LCR;soro";tecido cerebral,LCR,soro;H1
+R0586;plataforma;TMT, TOMAHAQ;TMT,TOMAHAQ;H1
+R0588;doenca;"outra;FTD;AD";outra,FTD,AD;H1
+R0590;doenca;"AD;MCI";AD,MCI;H1
+R0591;omica;"proteomica;metabolomica";proteomica,metabolomica;H1
+R0593;doenca;"FTD;AD";FTD,AD;H1
+R0594;doenca;"AD;MCI";AD,MCI;H1
+R0596;doenca;"MCI;AD";MCI,AD;H1
+R0597;matriz;"plasma;tecido cerebral";plasma,tecido cerebral;H1
+R0599;doenca;"AD;MCI";AD,MCI;H1
+R0601;omica;"proteomica;metabolomica";proteomica,metabolomica;H1
+R0602;omica;"metabolomica;lipidomica";metabolomica,lipidomica;H1
+R0602;matriz;"plasma;LCR";plasma,LCR;H1
+R0605;doenca;"AD;HD;outra";AD,HD,outra;H1
+R0609;doenca;"AD;MCI";AD,MCI;H1
+R0609;matriz;"soro;plasma";soro,plasma;H1
+R0611;doenca;"AD;MCI";AD,MCI;H1
+R0615;doenca;"AD;MCI";AD,MCI;H1
+R0618;omica;"metabolomica;proteomica";metabolomica,proteomica;H1
+R0619;doenca;"MCI;AD";MCI,AD;H1
+R0621;doenca;"MCI;AD";MCI,AD;H1
+R0622;doenca;"VaD;AD";VaD,AD;H1
+R0625;doenca;"FTD;AD";FTD,AD;H1
+R0628;matriz;"LCR;plasma";LCR,plasma;H1
+R0629;doenca;"MCI;AD";MCI,AD;H1
+R0630;doenca;"HD;outra";HD,outra;H1
+R0631;doenca;"MCI;AD";MCI,AD;H1
+R0632;doenca;"PSP;outra";PSP,outra;H1
+R0632;plataforma;"CE-MS;LC-MS";CE-MS,LC-MS;H1
+R0633;omica;"proteomica;metabolomica";proteomica,metabolomica;H1
+R0640;doenca;"AD;HD";AD,HD;H1
+R0642;doenca;"AD;MCI;FTD";AD,MCI,FTD;H1
+R0646;doenca;"AD;FTD";AD,FTD;H1
+R0654;doenca;"MCI;AD";MCI,AD;H1
+R0655;doenca;"outra;PSP;AD";outra,PSP,AD;H1
+R0659;doenca;"outra;PSP";outra,PSP;H1
+R0665;doenca;"MCI;AD";MCI,AD;H1
+R0666;doenca;"MCI;AD";MCI,AD;H1
+R0669;doenca;"FTD;outra";FTD,outra;H1
+R0672;doenca;"AD;MCI";AD,MCI;H1
+R0673;doenca;"FTD;AD";FTD,AD;H1
+R0674;doenca;"AD;MCI";AD,MCI;H1
+R0676;matriz;"soro;tecido cerebral";soro,tecido cerebral;H1
+R0677;doenca;"AD;MCI";AD,MCI;H1
+R0678;doenca;"AD;MCI";AD,MCI;H1
+R0679;doenca;"AD;MCI";AD,MCI;H1
+R0679;matriz;"tecido cerebral;sangue total";tecido cerebral,sangue total;H1
+R0684;doenca;"AD;FTD";AD,FTD;H1
+R0685;matriz;"tecido cerebral;soro";tecido cerebral,soro;H1
+R0688;doenca;"MCI;AD";MCI,AD;H1
+R0689;doenca;"outra;HD";outra,HD;H1
+R0691;doenca;"FTD;outra";FTD,outra;H1
+R0699;matriz;"LCR;plasma;tecido cerebral";LCR,plasma,tecido cerebral;H1
+R0701;doenca;"PSP;CBD/CBS;outra";PSP,CBD/CBS,outra;H1
+R0702;doenca;"HD;AD;outra";HD,AD,outra;H1
+R0704;doenca;"MCI;AD;VaD";MCI,AD,VaD;H1
+R0704;matriz;"plasma;LCR";plasma,LCR;H1
+R0707;doenca;"MCI;AD";MCI,AD;H1
+R0708;doenca;"MCI;AD";MCI,AD;H1
+R0713;plataforma;"LC-MS/MS;MALDI-MSI";LC-MS/MS,MALDI-MSI;H1
+R0715;doenca;"AD;MCI";AD,MCI;H1
+R0716;doenca;"MCI;AD";MCI,AD;H1
+R0717;doenca;"MCI;AD";MCI,AD;H1
+R0718;doenca;"FTD;AD;VaD";FTD,AD,VaD;H1
+R0723;doenca;"AD;MCI";AD,MCI;H1
+R0726;matriz;"plasma;outra";plasma,outra;H1
+R0727;doenca;"AD;VaD;FTD";AD,VaD,FTD;H1
+R0729;doenca;"AD;outra";AD,outra;H1
+R0731;doenca;"AD;MCI";AD,MCI;H1
+R0734;doenca;"AD;MCI";AD,MCI;H1
+R0735;doenca;"AD;MCI";AD,MCI;H1
+R0737;doenca;"AD;MCI";AD,MCI;H1
+R0737;matriz;"LCR;soro";LCR,soro;H1
+R0739;doenca;"MCI;AD";MCI,AD;H1
+R0740;doenca;"AD;MCI";AD,MCI;H1
+R0741;doenca;"MCI;AD";MCI,AD;H1
+R0746;doenca;"HD;AD;outra";HD,AD,outra;H1
+R0747;doenca;"FTD;PSP";FTD,PSP;H1
+R0749;doenca;"MCI;AD";MCI,AD;H1
+R0749;matriz;"plasma;tecido cerebral";plasma,tecido cerebral;H1
+R0752;doenca;"HD;AD";HD,AD;H1
+R0753;doenca;"HD;AD";HD,AD;H1
+R0754;doenca;"AD;MCI";AD,MCI;H1
+R0757;doenca;"AD;FTD;PSP";AD,FTD,PSP;H1
+R0758;doenca;"MCI;AD";MCI,AD;H1
+R0758;matriz;"LCR;tecido cerebral";LCR,tecido cerebral;H1
+R0765;doenca;"AD;outra";AD,outra;H1
+R0768;doenca;"AD;FTD";AD,FTD;H1
+R0769;doenca;"AD;MCI";AD,MCI;H1
+R0770;doenca;"MCI;AD";MCI,AD;H1
+R0771;doenca;"HD;AD";HD,AD;H1
+R0157;motivo;E1;DUP;H5
+R0157;observacao;linhagem celular, proximity labeling. Preprint;duplicata de R0023;H5
+R0211;motivo;E3;DUP;H5
+R0211;observacao;"Retina/cerebro post-mortem DA; ML aplicado a Cp/NLRP3/Abeta42 e nao a omica MS; preprint";duplicata de R0077;H5
+R0225;motivo;E2;DUP;H5
+R0225;observacao;Painel NULISA (imunoensaio com sequenciamento) sem MS. ML: XGBoost;duplicata de R0104;H5
+R0270;decisao;INCLUIR;EXCLUIR;H5
+R0270;motivo;;DUP;H5
+R0270;observacao;"Preprint; versao do R0267; MS inferida";duplicata de R0267;H5
+R0272;decisao;DUVIDA;EXCLUIR;H5
+R0272;motivo;;DUP;H5
+R0272;observacao;"Preprint; proteoma CSF ADNI com ML; plataforma nao citada. ML: supervisionado";duplicata de R0163;H5
+R0291;motivo;E2;DUP;H5
+R0291;observacao;"Preprint; imunoensaio";duplicata de R0290;H5
+R0299;decisao;DUVIDA;EXCLUIR;H5
+R0299;motivo;;DUP;H5
+R0299;observacao;"Preprint do R0206; plataforma MS nao citada. ML: deep learning";duplicata de R0206;H5
+R0347;motivo;E3;DUP;H5
+R0347;observacao;preprint (Res Sq), doadores normais, FTD apenas como alelo de risco;duplicata de R0346;H5
+R0416;decisao;INCLUIR;EXCLUIR;H5
+R0416;motivo;;DUP;H5
+R0416;observacao;pre-print bioRxiv do R0415 (duplicata);duplicata de R0415;H5
+R0008;decisao;EXCLUIR;DUVIDA;H3
+R0008;motivo;E2;;H3
+R0008;observacao;"proteomica por painel de afinidade; ML so em NEFL";"E2 inferido da identidade da coorte; ensaio não declarado no resumo: proteomica por painel de afinidade; ML so em NEFL";H3
+R0025;decisao;EXCLUIR;DUVIDA;H3
+R0025;motivo;E2;;H3
+R0025;observacao;"painel de afinidade; sem MS";"E2 inferido da identidade da coorte; ensaio não declarado no resumo: painel de afinidade; sem MS";H3
+R0056;decisao;EXCLUIR;DUVIDA;H3
+R0056;motivo;E2;;H3
+R0056;observacao;"UK Biobank (NMR); sem foco em demencia-alvo; ML em imagem";"E2 inferido da identidade da coorte; ensaio não declarado no resumo: UK Biobank (NMR); sem foco em demencia-alvo; ML em imagem";H3
+R0084;decisao;EXCLUIR;DUVIDA;H3
+R0084;motivo;E2;;H3
+R0084;observacao;"painel de afinidade; sem MS";"E2 inferido da identidade da coorte; ensaio não declarado no resumo: painel de afinidade; sem MS";H3
+R0277;decisao;EXCLUIR;DUVIDA;H3
+R0277;motivo;E2;;H3
+R0277;observacao;"UK Biobank; imunoensaio. ML aplicado";"E2 inferido da identidade da coorte; ensaio não declarado no resumo: UK Biobank; imunoensaio. ML aplicado";H3
+R0278;decisao;EXCLUIR;DUVIDA;H3
+R0278;motivo;E2;;H3
+R0278;observacao;UK Biobank NMR apenas. ML aplicado;"E2 inferido da identidade da coorte; ensaio não declarado no resumo: UK Biobank NMR apenas. ML aplicado";H3
+R0151;decisao;INCLUIR;DUVIDA;H2
+R0151;observacao;validacao ELISA. Assumido MS por ser proteomica nao-direcionada;plataforma não informada: validacao ELISA. Assumido MS por ser proteomica nao-direcionada;H2
+R0196;decisao;INCLUIR;DUVIDA;H2
+R0196;observacao;ML: RF, SVM, Boruta, GB, LR. Plataforma nao informada mas analitos (PC, SM, acilcarnitinas) sugerem MS;plataforma não informada: ML: RF, SVM, Boruta, GB, LR. Plataforma nao informada mas analitos (PC, SM, acilcarnitinas) sugerem MS;H2
+R0197;decisao;INCLUIR;DUVIDA;H2
+R0197;observacao;ML: elastic net e SVM. Analitos >600 sugerem MS;plataforma não informada: ML: elastic net e SVM. Analitos >600 sugerem MS;H2
+R0223;decisao;INCLUIR;DUVIDA;H2
+R0223;observacao;"Proteoma global de cerebro post-mortem CBD/PSP/PiD; MS inferida pois nao explicitada";"plataforma não informada: Proteoma global de cerebro post-mortem CBD/PSP/PiD; MS inferida pois nao explicitada";H2
+R0239;decisao;INCLUIR;DUVIDA;H2
+R0239;observacao;"Proteoma cortex pre-frontal PD/MSA/PSP; MS inferida pois nao explicitada";"plataforma não informada: Proteoma cortex pre-frontal PD/MSA/PSP; MS inferida pois nao explicitada";H2
+R0267;decisao;INCLUIR;DUVIDA;H2
+R0267;observacao;"PSP e DA; proteomica quantitativa de cerebro e cerebrovasculatura; MS inferida";"plataforma não informada: PSP e DA; proteomica quantitativa de cerebro e cerebrovasculatura; MS inferida";H2
+R0288;decisao;INCLUIR;DUVIDA;H2
+R0288;observacao;"Cerebro HD post-mortem; lipidomica (MS inferida) com snRNA-seq";"plataforma não informada: Cerebro HD post-mortem; lipidomica (MS inferida) com snRNA-seq";H2
+R0319;decisao;INCLUIR;DUVIDA;H2
+R0319;observacao;plataforma nao citada (658 metabolitos, provavel MS) - conferir no texto completo;plataforma não informada: plataforma nao citada (658 metabolitos, provavel MS) - conferir no texto completo;H2
+R0335;decisao;INCLUIR;DUVIDA;H2
+R0335;observacao;plataforma nao citada (metabolomica global, ~500 metabolitos) - conferir;plataforma não informada: plataforma nao citada (metabolomica global, ~500 metabolitos) - conferir;H2
+R0380;decisao;INCLUIR;DUVIDA;H2
+R0380;observacao;plataforma nao citada - conferir;plataforma não informada: plataforma nao citada - conferir;H2
+R0391;decisao;INCLUIR;DUVIDA;H2
+R0391;observacao;DH juvenil post-mortem, MS implicita - conferir;plataforma não informada: DH juvenil post-mortem, MS implicita - conferir;H2
+R0398;decisao;INCLUIR;DUVIDA;H2
+R0398;observacao;ML: CNN + Random Forest em lipidomica serica ADNI;plataforma não informada: ML: CNN + Random Forest em lipidomica serica ADNI;H2
+R0453;decisao;INCLUIR;DUVIDA;H2
+R0453;observacao;dano cerebral por alcool, lipidomica nao direcionada, MS inferida;plataforma não informada: dano cerebral por alcool, lipidomica nao direcionada, MS inferida;H2
+R0518;decisao;INCLUIR;DUVIDA;H2
+R0518;observacao;FTLD-TDP e ALS, plataforma MS nao citada mas lipidomica, transcriptomica associada;plataforma não informada: FTLD-TDP e ALS, plataforma MS nao citada mas lipidomica, transcriptomica associada;H2
+R0531;decisao;INCLUIR;DUVIDA;H2
+R0531;observacao;ML: random forest, plataforma nao citada;plataforma não informada: ML: random forest, plataforma nao citada;H2
+R0654;decisao;INCLUIR;DUVIDA;H2
+R0654;observacao;metabolomica alvo (acilcarnitinas PC) presumivelmente MS | ML: arvore de decisao;plataforma não informada: metabolomica alvo (acilcarnitinas PC) presumivelmente MS | ML: arvore de decisao;H2
+R0688;decisao;INCLUIR;DUVIDA;H2
+R0688;observacao;ML: random forest;plataforma não informada: ML: random forest;H2

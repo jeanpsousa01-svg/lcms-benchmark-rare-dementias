@@ -1,0 +1,554 @@
+﻿id;campo;antes;depois;regra
+R0622;n_casos;AD=48,VaD=40,outra=34;AD=48,VaD=74;R21f
+R0622;limitacoes;Controls were younger blood donors (age-adjusted), cross-sectional single-centre, only five metabolites, no validation cohort, VaD vs AD discrimination moderate.;Controls were younger blood donors (age-adjusted), cross-sectional single-centre, only five metabolites, no validation cohort, VaD vs AD discrimination moderate. VaD inclui demencia mista AD+VaD (codificada como VaD, R21f);R21f
+R0622;doenca;AD,VaD,outra;AD,VaD;R21f
+R0164;n_casos;PSP=10,outra=5;PSP=10,FTD=5;R21f
+R0164;doenca;PSP,outra;PSP,FTD;R21f
+R0007;modelo_ML;outro supervisionado (conformal prediction sobre PLS-DA);nenhum;R21d
+R0007;estatistica;regressao linear ajustada por idade e sexo, ANOVA FDR, PCA, PLS-DA, Pearson;regressao linear ajustada por idade e sexo, ANOVA FDR, PCA, PLS-DA, Pearson, conformal prediction;R21d
+R0206;modelo_ML;NN/DL;nao supervisionado: nao especificado;R21d
+R0206;elegivel_texto_completo;SIM;NAO;R21d
+R0206;motivo_exclusao_tc;;E3;R21d
+R0206;doenca;AD,MCI;;R21d
+R0206;comparadores;MCI e AD inicial (MMSE>=21) da coorte ROSMAP, sem controles separados;;R21d
+R0206;n_casos;nao informado;;R21d
+R0206;n_controles;nao informado;;R21d
+R0206;pais_coorte;Estados Unidos;;R21d
+R0206;matriz;tecido cerebral;;R21d
+R0206;omica;proteomica;;R21d
+R0206;abordagem;nao-alvo;;R21d
+R0206;preparo_amostra;TMT (dados publicos ROSMAP), cortex pre-frontal dorsolateral;;R21d
+R0206;separacao;RP;;R21d
+R0206;ionizacao;nao informado;;R21d
+R0206;analisador;nao informado;;R21d
+R0206;aquisicao;nao informado;;R21d
+R0206;padroes_internos;nao informado;;R21d
+R0206;qc;correcao_lote;;R21d
+R0206;nivel_identificacao_MSI;NA;;R21d
+R0206;n_features;4787 proteins shared with PPI network;;R21d
+R0206;achados_principais;BIONIC deep-learning integration of ROSMAP TMT proteomics with PPI data indicated that astrocytes and GPNMB-positive microglia moderate the Abeta-tau interaction in MCI and early AD. GFAP and IBA1 levels and GPNMB expression positively contributed to the tau-Abeta interaction in non-dementia cases.;;R21d
+R0206;vias;ER stress response, astrocyte and microglial activation, GPNMB;;R21d
+R0206;estatistica;Pearson correlation BH, Louvain clustering, MINDy mutual information, linear regression, t-test;;R21d
+R0206;modelo_ML;nao supervisionado: nao especificado;;R21d
+R0206;validacao;externa;;R21d
+R0206;desempenho;NA;;R21d
+R0206;interpretacao_biologica;GPNMB-positive microglia are a novel therapeutic target moderating Abeta-tau interaction in early AD.;;R21d
+R0206;limitacoes;Reuse of public data, no diagnostic model or performance, unsupervised network embedding (not a classifier), n per group not stated in text, AD and MCI only.;;R21d
+R0206;QUADOMICS_itens;nao,NA,sim,sim,nao,incerto,incerto,sim,sim,NA,incerto,sim,nao,NA,NA,incerto,sim;;R21d
+R0206;QUADOMICS_aplicaveis;13;;R21d
+R0206;QUADOMICS_score;46;;R21d
+R0757;elegivel_texto_completo;SIM;NAO;R21e
+R0757;motivo_exclusao_tc;;E3;R21e
+R0757;doenca;AD,FTD,PSP;;R21e
+R0757;comparadores;neurologically intact controls, specificity cohort with PSP, LBD, FTLD, mixed AD/VaD (n=41) assessed by immunoblot;;R21e
+R0757;n_casos;AD=15;;R21e
+R0757;n_controles;5;;R21e
+R0757;pais_coorte;Espanha;;R21e
+R0757;matriz;tecido cerebral;;R21e
+R0757;omica;proteomica;;R21e
+R0757;abordagem;nao-alvo;;R21e
+R0757;preparo_amostra;urea/thiourea lysis, 8 pools of 2-3 samples, trypsin digestion, iTRAQ labelling, high-pH RP fractionation;;R21e
+R0757;separacao;RP;;R21e
+R0757;ionizacao;nao informado;;R21e
+R0757;analisador;QTOF;;R21e
+R0757;aquisicao;DDA;;R21e
+R0757;padroes_internos;nao informado;;R21e
+R0757;qc;nao informado;;R21e
+R0757;nivel_identificacao_MSI;NA;;R21e
+R0757;n_features;4531 proteins (231 dif.);;R21e
+R0757;achados_principais;AD olfactory bulb proteome changed by stage: hnRNP down early, collagen VI up and 14-3-3 down intermediate, mitochondrial complexes and L1CAM/NCAM1 altered late. VILIP1, RUFY3, CPNE6 also changed in LBD, FTLD, mixed dementia, DPP6 only in AD, none in PSP.;;R21e
+R0757;vias;splicing (hnRNP), neurotransmitter cycling, mitochondrial dysfunction, neuron-neuron adhesion, insulin signalling, axon guidance;;R21e
+R0757;estatistica;ProteinPilot ratios with 1.3-fold cutoff and 1% FDR, DAVID, PANTHER, Reactome, STRING, immunoblotting, immunohistochemistry;;R21e
+R0757;modelo_ML;nenhum;;R21e
+R0757;validacao;externa (n=41, immunoblot of selected proteins, not MS);;R21e
+R0757;desempenho;NA;;R21e
+R0757;interpretacao_biologica;Progressive olfactory proteome modulation in AD with partly shared and partly distinct targets across tauopathies and synucleinopathies;;R21e
+R0757;limitacoes;MS discovery done only in AD vs controls with pooled samples (8 pools, 15 AD, 5 controls), PSP and FTLD analysed only by immunoblot of selected proteins, small groups, heterogeneity within Braak stages, MS data not shown for target diseases.;;R21e
+R0757;QUADOMICS_itens;nao,NA,sim,sim,incerto,incerto,incerto,sim,sim,NA,sim,sim,nao,NA,NA,incerto,incerto;;R21e
+R0757;QUADOMICS_aplicaveis;13;;R21e
+R0757;QUADOMICS_score;46;;R21e
+R0342;desempenho;AUC=0.831 [PLOD3 VaD vs AD+CTL, descoberta];AUC=0.831 [PLOD3 VaD vs AD+CTL / descoberta];R21g
+R0471;desempenho;Accuracy=0.89 [MCI vs sem MCI, descoberta (MRS+covariaveis)];Accuracy=0.89 [MCI vs sem MCI / descoberta (MRS+covariaveis)];R21g
+R0014;desempenho;AUC=0.763 [PSCI vs PSCN, holdout combined model] Se=0.947 Sp=0.556, AUC=0.623 [PSCI vs PSCN, holdout lipid model], AUC=0.805 [PSCI vs PSCN, bootstrap optimism-corrected combined model];AUC=0.763 [PSCI vs PSCN / holdout combined model] Se=0.947 Sp=0.556, AUC=0.623 [PSCI vs PSCN / holdout lipid model], AUC=0.805 [PSCI vs PSCN / bootstrap optimism-corrected combined model];R21g
+R0112;desempenho;AUC=0.84 [MCI vs CTL, CV RF 6 metabolites], AUC=0.79 [CTL vs SCI vs MCI multiclass, CV], AUC=0.75 [CTL vs SCI, CV];AUC=0.84 [MCI vs CTL / CV RF 6 metabolites], AUC=0.79 [CTL vs SCI vs MCI multiclass / CV], AUC=0.75 [CTL vs SCI / CV];R21g
+R0185;desempenho;AUC=0.851-0.893 [subtype 1 progression 1-5 y, nao informado], AUC=0.878-0.927 [subtype 2 progression 1-5 y, nao informado];AUC=0.851-0.893 [subtype 1 progression 1-5 y / nao informado], AUC=0.878-0.927 [subtype 2 progression 1-5 y / nao informado];R21g
+R0340;desempenho;AUC=0.9575 [AD vs CN, holdout], AUC=0.7333 [MCI vs CN, holdout];AUC=0.9575 [AD vs CN / holdout], AUC=0.7333 [MCI vs CN / holdout];R21g
+R0384;desempenho;AUC=0.8824 [AD vs CN, holdout], AUC=0.8143 [MCI vs CN, holdout], AUC=0.9989 [AD vs CN, training];AUC=0.8824 [AD vs CN / holdout], AUC=0.8143 [MCI vs CN / holdout], AUC=0.9989 [AD vs CN / training];R21g
+R0445;desempenho;AUC=1.00 [MCI or AD vs CN, descoberta proteomic model with age sex APOE], AUC=0.95 [MCI or AD vs CN, descoberta metabolomic model];AUC=1.00 [MCI or AD vs CN / descoberta proteomic model with age sex APOE], AUC=0.95 [MCI or AD vs CN / descoberta metabolomic model];R21g
+R0539;desempenho;AUC=0.97 [AD vs HOC, externa base plus 7 metabolites], AUC=0.93 [MCI vs HOC, externa base plus 7 metabolites];AUC=0.97 [AD vs HOC / externa base plus 7 metabolites], AUC=0.93 [MCI vs HOC / externa base plus 7 metabolites];R21g
+R0622;desempenho;AUC=0.94 [dementia vs controls, descoberta] Se=0.88 Sp=0.96;AUC=0.94 [dementia vs controls / descoberta] Se=0.88 Sp=0.96;R21g
+R0173;desempenho;AUC=0.925 [sym-GRN vs CTL, descoberta GM3(d18:1_16:0)], AUC=0.848 [sym-GRN vs CTL, descoberta GlcSph], AUC=0.814 [all GRN vs CTL, descoberta];AUC=0.925 [sym-GRN vs CTL / descoberta GM3(d18:1_16:0)], AUC=0.848 [sym-GRN vs CTL / descoberta GlcSph], AUC=0.814 [all GRN vs CTL / descoberta];R21g
+R0244;desempenho;AUC=0.7546 [AD vs VaD non-DM, descoberta cystine], AUC=0.7476 [AD vs CTL, descoberta creatine+spermidine], AUC=0.7154 [AD vs CTL, descoberta creatine];AUC=0.7546 [AD vs VaD non-DM / descoberta cystine], AUC=0.7476 [AD vs CTL / descoberta creatine+spermidine], AUC=0.7154 [AD vs CTL / descoberta creatine];R21g
+R0380;desempenho;AUC=0.84 [HD vs CTL, CV frontal lobe glmnet], AUC=0.82 [HD vs CTL, CV striatum glmnet];AUC=0.84 [HD vs CTL / CV frontal lobe glmnet], AUC=0.82 [HD vs CTL / CV striatum glmnet];R21g
+R0531;desempenho;Acc=80.3% [P-MCI vs S-MCI, CV RF], Acc=79.8% [P-MCI vs AD, CV], AUC=0.96 [P-MCI vs S-MCI, descoberta];Acc=80.3% [P-MCI vs S-MCI / CV RF], Acc=79.8% [P-MCI vs AD / CV], AUC=0.96 [P-MCI vs S-MCI / descoberta];R21g
+R0582;desempenho;AUC=0.86 [DS-AD vs CS, CV Monte Carlo], AUC=0.88 [DS-AD vs DS-MCI, CV Monte Carlo];AUC=0.86 [DS-AD vs CS / CV Monte Carlo], AUC=0.88 [DS-AD vs DS-MCI / CV Monte Carlo];R21g
+R0007;desempenho;AUC=0.97 [iNPH vs outros - CV], acuracia=94% iNPH e 97% nao-iNPH [conformal prediction - holdout];AUC=0.97 [iNPH vs outros / CV], acuracia=94% iNPH e 97% nao-iNPH [conformal prediction / holdout];R21g
+R0100;desempenho;AUC=0.90 [AD vs DLB e FTD - painel de proteinas validadas];AUC=0.90 [AD vs DLB e FTD / painel de proteinas validadas];R21g
+R0125;desempenho;AUC=0.804 [AD+MCI vs HC+VCI+SCD - descoberta], AUC=0.848 [AD vs HC - descoberta], AUC=0.844 [AD+MCI vs HC - descoberta];AUC=0.804 [AD+MCI vs HC+VCI+SCD / descoberta], AUC=0.848 [AD vs HC / descoberta], AUC=0.844 [AD+MCI vs HC / descoberta];R21g
+R0178;desempenho;AUC=0.98 [ALS vs controles - externa];AUC=0.98 [ALS vs controles / externa];R21g
+R0187;desempenho;AUC=1 [HD vs controles - analise integrada, nivel nao informado], AUC=0.8632 [HD vs controles - microbiota, nivel nao informado];AUC=1 [HD vs controles / analise integrada / nivel nao informado], AUC=0.8632 [HD vs controles / microbiota / nivel nao informado];R21g
+R0253;desempenho;AUC=0.85 Se=0.83 Sp=0.89 [FTLD-TDP vs nao-TDP - externa], AUC=0.92 Se=0.89 Sp=1.00 [FTLD-TDP vs nao-TDP - descoberta];AUC=0.85 Se=0.83 Sp=0.89 [FTLD-TDP vs nao-TDP / externa], AUC=0.92 Se=0.89 Sp=1.00 [FTLD-TDP vs nao-TDP / descoberta];R21g
+R0281;desempenho;AUC=0.872 [MCI estavel vs conversor - nivel nao informado], balanced accuracy=0.726 [multiclasse metabolitos - externa], balanced accuracy=0.720 [multiclasse proteinas - externa];AUC=0.872 [MCI estavel vs conversor / nivel nao informado], balanced accuracy=0.726 [multiclasse metabolitos / externa], balanced accuracy=0.720 [multiclasse proteinas / externa];R21g
+R0333;desempenho;AUC=0.90 [MCI vs CN - nivel nao informado], accuracy=0.83 [3 estagios de AD - NN, nivel nao informado];AUC=0.90 [MCI vs CN / nivel nao informado], accuracy=0.83 [3 estagios de AD / NN / nivel nao informado];R21g
+R0555;desempenho;AUC=0.99 [AD vs CTL - CV], AUC=0.88 Se=0.78 Sp=0.83 [cMCI vs sMCI - holdout];AUC=0.99 [AD vs CTL / CV], AUC=0.88 Se=0.78 Sp=0.83 [cMCI vs sMCI / holdout];R21g
+R0593;desempenho;AUC=0.786 [bvFTD vs controles - descoberta];AUC=0.786 [bvFTD vs controles / descoberta];R21g
+R0685;desempenho;acuracia=83.33% Se=0.8667 Sp=0.80 [AD vs CN cerebro ITG - SVM - nivel nao informado], acuracia=70.00% Se=0.667 Sp=0.733 [AD vs CN cerebro ITG - RF - nivel nao informado];acuracia=83.33% Se=0.8667 Sp=0.80 [AD vs CN cerebro ITG / SVM / nivel nao informado], acuracia=70.00% Se=0.667 Sp=0.733 [AD vs CN cerebro ITG / RF / nivel nao informado];R21g
+R0028;desempenho;AUC=0.944 [MCI vs CTL, holdout integrado], AUC=0.825 [MCI vs CTL, externa microbioma], AUC=0.861 [MCI vs CTL, metabolitos medio];AUC=0.944 [MCI vs CTL / holdout integrado], AUC=0.825 [MCI vs CTL / externa microbioma], AUC=0.861 [MCI vs CTL / metabolitos medio];R21g
+R0106;desempenho;AUC=0.933 [aMCI vs CN, holdout], AUC=0.992 [aMCI vs CN, treino];AUC=0.933 [aMCI vs CN / holdout], AUC=0.992 [aMCI vs CN / treino];R21g
+R0188;desempenho;AUC=0.856 [MCI vs CTL, holdout], AUC=0.857 [MCI vs CTL, CV];AUC=0.856 [MCI vs CTL / holdout], AUC=0.857 [MCI vs CTL / CV];R21g
+R0334;desempenho;AUC=0.984 [MCI-AD vs CN, holdout LCR], AUC=0.881 [MCI-AD vs CN, holdout soro];AUC=0.984 [MCI-AD vs CN / holdout LCR], AUC=0.881 [MCI-AD vs CN / holdout soro];R21g
+R0619;desempenho;AUC=0.72-0.76 [MCI/AD vs CTL, nao informado] Se=0.75-0.85 Sp=0.69-0.81;AUC=0.72-0.76 [MCI/AD vs CTL / nao informado] Se=0.75-0.85 Sp=0.69-0.81;R21g
+R0140;desempenho;AUC=0.98 [AD vs HC, holdout, multimodal], AUC=0.84 [MCI vs HC, holdout], AUC=0.96 [AD vs HC, holdout, metabolomics only];AUC=0.98 [AD vs HC / holdout / multimodal], AUC=0.84 [MCI vs HC / holdout], AUC=0.96 [AD vs HC / holdout / metabolomics only];R21g
+R0256;desempenho;AUC=0.99 [MCI vs CTL, descoberta, 3 metabolites plus demographics];AUC=0.99 [MCI vs CTL / descoberta / 3 metabolites plus demographics];R21g
+R0508;desempenho;AUC=0.91 [PSP vs CTL, CV], AUC=0.91 [PSP vs PD, CV], AUC=0.89 [PSP vs MSA, CV];AUC=0.91 [PSP vs CTL / CV], AUC=0.91 [PSP vs PD / CV], AUC=0.89 [PSP vs MSA / CV];R21g
+R0656;desempenho;AUC=0.988 [HD vs CTL, striatum, descoberta], AUC=0.962 [HD vs CTL, frontal lobe, descoberta];AUC=0.988 [HD vs CTL / striatum / descoberta], AUC=0.962 [HD vs CTL / frontal lobe / descoberta];R21g
+R0772;desempenho;AUC=0.80 [HD vs NC, CV bootstrap-corrected], AUC=0.77 [PHD vs HD, CV], AUC=0.74 [PHD vs NC, CV];AUC=0.80 [HD vs NC / CV bootstrap-corrected], AUC=0.77 [PHD vs HD / CV], AUC=0.74 [PHD vs NC / CV];R21g
+R0136;desempenho;AUC=0.999 [AD vs CN, descoberta], AUC=0.996 [AD vs MCI, descoberta], AUC=0.940 [MCI vs CN, descoberta];AUC=0.999 [AD vs CN / descoberta], AUC=0.996 [AD vs MCI / descoberta], AUC=0.940 [MCI vs CN / descoberta];R21g
+R0175;desempenho;AUC=0.90 [AD vs CTL, CV] Se=0.87 Sp=0.83, AUC=0.81 [MCI progressor vs stable, CV] Se=0.68 Sp=0.89;AUC=0.90 [AD vs CTL / CV] Se=0.87 Sp=0.83, AUC=0.81 [MCI progressor vs stable / CV] Se=0.68 Sp=0.89;R21g
+R0313;desempenho;AUC=0.84 [HD vs CTL, CV], AUC=0.888 [preHD vs CTL, CV], AUC=0.809 [symHD vs CTL, CV];AUC=0.84 [HD vs CTL / CV], AUC=0.888 [preHD vs CTL / CV], AUC=0.809 [symHD vs CTL / CV];R21g
+R0719;desempenho;AUC=0.935 [HD vs CTL, CV, striatum], AUC=0.916 [HD vs CTL, CV, frontal lobe];AUC=0.935 [HD vs CTL / CV / striatum], AUC=0.916 [HD vs CTL / CV / frontal lobe];R21g
+R0017;desempenho;accuracy=0.92 [VCI vs CTL, validacao nao informada];accuracy=0.92 [VCI vs CTL / validacao nao informada];R21g
+R0057;desempenho;AUC=0.95 Se=0.90 Sp=0.90 [PSP vs CTL, descoberta], AUC=0.85 Se=0.83 Sp=0.73 [PSP vs MSA, descoberta];AUC=0.95 Se=0.90 Sp=0.90 [PSP vs CTL / descoberta], AUC=0.85 Se=0.83 Sp=0.73 [PSP vs MSA / descoberta];R21g
+R0076;desempenho;AUC=0.935 [AD vs NC, holdout (replication)];AUC=0.935 [AD vs NC / holdout (replication)];R21g
+R0164;desempenho;F1=1.0 [glial protein abundance, PiD vs PSP vs CTRL, holdout];F1=1.0 [glial protein abundance / PiD vs PSP vs CTRL / holdout];R21g
+R0324;desempenho;AUC=0.922 [ATP6AP2, PSP vs HC, CV (bootstrap, descoberta)];AUC=0.922 [ATP6AP2 / PSP vs HC / CV (bootstrap, descoberta)];R21g
+R0519;desempenho;AUC=0.848 [A0A5C2GRG5 DVD vs other groups, descoberta], AUC=0.829 Se=1.0 [VNN2, DVD vs other groups, descoberta];AUC=0.848 [A0A5C2GRG5 DVD vs other groups / descoberta], AUC=0.829 Se=1.0 [VNN2 / DVD vs other groups / descoberta];R21g
+R0632;desempenho;AUC=0.918 [PSP vs CTL, descoberta], AUC=0.827 [MSA vs PSP, descoberta];AUC=0.918 [PSP vs CTL / descoberta], AUC=0.827 [MSA vs PSP / descoberta];R21g
+O007;desempenho;AUC=0.886 [AD vs CTL / conjunto confirmatorio, desempenho aparente];AUC=0.886 [AD vs CTL / conjunto confirmatorio / desempenho aparente];R21g
+R0239;modelo_ML;;nao informado;vocab
+R0239;validacao;;nao informado;vocab
+R0239;desempenho;;nao informado;vocab
+R0335;modelo_ML;;nao informado;vocab
+R0335;validacao;;nao informado;vocab
+R0335;desempenho;;nao informado;vocab
+R0173;n_casos;FTD=80;FTD=55,FTD-pre=25;R23
+R0637;n_casos;FTD=28;FTD=9,FTD-pre=19;R23
+R0389;n_casos;FTD=18;FTD=11,FTD-pre=7;R23
+R0219;n_casos;FTD=24,outra=77;FTD=24,outra=29,FTD-pre=48;R23
+R0101;n_casos;HD=93;HD-pre=93;R23
+R0151;n_casos;HD=36;HD=18,HD-pre=18;R23
+R0313;n_casos;HD=33;HD=24,HD-pre=9;R23
+R0335;n_casos;HD=48;HD=32,HD-pre=16;R23
+R0457;n_casos;HD=16;HD=11,HD-pre=5;R23
+R0480;n_casos;HD=41;HD=20,HD-pre=21;R23
+R0502;n_casos;HD=25;HD=12,HD-pre=13;R23
+R0728;n_casos;HD=97;HD=68,HD-pre=29;R23
+R0161;n_casos;FTD=55;FTD=55,FTD-pre=107;R23
+R0630;n_casos;HD pre-manifesto=11,HD manifesto=52,outra=60 (PD);HD=52,HD-pre=11,outra=60 (PD);R23
+R0726;n_casos;HD=15;HD=15,HD-pre=9;R23
+R0743;n_casos;HD=94;HD=55,HD-pre=39;R23
+R0772;n_casos;HD=154;HD=102,HD-pre=52;R23
+R0173;doenca;FTD,PPA,CBD/CBS;FTD;R24
+R0173;comparadores;age-matched controls, asymptomatic GRN carriers;"age-matched controls (non-carriers), asymptomatic GRN carriers (FTD-pre); PPA e CBD/CBS apenas subfenotipos clinicos dos casos FTD";R24
+R0173;pais_coorte;nao informado;Estados Unidos;fix
+R0718;doenca;FTD,AD,VaD,outra;FTD;R24
+R0007;n_casos;outra=120,AD=72,MCI=48,FTD=8,ADMCI=24;outra=120,AD=72,MCI=72,FTD=8;R24
+R0669;n_casos;FTD=8,ALS=9;FTD=8,outra=9;R24
+R0691;n_casos;ALS=19,FTD+ALS/FTD=22;outra=19,FTD=22;R24
+R0691;limitacoes;Modest post-mortem sample sizes, four outlier cases removed, label-free DDA with missing values for low-abundance proteins, some cases overlap a previous study, frontal cortex only, no independent validation cohort.;Modest post-mortem sample sizes, four outlier cases removed, label-free DDA with missing values for low-abundance proteins, some cases overlap a previous study, frontal cortex only, no independent validation cohort. FTD=22 agrupa FTD e ALS/FTD (n por grupo nao informado no texto);R24
+R0414;n_casos;VaD=50 (VCIS=30,VCINS=20);VaD=50 (30 VCIS e 20 VCINS);R24
+R0042;n_casos;MCI=341 (108 ADNI1 + 233 ADNI-GO/2)  progressao=76 eventos;MCI=341 (108 ADNI1 + 233 ADNI-GO/2);R24
+R0042;limitacoes;Only 26 development events  held-out evaluation internal-temporal within ADNI, not external  syndromal endpoint not AD-specific  cohort composition differed  candidate PC aa C42:1 derived from earlier screen.;Only 26 development events  held-out evaluation internal-temporal within ADNI, not external  syndromal endpoint not AD-specific  cohort composition differed  candidate PC aa C42:1 derived from earlier screen. 76 eventos de progressao diagnostica ate o mes 36;R24
+R0100;n_casos;nao informado;nao informado (descoberta 110 no total, replicacoes 112 e 78);R24
+R0253;n_casos;nao informado;nao informado (descoberta 26 casos no total, verificacao 51 casos);R24
+R0033;doenca;VaD,AD;VaD,AD,outra;R24
+R0033;n_casos;VaD=36;VaD=36,outra=28;R24
+R0014;comparadores;post-stroke cognitively normal (T-MoCA>=19 at 3 months), PSCI defined by T-MoCA<19;"post-stroke cognitively normal (T-MoCA>=19 at 3 months), PSCI defined by T-MoCA<19; VaD = comprometimento cognitivo pos-AVC (PSCI)";R25
+R0555;pais_coorte;nao informado;Europa;fix
+R0575;desempenho;accuracy>0.80 [VaD vs CTL / holdout 30%];AUC=0.91 Se=0.82 Sp=0.85 [VaD vs CTL / holdout 30%] (RF ChE+Cer), AUC=0.91 Se=0.85 Sp=0.87 [VaD vs CTL / holdout 30%] (glmnet);fix
+R0557;achados_principais;Serum lipidomics (LC-MS) in bvFTD vs controls showed decreased cardiolipin (-19%) and acylcarnitines (-29%, 8 of 12 species) and increased lysophosphatidylcholine (+32%) and platelet-activating factor (+147%) and acrolein (+67%), O-acyl-omega-hydroxy fatty acid decreased (-52%). Triglyceride increased (+28%).;"Serum lipidomics (LC-MS) in bvFTD vs controls showed decreased cardiolipin (-19%) and acylcarnitines (-29%, 8 of 12 species) and increased lysophosphatidylcholine (+32%) and platelet-activating factor (+147%) and acrolein (+67%), O-acyl-omega-hydroxy fatty acid decreased (-52%). Triglyceride increased (TG +28%, LC-MS with LipidSearch; confirmed by TLC).";fix
+R0164;comparadores;controls, Pick disease (outra, 3R tauopathy);controls, Pick disease (FTD, tauopatia 3R);fix
+R0033;desempenho;AUC=0.849-0.897 [CSVD vs HC e CSVD-CI vs CSVD-NC / painel de proteinas EV / nivel de validacao nao especificado no resumo];AUC=0.849-0.897 [CSVD vs HC / CSVD-CI vs CSVD-NC / painel de proteinas EV];fix
+R0040;n_controles;AD whole proteome=187  LBD=55;AD-coorte:187,LBD-coorte:55;fix
+R0028;modelo_ML;outro supervisionado (ANN), outro supervisionado (GLM), SVM, outro supervisionado (naive Bayes), RF;NN/DL,SVM,outro supervisionado (naive Bayes),RF;R26
+R0076;modelo_ML;outro supervisionado (logistic regression with forward feature selection);outro supervisionado (regressao logistica regularizada, grid search, 6 classificadores comparados);R26
+R0076;validacao;CV 10-fold, holdout (replication cohort n=208);CV 10-fold, externa (replication cohort n=208);R26
+R0099;modelo_ML;outro supervisionado (classificacao exploratoria de features, metodo nao especificado);nao informado (ML declarado);R26
+R0052;modelo_ML;outro supervisionado (classificadores, algoritmo nao informado no texto);nao informado (ML declarado);R26
+R0076;desempenho;AUC=0.935 [AD vs NC / holdout (replication)];AUC=0.935 [AD vs NC / externa (replication n=208)];fix2
+R0007;validacao;CV 10x5-fold, holdout (n=81);CV 10x5-fold (50 conjuntos de teste PLS-DA);R27
+R0288;validacao;CV 5-fold (tuning sPLS-DA);NA;R27
+R0510;doenca;AD,VaD;VaD;R24
+R0510;comparadores;controles neurologicamente intactos / demencia mista (AD + vascular) / AD (serico por ELISA e proteoma de bulbo olfatorio previo);"controles neurologicamente intactos / demencia mista (AD + vascular) / AD (serico por ELISA e proteoma de bulbo olfatorio previo); AD apenas por ELISA serico (nao MS), fora de doenca";R24
+R0042;doenca;AD,MCI;MCI;R24
+R0042;comparadores;cognitivamente normais e MCI no landmark  desfecho progressao diagnostica ate mes 36;"cognitivamente normais e MCI no landmark  desfecho progressao diagnostica ate mes 36; AD = desfecho de progressao (conversao), nao grupo";R24
+R0415;doenca;FTD,AD,MCI;FTD;R28
+R0415;comparadores;portadores sintomaticos de mutacao GRN vs nao portadores assintomaticos, EMIF-AD: controles, SCI, MCI, AD (Abeta+/-);"portadores sintomaticos de mutacao GRN vs nao portadores assintomaticos, EMIF-AD: controles, SCI, MCI, AD (Abeta+/-); AD/MCI/SCI so em dados proteomicos publicos EMIF-AD MBD (n=478; plataforma nao declarada como MS no texto): fora de doenca";R28
+R0429;doenca;FTD,PPA;PPA;R28
+R0429;n_casos;FTD=15;PPA=15;R28
+R0429;comparadores;non-demented controls, comparison with 8 published FTLD-TDP and AD proteomic datasets;"non-demented controls, comparison with 8 published FTLD-TDP and AD proteomic datasets; demencia semantica (svPPA), espectro FTLD-TDP tipo C";R28
+R0033;comparadores;controles saudaveis / CSVD sem comprometimento cognitivo (CSVD-NC, n=28 descoberta) / AD-CI pTau217+ so na validacao;"controles saudaveis / CSVD sem comprometimento cognitivo (CSVD-NC, n=28 descoberta) / AD-CI pTau217+ so na validacao; AD-CI so na coorte de validacao por PRM (MS): mantido em doenca";R28
+R0125;comparadores;controles saudaveis (HC), SCD, VCI, outras condicoes cognitivas;"controles saudaveis (HC), SCD, VCI, outras condicoes cognitivas; outra = 26 'outras condicoes cognitivas' na mesma coorte de descoberta LC-MS/GC-MS: mantido";R28
+R0199;comparadores;controles cognitivamente normais / MCI / FTD, PD e ALS (coorte multi-doenca);"controles cognitivamente normais / MCI / FTD, PD e ALS (coorte multi-doenca); ALS/PD na coorte multi-doenca de LCR por TMT-MS (Johnson 2020): mantido em doenca";R28
+R0265;comparadores;controles neuropatologicos, AD, CBD, PSP, FTD-tau, CTE estagios I-IV, substancia cinzenta vs branca;"controles neuropatologicos, AD, CBD, PSP, FTD-tau, CTE estagios I-IV, substancia cinzenta vs branca; CTE no mesmo experimento TMT-MS: mantido em doenca";R28
+R0685;comparadores;cerebro: AD vs controles vs AD assintomatico (ASYMAD, outra), sangue: convertedores vs nao convertedores (BLSA), CN/MCI/AD (ADNI);"cerebro: AD vs controles vs AD assintomatico (ASYMAD, outra), sangue: convertedores vs nao convertedores (BLSA), CN/MCI/AD (ADNI); MCI (ADNI, n=767) so na replicacao sanguinea por metabolomica quantitativa por MS: mantido";R28
+R0685;validacao;externa (n=767 ADNI, associacoes dos 26 metabolitos);"holdout (SVM e RF, desempenho em dados de teste; divisao nao detalhada no texto), externa (replicacao de associacoes de 26 metabolitos em ADNI n=767)";R27
+R0688;validacao;externa (n=27 / amostras independentes do estudo previo de painel / RF sem validacao);"externa (n=27, amostra independente validou o modelo SVM de metabolitos; RF multimodal sem validacao)";R27
+R0334;n_casos;LCR:MCI=30,soro:MCI=31;nao informado (descoberta: 98 participantes pareados LCR+soro, n por grupo na Tabela S1, nao disponivel no texto);R33
+R0334;n_controles;LCR:CN=73,soro:CN=66;nao informado (descoberta: 98 participantes pareados no total, ver n_casos);R33
+R0142;matriz;plasma;plasma,soro;R33
+R0288;separacao;HILIC,RP;outra,RP;R33
+R0173;achados_principais;Plasma from GRN/C9orf72/MAPT carriers showed increase of GM3(d18:1_16:0) GlcSph(d18:1) Cer(d18:1_23:0) and polyunsaturated TGs and reduction of SM(38:0) PE(18:0_20:4) vs controls. GlcSph rose specifically in GRN and lipids correlated with CDR+NACC FTLD-SB severity.;Plasma from GRN/C9orf72/MAPT carriers showed increase of GM3(d18:1_16:0), GlcSph(d18:1), Cer(d18:1_23:0) and polyunsaturated TGs and reduction of SM(38:0) and PE species with PUFA: results report PE(18:0_20:4) reduced across genetic variants (also PE(16:0_22:5) and PE(18:0_18:2)) while the abstract cites PE(18:0_24:0). GlcSph rose specifically in GRN and lipids correlated with CDR+NACC FTLD-SB severity.;R33
+R0173;comparadores;"age-matched controls (non-carriers), asymptomatic GRN carriers (FTD-pre); PPA e CBD/CBS apenas subfenotipos clinicos dos casos FTD";age-matched controls (non-carriers), asymptomatic GRN carriers (FTD-pre), symptomatic carriers had mixed clinical phenotypes (bvFTD, PPA, other phenotypes, CBS only as 5 of 25 sym-GRN in Table 1), not separate groups;R33
+R0414;aquisicao;full-scan;DIA;R33
+R0414;preparo_amostra;precipitacao com acetonitrila contendo padrao interno;precipitacao com acetonitrila contendo padrao interno, plasma EDTA em jejum;R33
+R0033;validacao;externa (n=214 PRM / HC=55 CSVD-NC=45 CSVD-CI=76 AD-CI=38);externa (replicacao PRM de proteinas individuais, n=214: HC=55 CSVD-NC=45 CSVD-CI=76 AD-CI=38);R33
+R0033;desempenho;AUC=0.849-0.897 [CSVD vs HC / CSVD-CI vs CSVD-NC / painel de proteinas EV];AUC=0.849-0.897 [CSVD com ou sem CI vs HC / descoberta / combinacoes de proteinas EV];R33
+R0188;desempenho;AUC=0.856 [MCI vs CTL / holdout], AUC=0.857 [MCI vs CTL / CV];AUC=0.493 [MCI vs CTL / transferencia entre coortes (treino em uma coorte e teste na outra)], AUC=0.856 [MCI vs CTL / holdout], AUC=0.866 [MCI vs CTL / CV 2-fold coorte treino];R33
+R0142;validacao;CV 5-fold,externa (n=3495);CV 5-fold,holdout (conjunto teste),externa (n=3495);R33
+R0142;desempenho;C-index=0.75 [incident dementia vs CN / externa ASPREE], AUC=0.70 [MCI vs AD converters / CV];C-index=0.75 [incident dementia vs CN / externa ASPREE], AUC=0.70 [MCI vs AD converters / holdout (conjunto teste)];R33
+R0100;validacao;externa (n=112 e n=78);externa (2 coortes de replicacao: n=112 e n=78, proteinas AD/DLB/FTD validadas na replicacao 1, MCI Abeta+ e AD tambem na replicacao 2);R33
+R0397;n_features;1801 proteins (293 dif. FTLD-tau vs NHC);1801 proteins (293 dif. FTLD-tau vs NHC a FDR 0.05, 65 dif. FTLD-TDP vs NHC a FDR 0.2);R33
+R0397;achados_principais;Middle frontal gyrus proteome was most altered in FTLD-tau (293 dif. proteins vs controls 60 percent reducao) and less in FTLD-TDP (65). WGCNA showed 13 of 17 modules dysregulated in FTLD-tau implicating CDK5 and PTBP1 subnetworks and astrocyte/endothelial changes.;Middle frontal gyrus proteome was most altered in FTLD-tau (293 dif. proteins vs controls at FDR 0.05, 60 percent reducao) and less in FTLD-TDP (65 dif. proteins at FDR 0.2). WGCNA showed 13 of 17 modules dysregulated in FTLD-tau implicating CDK5 and PTBP1 subnetworks and astrocyte/endothelial changes.;R33
+R0101;n_features;descoberta: 9678 peptideos/1196 proteinas  MRM: 307 peptideos/146 proteinas (24 associadas ao CAP);descoberta: 9678 peptideos/1196 proteinas, MRM: 307 peptideos/146 proteinas (24 associadas ao CAP nos resultados, resumo cita 25);R33
+R0101;achados_principais;In prodromal HD CSF, about 24 proteins correlated with CAP score and UHDRS measures  CH3L1 (YKL-40) increased while proenkephalin (PENK) and prodynorphin (PDYN) decreased with progression. CH3L1 and PENK differed from age-matched controls.;In prodromal HD CSF, 24 proteins (results text, abstract says 25) correlated with CAP score and UHDRS measures: CH3L1 (YKL-40) increased while proenkephalin (PENK) and prodynorphin (PDYN) decreased with progression. CH3L1 and PENK differed from age-matched controls.;R33
+R0502;achados_principais;In CSF, ManHD vs preHD showed 10 downregulated and 43 upregulated proteins after age adjustment, proenkephalin (PENK) and transthyretin were reduced and correlated with symptom severity (cUHDRS), while complement C7 and clusterin were increased. Lower PENK in ManHD was replicated by absolute quantitation in a separate cohort (median 2.75 vs 9.38 nmol/mL, P=0.004).;In CSF, ManHD vs preHD showed 10 downregulated and 43 upregulated proteins after age adjustment, proenkephalin (PENK) and transthyretin were reduced and correlated with symptom severity (cUHDRS), while complement C7 and clusterin were increased. Lower PENK in ManHD was replicated by absolute quantitation with a heavy-peptide spike in a separate cohort (P=0.004), absolute PENK concentrations omitted (units reported as nmol/mL could not be verified against the 0.025 nmol/L spike).;R33
+O004;validacao;NA;externa (immunoblot de OXPHOS e PLP1 em subconjunto da coorte, n=8 por grupo, e em coorte independente de 5 casos: 2 FTD-GRN, 3 FTD-MAPT);R27
+O004;limitacoes;Small groups, whole-tissue proteomics confounded by cell-type ratios, grey matter of two cortical regions only, cell-type inference relies on published transcriptomes, AD comparison from earlier in-house dataset, no validation cohort.;Small groups, whole-tissue proteomics confounded by cell-type ratios, grey matter of two cortical regions only, cell-type inference relies on published transcriptomes, AD comparison from earlier in-house dataset, validation only by immunoblot of selected proteins in a subset and a 5-case independent cohort.;R27
+R0397;pais_coorte;Paises Baixos;Países Baixos;R28
+R0637;pais_coorte;Paises Baixos;Países Baixos;R28
+R0100;pais_coorte;Holanda,Italia;Países Baixos,Italia;R28
+R0718;pais_coorte;Holanda;Países Baixos;R28
+R0429;pais_coorte;Holanda;Países Baixos;R28
+R0449;pais_coorte;Reino Unido,Holanda;Reino Unido,Países Baixos;R28
+R0042;pais_coorte;Estados Unidos, Canada;Estados Unidos,Canada;R28
+R0142;pais_coorte;Estados Unidos, Canada, Australia;Estados Unidos,Canada,Australia;R28
+R0199;pais_coorte;Estados Unidos, Alemanha, Suecia, Suica, China;Estados Unidos,Alemanha,Suecia,Suica,China;R28
+R0769;pais_coorte;Estados Unidos, Canada;Estados Unidos,Canada;R28
+O004;pais_coorte;Paises Baixos,Reino Unido;Países Baixos,Reino Unido;R28
+R0510;validacao;nenhuma;NA;R26
+R0342;validacao;nenhuma;NA;R26
+R0383;validacao;nenhuma;NA;R26
+R0480;validacao;nenhuma;NA;R26
+R0534;validacao;nenhuma;NA;R26
+R0391;validacao;nenhuma;NA;R26
+R0622;validacao;nenhuma;NA;R26
+R0173;validacao;nenhuma;NA;R26
+R0222;validacao;nenhuma;NA;R26
+R0244;validacao;nenhuma;NA;R26
+R0302;validacao;nenhuma;NA;R26
+R0550;validacao;nenhuma;NA;R26
+R0649;validacao;nenhuma;NA;R26
+R0673;validacao;nenhuma;NA;R26
+R0684;validacao;nenhuma;NA;R26
+R0557;validacao;nenhuma;NA;R26
+R0669;validacao;nenhuma;NA;R26
+R0691;validacao;nenhuma;NA;R26
+R0117;validacao;nenhuma;NA;R26
+R0527;validacao;nenhuma;NA;R26
+R0711;validacao;nenhuma;NA;R26
+R0728;validacao;nenhuma;NA;R26
+R0766;validacao;nenhuma;NA;R26
+R0656;validacao;nenhuma;NA;R26
+R0743;validacao;nenhuma;NA;R26
+R0414;validacao;nenhuma;NA;R26
+R0057;validacao;nenhuma;NA;R26
+R0519;validacao;nenhuma;NA;R26
+R0632;validacao;nenhuma;NA;R26
+R0471;elegivel_texto_completo;SIM;NAO;R26
+R0471;motivo_exclusao_tc;;E3;R26
+R0471;doenca;MCI;;R26
+R0471;comparadores;participantes sem MCI (coorte populacional hispano-latina);;R26
+R0471;n_casos;MCI=165;;R26
+R0471;n_controles;1286;;R26
+R0471;pais_coorte;Estados Unidos;;R26
+R0471;matriz;soro;;R26
+R0471;omica;metabolomica;;R26
+R0471;abordagem;nao-alvo;;R26
+R0471;preparo_amostra;soro em jejum >=8 h analisado pela plataforma Metabolon HD4;;R26
+R0471;separacao;nao informado;;R26
+R0471;ionizacao;nao informado;;R26
+R0471;analisador;nao informado;;R26
+R0471;aquisicao;nao informado;;R26
+R0471;padroes_internos;nao informado;;R26
+R0471;qc;nao informado;;R26
+R0471;nivel_identificacao_MSI;2,4;;R26
+R0471;n_features;707 metabolites tested (20 associated, 61 in MRS);;R26
+R0471;achados_principais;20 metabolites were associated with prevalent MCI and/or 7-year cognitive change (6 novel: 1-arachidonoyl-GPE, 2-hydroxyoctanoate, 1-palmitoyl-2-arachidonoyl-GPE, tartarate, sulfate, 3-aminoisobutyrate), quinolinate was associated with both outcomes. A LASSO metabolomics risk score of 61 metabolites raised MCI accuracy from 84% to 89%.;;R26
+R0471;vias;lipids, bile acids, nucleotide, cofactors and vitamins (quinolinate), xenobiotics;;R26
+R0471;estatistica;survey-weighted quasi-Poisson regression with FDR, LASSO, ARIC proxy generalization;;R26
+R0471;modelo_ML;LASSO;;R26
+R0471;validacao;nenhuma;;R26
+R0471;desempenho;Accuracy=0.89 [MCI vs sem MCI / descoberta (MRS+covariaveis)];;R26
+R0471;interpretacao_biologica;Blood metabolites may identify US Hispanics/Latinos at risk of MCI;;R26
+R0471;limitacoes;MRS accuracy assessed in same dataset without independent validation, only 1 of 11 associations generalized in ARIC, few MCI cases (165), AD/rare dementia not studied, Hispanic cohort only;;R26
+R0471;QUADOMICS_itens;nao,NA,sim,sim,sim,incerto,nao,sim,sim,sim,incerto,incerto,nao,incerto,NA,incerto,nao;;R26
+R0471;QUADOMICS_aplicaveis;15;;R26
+R0471;QUADOMICS_score;40;;R26
+R0445;elegivel_texto_completo;SIM;NAO;R26
+R0445;motivo_exclusao_tc;;E3;R26
+R0445;doenca;AD,MCI;;R26
+R0445;comparadores;age- and gender-matched cognitively normal controls (NINCDS-ADRDA, NIA-AA criteria);;R26
+R0445;n_casos;AD=20,MCI=20;;R26
+R0445;n_controles;40;;R26
+R0445;pais_coorte;Australia;;R26
+R0445;matriz;plasma;;R26
+R0445;omica;proteomica,metabolomica,lipidomica;;R26
+R0445;abordagem;semi;;R26
+R0445;preparo_amostra;acetone protein precipitation and trypsin digestion (proteomics), solvent extraction with isotope-labelled IS (GC-MS and LC-MS metabolomics/lipidomics);;R26
+R0445;separacao;metabolomica:GC, lipidomica:nao informado, proteomica:RP;;R26
+R0445;ionizacao;metabolomica:EI, lipidomica:nao informado, proteomica:nao informado;;R26
+R0445;analisador;metabolomica:outro, lipidomica:QTOF, proteomica:Orbitrap;;R26
+R0445;aquisicao;proteomica:DDA, metabolomica:MRM, lipidomica:full-scan;;R26
+R0445;padroes_internos;sim (marcados isotopicamente);;R26
+R0445;qc;pool,brancos;;R26
+R0445;nivel_identificacao_MSI;nao informado;;R26
+R0445;n_features;489 metabolites (251 lipids), 317 proteins identified;;R26
+R0445;achados_principais;Plasma skeletal/aortic smooth/cardiac actin rose progressively from CN to MCI to AD and was the top protein marker, alongside serum amyloid A2, MASP1, fibronectin and ECM1. Hypoxanthine (AUC 0.86) and homocitric acid (increase in AD) were metabolite markers, and N-acetylglucosamine-1-phosphate and mannose separated MCI from CN.;;R26
+R0445;vias;arginine, alanine, aspartate, glutamate and pyruvate metabolism, glycerophospholipid metabolism, autophagy, GPI-anchor biosynthesis, purine and pyrimidine metabolism;;R26
+R0445;estatistica;PLS-DA, ROC, GLM, univariate tests, pathway enrichment (MetaboAnalyst, LIPEA, Enrichr);;R26
+R0445;modelo_ML;LASSO;;R26
+R0445;validacao;nenhuma;;R26
+R0445;desempenho;AUC=1.00 [MCI or AD vs CN / descoberta proteomic model with age sex APOE], AUC=0.95 [MCI or AD vs CN / descoberta metabolomic model];;R26
+R0445;interpretacao_biologica;Altered energy, amino acid and phospholipid metabolism and vascular actin signals may accompany MCI and AD progression.;;R26
+R0445;limitacoes;Small groups (20 per patient group), no validation cohort and AUC of 1 suggests overfitting, nominal significance only, actin isoforms not resolved, AD and MCI only.;;R26
+R0445;QUADOMICS_itens;nao,NA,sim,sim,sim,sim,incerto,sim,sim,NA,sim,sim,nao,NA,NA,incerto,nao;;R26
+R0445;QUADOMICS_aplicaveis;13;;R26
+R0445;QUADOMICS_score;62;;R26
+R0496;elegivel_texto_completo;SIM;NAO;R26
+R0496;motivo_exclusao_tc;;E3;R26
+R0496;doenca;AD,MCI;;R26
+R0496;comparadores;controles saudaveis, aMCI, naMCI;;R26
+R0496;n_casos;AD=39,MCI=45;;R26
+R0496;n_controles;23;;R26
+R0496;pais_coorte;China;;R26
+R0496;matriz;soro;;R26
+R0496;omica;lipidomica;;R26
+R0496;abordagem;nao-alvo;;R26
+R0496;preparo_amostra;40 uL soro, precipitacao com isopropanol;;R26
+R0496;separacao;RP;;R26
+R0496;ionizacao;ESI+,ESI-;;R26
+R0496;analisador;QTOF;;R26
+R0496;aquisicao;full-scan;;R26
+R0496;padroes_internos;nao informado;;R26
+R0496;qc;pool;;R26
+R0496;nivel_identificacao_MSI;2;;R26
+R0496;n_features;238 dif. RT-MZ in HC vs aMCI (NEG), 20 identified;;R26
+R0496;achados_principais;Serum 16:3 cholesteryl ester and ganglioside GM3 (d18:1/9Z-18:1) were increased in aMCI vs HC while neuromedin B was decreased. A random forest with these three metabolites plus clinical variables reached accuracy 0.98 for aMCI vs HC (0.91 with clinical variables only).;;R26
+R0496;vias;glycerophospholipid metabolism, sialic acid metabolism, phosphatidylinositol phosphate metabolism, GPI-anchor biosynthesis;;R26
+R0496;estatistica;PCA, PLS-DA, OPLS-DA, t-test, ANOVA, fold change, pathway analysis;;R26
+R0496;modelo_ML;RF;;R26
+R0496;validacao;nenhuma;;R26
+R0496;desempenho;nao informado;;R26
+R0496;interpretacao_biologica;Altered lipid metabolism (cholesteryl ester, gangliosides) appears early in the aMCI stage and may allow early prediction of AD.;;R26
+R0496;limitacoes;Small sample, single centre, age differed between groups, no independent validation reported for random forest, many RT-MZ features unidentified.;;R26
+R0496;QUADOMICS_itens;nao,NA,sim,sim,sim,sim,incerto,sim,sim,NA,sim,sim,nao,NA,NA,incerto,nao;;R26
+R0496;QUADOMICS_aplicaveis;13;;R26
+R0496;QUADOMICS_score;62;;R26
+R0005;papel_doenca;;AD:comparador,PSP:principal,FTD:principal;R25
+R0166;papel_doenca;;AD:comparador,CBD/CBS:principal,PSP:principal,FTD:principal;R25
+R0223;papel_doenca;;CBD/CBS:principal,PSP:principal,FTD:principal;R25
+R0358;papel_doenca;;AD:comparador,VaD:principal;R25
+R0431;papel_doenca;;AD:principal,MCI:principal,VaD:comparador,FTD:comparador;R25
+R0477;papel_doenca;;PSP:principal,outra:comparador;R25
+R0486;papel_doenca;;AD:principal,MCI:principal;R25
+R0510;papel_doenca;;VaD(mista):principal;R25
+R0602;papel_doenca;;HD:principal;R25
+R0658;papel_doenca;;HD:principal;R25
+R0730;papel_doenca;;HD:principal;R25
+R0055;papel_doenca;;PSP:principal,outra:comparador;R25
+R0099;papel_doenca;;PSP:principal,AD:comparador,outra:comparador;R25
+R0342;papel_doenca;;VaD:principal,AD:comparador;R25
+R0383;papel_doenca;;PSP:principal;R25
+R0480;papel_doenca;;HD:principal;R25
+R0534;papel_doenca;;VaD:principal,AD:comparador;R25
+R0014;papel_doenca;;VaD(PSCI):principal;R25
+R0081;papel_doenca;;FTD:principal;R25
+R0112;papel_doenca;;MCI:principal,outra:comparador;R25
+R0185;papel_doenca;;MCI:principal,AD:principal;R25
+R0239;papel_doenca;;PSP:principal,outra:comparador;R25
+R0335;papel_doenca;;HD:principal;R25
+R0340;papel_doenca;;AD:principal,MCI:principal;R25
+R0384;papel_doenca;;AD:principal,MCI:principal;R25
+R0389;papel_doenca;;FTD:principal;R25
+R0391;papel_doenca;;HD:principal;R25
+R0539;papel_doenca;;AD:principal,MCI:principal;R25
+R0622;papel_doenca;;AD:principal,VaD(mista):principal;R25
+R0726;papel_doenca;;HD:principal;R25
+R0173;papel_doenca;;FTD:principal;R25
+R0222;papel_doenca;;HD:principal;R25
+R0244;papel_doenca;;AD:principal,VaD:principal;R25
+R0302;papel_doenca;;VaD:principal;R25
+R0380;papel_doenca;;HD:principal;R25
+R0397;papel_doenca;;FTD:principal;R25
+R0531;papel_doenca;;MCI:principal,AD:principal;R25
+R0550;papel_doenca;;outra:principal,FTD:comparador,PSP:comparador,CBD/CBS:comparador;R25
+R0582;papel_doenca;;AD:principal,MCI:principal;R25
+R0637;papel_doenca;;FTD:principal;R25
+R0649;papel_doenca;;FTD:principal;R25
+R0673;papel_doenca;;FTD:principal,AD:comparador;R25
+R0684;papel_doenca;;AD:principal,FTD:principal;R25
+R0007;papel_doenca;;outra:principal,AD:comparador,MCI:comparador,FTD:comparador;R25
+R0100;papel_doenca;;AD:principal,MCI:principal,FTD:comparador,outra:comparador;R25
+R0125;papel_doenca;;AD:principal,MCI:principal,VaD:comparador,outra:comparador;R25
+R0178;papel_doenca;;outra:principal,AD:comparador,FTD:comparador;R25
+R0187;papel_doenca;;HD:principal;R25
+R0253;papel_doenca;;FTD:principal,AD:comparador;R25
+R0281;papel_doenca;;AD:principal,MCI:principal;R25
+R0333;papel_doenca;;AD:principal,MCI:principal;R25
+R0415;papel_doenca;;FTD:principal;R25
+R0465;papel_doenca;;FTD:principal;R25
+R0555;papel_doenca;;AD:principal,MCI:principal;R25
+R0593;papel_doenca;;FTD:principal,AD:comparador;R25
+R0685;papel_doenca;;AD:principal,MCI:principal,outra:comparador;R25
+R0028;papel_doenca;;MCI:principal;R25
+R0106;papel_doenca;;MCI:principal;R25
+R0133;papel_doenca;;PSP:principal;R25
+R0188;papel_doenca;;MCI:principal;R25
+R0265;papel_doenca;;AD:comparador,FTD:principal,CBD/CBS:principal,PSP:principal,outra:comparador;R25
+R0334;papel_doenca;;AD:principal,MCI:principal,HD:comparador,FTD:comparador,outra:comparador;R25
+R0360;papel_doenca;;AD:comparador,VaD:principal,FTD:principal;R25
+R0421;papel_doenca;;FTD:principal;R25
+R0557;papel_doenca;;FTD:principal;R25
+R0619;papel_doenca;;AD:principal,MCI:principal;R25
+R0669;papel_doenca;;FTD:principal,outra:principal;R25
+R0691;papel_doenca;;FTD:principal,outra:principal;R25
+R0701;papel_doenca;;PSP:principal,CBD/CBS:principal,outra:comparador;R25
+R0718;papel_doenca;;FTD:principal;R25
+R0033;papel_doenca;;VaD(CSVD-CI):principal,AD:comparador,outra:comparador;R25
+R0060;papel_doenca;;CBD/CBS:principal,PSP:principal,AD:comparador;R25
+R0117;papel_doenca;;HD:principal,AD:comparador,outra:comparador;R25
+R0267;papel_doenca;;AD:principal,PSP:principal;R25
+R0388;papel_doenca;;VaD:principal;R25
+R0427;papel_doenca;;AD:principal,MCI:principal,FTD:comparador,VaD:comparador;R25
+R0527;papel_doenca;;FTD:principal;R25
+R0688;papel_doenca;;AD:principal,MCI:principal;R25
+R0711;papel_doenca;;HD:principal,outra:comparador;R25
+R0728;papel_doenca;;HD:principal;R25
+R0766;papel_doenca;;HD:principal;R25
+R0037;papel_doenca;;PSP:principal,outra:comparador;R25
+R0140;papel_doenca;;AD:principal,MCI:principal;R25
+R0161;papel_doenca;;FTD:principal;R25
+R0196;papel_doenca;;AD:principal,MCI:principal;R25
+R0197;papel_doenca;;MCI:principal,AD:principal;R25
+R0256;papel_doenca;;MCI:principal;R25
+R0285;papel_doenca;;AD:principal,MCI:principal;R25
+R0429;papel_doenca;;PPA(svPPA):principal;R25
+R0448;papel_doenca;;VaD:principal;R25
+R0449;papel_doenca;;VaD(SVD):principal;R25
+R0508;papel_doenca;;PSP:principal,outra:comparador;R25
+R0573;papel_doenca;;CBD/CBS:principal,AD:comparador;R25
+R0656;papel_doenca;;HD:principal;R25
+R0743;papel_doenca;;HD:principal;R25
+R0772;papel_doenca;;HD:principal;R25
+R0040;papel_doenca;;AD:principal,outra:comparador,FTD:comparador,PSP:comparador,VaD:comparador;R25
+R0042;papel_doenca;;MCI:principal;R25
+R0101;papel_doenca;;HD:principal;R25
+R0142;papel_doenca;;AD:principal,MCI:principal;R25
+R0199;papel_doenca;;AD:principal,MCI:principal,FTD:comparador,outra:comparador;R25
+R0288;papel_doenca;;HD:principal;R25
+R0414;papel_doenca;;VaD(VCI):principal;R25
+R0433;papel_doenca;;AD:principal,outra:comparador;R25
+R0453;papel_doenca;;ARD:principal;R25
+R0561;papel_doenca;;AD:principal,MCI:principal;R25
+R0575;papel_doenca;;VaD:principal;R25
+R0630;papel_doenca;;HD:principal,outra:comparador;R25
+R0642;papel_doenca;;AD:principal,MCI:principal,FTD:comparador;R25
+R0654;papel_doenca;;AD:principal,MCI:principal;R25
+R0769;papel_doenca;;AD:principal,MCI:principal;R25
+R0052;papel_doenca;;AD:comparador,FTD:principal,CBD/CBS:principal,PSP:principal,outra:comparador;R25
+R0136;papel_doenca;;AD:principal,MCI:principal;R25
+R0143;papel_doenca;;HD:principal;R25
+R0175;papel_doenca;;AD:principal,MCI:principal;R25
+R0313;papel_doenca;;HD:principal;R25
+R0451;papel_doenca;;PSP:principal,outra:comparador;R25
+R0518;papel_doenca;;FTD:principal,outra:comparador;R25
+R0631;papel_doenca;;AD:principal,MCI:principal;R25
+R0719;papel_doenca;;HD:principal;R25
+R0085;papel_doenca;;AD:principal,MCI:principal;R25
+R0090;papel_doenca;;VaD:principal;R25
+R0151;papel_doenca;;HD:principal;R25
+R0379;papel_doenca;;MCI:principal,AD:principal;R25
+R0436;papel_doenca;;PSP:principal,AD:comparador,outra:comparador;R25
+R0457;papel_doenca;;HD:principal;R25
+R0506;papel_doenca;;MCI:principal,AD:principal;R25
+R0540;papel_doenca;;outra:principal,FTD:comparador;R25
+R0543;papel_doenca;;HD:principal;R25
+R0655;papel_doenca;;outra:principal,PSP:comparador,AD:comparador;R25
+R0017;papel_doenca;;VaD:principal;R25
+R0057;papel_doenca;;PSP:principal,outra:comparador;R25
+R0076;papel_doenca;;AD:principal,MCI:principal;R25
+R0164;papel_doenca;;PSP:principal,FTD:principal;R25
+R0219;papel_doenca;;FTD:principal,outra:comparador;R25
+R0319;papel_doenca;;AD:principal,PSP:principal;R25
+R0324;papel_doenca;;PSP:principal,outra:comparador;R25
+R0502;papel_doenca;;HD:principal;R25
+R0519;papel_doenca;;VaD:principal;R25
+R0595;papel_doenca;;FTD:principal;R25
+R0632;papel_doenca;;PSP:principal,outra:comparador;R25
+R0724;papel_doenca;;HD:principal;R25
+O001;papel_doenca;;FTD:principal,PPA:principal,PSP:principal,CBD/CBS:principal;R25
+O002;papel_doenca;;AD:principal,VaD:comparador,FTD:comparador,outra:comparador;R25
+O003;papel_doenca;;HD:principal;R25
+O004;papel_doenca;;FTD:principal;R25
+O005;papel_doenca;;PSP:principal,CBD/CBS:principal,AD:comparador,outra:comparador;R25
+O006;papel_doenca;;FTD:principal;R25
+O007;papel_doenca;;AD:principal,MCI:principal;R25
+R0340;coorte_compartilhada;;urina-CJFH-2022;R33
+R0384;coorte_compartilhada;;urina-CJFH-2022;R33
+R0285;coorte_compartilhada;;ADNI;R33
+R0042;coorte_compartilhada;;ADNI;R33
+R0136;coorte_compartilhada;;urina-CJFH-2022;R33
+R0358;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0486;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0658;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0730;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0048;elegivel_texto_completo;NAO;PENDENTE;R21a
+R0048;motivo_exclusao_tc;sem MS confirmado;;R21a
+R0055;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0084;elegivel_texto_completo;NAO;PENDENTE;R21a
+R0084;motivo_exclusao_tc;sem MS confirmado;;R21a
+R0277;elegivel_texto_completo;NAO;PENDENTE;R21a
+R0277;motivo_exclusao_tc;sem MS confirmado;;R21a
+R0081;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0185;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0391;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0726;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0287;elegivel_texto_completo;NAO;PENDENTE;R21a
+R0287;motivo_exclusao_tc;sem MS confirmado;;R21a
+R0302;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0649;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0187;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0281;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0333;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0694;elegivel_texto_completo;NAO;PENDENTE;R21a
+R0694;motivo_exclusao_tc;E3;;R21a
+R0172;elegivel_texto_completo;NAO;PENDENTE;R21a
+R0172;motivo_exclusao_tc;sem MS confirmado;;R21a
+R0360;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0619;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0701;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0768;elegivel_texto_completo;NAO;PENDENTE;R21a
+R0768;motivo_exclusao_tc;E3;;R21a
+R0056;elegivel_texto_completo;NAO;PENDENTE;R21a
+R0056;motivo_exclusao_tc;E2;;R21a
+R0485;elegivel_texto_completo;NAO;PENDENTE;R21a
+R0485;motivo_exclusao_tc;sem MS confirmado;;R21a
+R0628;elegivel_texto_completo;NAO;PENDENTE;R21a
+R0628;motivo_exclusao_tc;E3;;R21a
+R0766;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0161;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0197;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0656;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0743;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0303;elegivel_texto_completo;NAO;PENDENTE;R21a
+R0303;motivo_exclusao_tc;E3;;R21a
+R0453;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0630;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0631;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0689;elegivel_texto_completo;NAO;PENDENTE;R21a
+R0689;motivo_exclusao_tc;sem MS confirmado;;R21a
+R0719;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0731;elegivel_texto_completo;NAO;PENDENTE;R21a
+R0731;motivo_exclusao_tc;sem MS confirmado;;R21a
+R0090;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0261;elegivel_texto_completo;NAO;PENDENTE;R21a
+R0261;motivo_exclusao_tc;sem MS confirmado;;R21a
+R0379;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0543;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0017;elegivel_texto_completo;SIM;PENDENTE;R21a
+R0311;elegivel_texto_completo;NAO;PENDENTE;R21a
+R0311;motivo_exclusao_tc;E4;;R21a
+R0404;elegivel_texto_completo;NAO;PENDENTE;R21a
+R0404;motivo_exclusao_tc;E1;;R21a
+R0724;elegivel_texto_completo;SIM;PENDENTE;R21a

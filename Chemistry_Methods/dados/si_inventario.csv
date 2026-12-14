@@ -1,0 +1,163 @@
+﻿id;fonte;href;url;legenda
+O001;biblioteca;;;SI a verificar manualmente (DOI 10.1007/s00415-020-09824-1)
+O002;biblioteca;;;SI a verificar manualmente (DOI 10.1016/j.freeradbiomed.2018.12.020)
+O005;biblioteca;;;SI a verificar manualmente (DOI 10.1021/acschemneuro.3c00611)
+O006;biblioteca;;;SI a verificar manualmente (DOI 10.1007/s00415-025-13268-w)
+O007;biblioteca;;;SI a verificar manualmente (DOI 10.3233/JAD-170035)
+R0007;PMC;12987_2026_771_MOESM1_ESM.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12930833/bin/12987_2026_771_MOESM1_ESM.pdf;Supplementary Material 1
+R0014;PMC;Table_1.DOCX;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13461449/bin/Table_1.DOCX;
+R0014;PMC;Table_2.DOCX;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13461449/bin/Table_2.DOCX;
+R0014;PMC;https://www.frontiersin.org/articles/10.3389/fneur.2026.1882198/full#supplementary-material;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13461449/bin/https://www.frontiersin.org/articles/10.3389/fneur.2026.1882198/full#supplementary-material;https://www.frontiersin.org/articles/10.3389/fneur.2026.1882198/full#supplementary-material
+R0033;PMC;13195_2026_2078_MOESM1_ESM.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13343569/bin/13195_2026_2078_MOESM1_ESM.pdf;Supplementary Material 1.
+R0033;PMC;13195_2026_2078_MOESM2_ESM.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13343569/bin/13195_2026_2078_MOESM2_ESM.pdf;Supplementary Material 2.
+R0037;PMC;216_2026_6669_MOESM1_ESM.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13585783/bin/216_2026_6669_MOESM1_ESM.docx;Supplementary file1 (DOCX 225 KB1.39 MB)
+R0042;PMC;Supplementary_file_1.zip;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13670211/bin/Supplementary_file_1.zip;
+R0042;PMC;Supplementary_file_2.DOCX;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13670211/bin/Supplementary_file_2.DOCX;
+R0042;PMC;https://www.frontiersin.org/articles/10.3389/fnagi.2026.1942662/full#supplementary-material;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13670211/bin/https://www.frontiersin.org/articles/10.3389/fnagi.2026.1942662/full#supplementary-material;https://www.frontiersin.org/articles/10.3389/fnagi.2026.1942662/full#supplementary-material
+R0042;PMC;https://adni.loni.usc.edu/wp-content/uploads/how_to_apply/ADNI_Acknowledgement_List.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13670211/bin/https://adni.loni.usc.edu/wp-content/uploads/how_to_apply/ADNI_Acknowledgement_List.pdf;https://adni.loni.usc.edu/wp-content/uploads/how_to_apply/ADNI_Acknowledgement_List.pdf
+R0057;PMC;ijms-27-03270-s001.zip;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13073110/bin/ijms-27-03270-s001.zip;
+R0076;PMC;41398_2026_3933_MOESM1_ESM.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13039321/bin/41398_2026_3933_MOESM1_ESM.docx;Supplementary Methods and Figures
+R0076;PMC;41398_2026_3933_MOESM2_ESM.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13039321/bin/41398_2026_3933_MOESM2_ESM.xlsx;Supplementary Tables
+R0076;PMC;41398_2026_3933_MOESM3_ESM.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13039321/bin/41398_2026_3933_MOESM3_ESM.docx;Supplementary
+R0100;PMC;DAD2-18-e70278-s003.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13071172/bin/DAD2-18-e70278-s003.pdf;Supporting Information
+R0100;PMC;DAD2-18-e70278-s002.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13071172/bin/DAD2-18-e70278-s002.docx;Supporting Information
+R0100;PMC;DAD2-18-e70278-s001.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13071172/bin/DAD2-18-e70278-s001.xlsx;Supporting Information
+R0101;PMC;ACN3-13-911-s001.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13161869/bin/ACN3-13-911-s001.xlsx;Table S1: acn370272‐sup‐0001‐TableS1.xlsx.
+R0101;PMC;https://neurology.wisc.edu/wp-content/uploads/2023/05/PREDICT-HD_2020_Acknowledgments.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13161869/bin/https://neurology.wisc.edu/wp-content/uploads/2023/05/PREDICT-HD_2020_Acknowledgments.pdf;https://neurology.wisc.edu/wp‐content/uploads/2023/05/PREDICT‐HD_2020_Acknowledgments.pdf
+R0106;PMC;pr6c00231_si_001.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13459555/bin/pr6c00231_si_001.pdf;
+R0106;PMC;https://pubs.acs.org/doi/suppl/10.1021/acs.jproteome.6c00231/suppl_file/pr6c00231_si_001.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13459555/bin/https://pubs.acs.org/doi/suppl/10.1021/acs.jproteome.6c00231/suppl_file/pr6c00231_si_001.pdf;Supporting Methods
+R0112;PMC;KGMI_A_2649487_SM3838.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13034628/bin/KGMI_A_2649487_SM3838.docx;Supplementary_Connell et al_Risk Factors ms_rev3.docxSupplementary_Connell et al_Risk Factors ms_rev3.docx
+R0112;PMC;KGMI_A_2649487_SM3837.xls;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13034628/bin/KGMI_A_2649487_SM3837.xls;Supplementary materialSupplementary Table S4
+R0112;PMC;https://doi.org/10.1080/19490976.2026.2649487;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13034628/bin/https://doi.org/10.1080/19490976.2026.2649487;https://doi.org/10.1080/19490976.2026.2649487
+R0125;PMC;metabolites-16-00377-s001.zip;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13302915/bin/metabolites-16-00377-s001.zip;
+R0140;PMC;ALZ-21-e70182-s003.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12086656/bin/ALZ-21-e70182-s003.xlsx;Supporting Information
+R0140;PMC;ALZ-21-e70182-s002.pptx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12086656/bin/ALZ-21-e70182-s002.pptx;Supporting Information
+R0140;PMC;ALZ-21-e70182-s001.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12086656/bin/ALZ-21-e70182-s001.pdf;Supporting Information
+R0142;PMC;mmc1.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12269576/bin/mmc1.docx;Supplementary Figures
+R0142;PMC;mmc2.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12269576/bin/mmc2.xlsx;Supplementary Tables
+R0142;PMC;http://adni.loni.usc.edu/wp-content/uploads/how_to_apply/ADNI_Acknowledgement_List.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12269576/bin/http://adni.loni.usc.edu/wp-content/uploads/how_to_apply/ADNI_Acknowledgement_List.pdf;http://adni.loni.usc.edu/wp-content/uploads/how_to_apply/ADNI_Acknowledgement_List.pdf
+R0151;biblioteca;;;SI a verificar manualmente (DOI 10.3390/cells14151195)
+R0173;PMC;ALZ-21-e70631-s005.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12417310/bin/ALZ-21-e70631-s005.pdf;Supporting Information
+R0173;PMC;ALZ-21-e70631-s004.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12417310/bin/ALZ-21-e70631-s004.pdf;Supporting Information
+R0173;PMC;ALZ-21-e70631-s002.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12417310/bin/ALZ-21-e70631-s002.xlsx;Supporting Information
+R0173;PMC;ALZ-21-e70631-s003.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12417310/bin/ALZ-21-e70631-s003.xlsx;Supporting Information
+R0173;PMC;ALZ-21-e70631-s001.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12417310/bin/ALZ-21-e70631-s001.pdf;Supporting Information
+R0175;PMC;ijms-27-00015-s001.zip;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12786224/bin/ijms-27-00015-s001.zip;
+R0178;PMC;44321_2025_272_MOESM1_ESM.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12340150/bin/44321_2025_272_MOESM1_ESM.xlsx;Table EV1
+R0178;PMC;44321_2025_272_MOESM2_ESM.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12340150/bin/44321_2025_272_MOESM2_ESM.pdf;Appendix
+R0178;PMC;44321_2025_272_MOESM3_ESM.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12340150/bin/44321_2025_272_MOESM3_ESM.pdf;Peer Review File
+R0178;PMC;44321_2025_272_MOESM4_ESM.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12340150/bin/44321_2025_272_MOESM4_ESM.xlsx;Dataset EV1
+R0178;PMC;44321_2025_272_MOESM5_ESM.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12340150/bin/44321_2025_272_MOESM5_ESM.xlsx;Dataset EV2
+R0178;PMC;44321_2025_272_MOESM6_ESM.zip;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12340150/bin/44321_2025_272_MOESM6_ESM.zip;Source data Fig. 1
+R0178;PMC;44321_2025_272_MOESM7_ESM.zip;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12340150/bin/44321_2025_272_MOESM7_ESM.zip;Source data Fig. 3
+R0178;PMC;44321_2025_272_MOESM8_ESM.zip;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12340150/bin/44321_2025_272_MOESM8_ESM.zip;Figures 4 and 5 Source Data
+R0178;PMC;44321_2025_272_MOESM9_ESM.zip;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12340150/bin/44321_2025_272_MOESM9_ESM.zip;Source data Fig. 6
+R0178;PMC;44321_2025_272_MOESM10_ESM.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12340150/bin/44321_2025_272_MOESM10_ESM.pdf;Expanded View Figures
+R0188;PMC;11306_2025_2372_MOESM1_ESM.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12619728/bin/11306_2025_2372_MOESM1_ESM.xlsx;Supplementary Material 1
+R0188;PMC;11306_2025_2372_MOESM2_ESM.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12619728/bin/11306_2025_2372_MOESM2_ESM.docx;Supplementary Material 2
+R0188;PMC;11306_2025_2372_MOESM3_ESM.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12619728/bin/11306_2025_2372_MOESM3_ESM.xlsx;Supplementary Material 3
+R0188;PMC;11306_2025_2372_MOESM4_ESM.pptx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12619728/bin/11306_2025_2372_MOESM4_ESM.pptx;Supplementary Material 4
+R0196;PMC;mmc1.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12664555/bin/mmc1.pdf;Multimedia component 1
+R0199;PMC;13195_2025_1789_MOESM1_ESM.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12232211/bin/13195_2025_1789_MOESM1_ESM.docx;Supplementary Material 1
+R0199;PMC;13195_2025_1789_MOESM2_ESM.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12232211/bin/13195_2025_1789_MOESM2_ESM.xlsx;Supplementary Material 2
+R0219;PMC;ANA-97-449-s001.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11831881/bin/ANA-97-449-s001.docx;Table S1. Participant demographics by pairwise contrast. Figure S1. Quality control of proteomics dataset. Figure S2. Analysis of pre‐selected target proteins in disease groups compared to age‐matched controls. Figure S3. NFL and UCHL1 in cohort groups. Figure S4. NFL and UCHL1 associations with age after exclusion of outlying sample. Figure S5. Unbiased CSF proteomic analysis in disease groups compared to age‐matched controls. Figure S6. Unbiased CSF proteomic analysis in disease groups compared to age‐matched controls without normalisation of proteomic data. Figure S7. Unbiased CSF proteomic analysis in asymptomatic C9orf72 HRE carriers without normalisation of proteomic data.
+R0244;PMC;726_2024_3442_MOESM1_ESM.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11742867/bin/726_2024_3442_MOESM1_ESM.docx;Supplementary Material 1
+R0244;PMC;726_2024_3442_MOESM2_ESM.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11742867/bin/726_2024_3442_MOESM2_ESM.docx;Supplementary Material 2
+R0244;PMC;726_2024_3442_MOESM3_ESM.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11742867/bin/726_2024_3442_MOESM3_ESM.docx;Supplementary Material 3
+R0256;PMC;Table_1.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11688483/bin/Table_1.docx;
+R0256;PMC;https://www.frontiersin.org/articles/10.3389/fnagi.2024.1511437/full#supplementary-material;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11688483/bin/https://www.frontiersin.org/articles/10.3389/fnagi.2024.1511437/full#supplementary-material;https://www.frontiersin.org/articles/10.3389/fnagi.2024.1511437/full#supplementary-material
+R0313;biblioteca;;;SI a verificar manualmente (DOI 10.3390/metabo14070394)
+R0324;PMC;12014_2024_9507_MOESM1_ESM.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11437921/bin/12014_2024_9507_MOESM1_ESM.xlsx;Supplementary Material 1
+R0324;PMC;12014_2024_9507_MOESM2_ESM.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11437921/bin/12014_2024_9507_MOESM2_ESM.xlsx;Supplementary Material 2
+R0324;PMC;12014_2024_9507_MOESM3_ESM.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11437921/bin/12014_2024_9507_MOESM3_ESM.docx;Supplementary Material 3
+R0324;PMC;12014_2024_9507_MOESM4_ESM.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11437921/bin/12014_2024_9507_MOESM4_ESM.xlsx;Supplementary Material 4
+R0324;PMC;https://biosend.org/docs/studies/PDBP/PDBP%20Manual%20of%20Procedures.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11437921/bin/https://biosend.org/docs/studies/PDBP/PDBP%20Manual%20of%20Procedures.pdf;https://biosend.org/docs/studies/PDBP/PDBP%20Manual%20of%20Procedures.pdf
+R0334;PMC;mmc1.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10794110/bin/mmc1.pdf;Document S1. Figures S1–S13
+R0334;PMC;mmc2.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10794110/bin/mmc2.pdf;Table S1. The demographic data of the discovery cohort
+R0334;PMC;mmc3.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10794110/bin/mmc3.xlsx;Table S2. TMT-based proteome analysis reveals dysregulated proteins in early AD and along with the AD disease progression
+R0334;PMC;mmc4.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10794110/bin/mmc4.pdf;Table S3. The demographic data of the validation cohort
+R0334;PMC;mmc5.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10794110/bin/mmc5.xlsx;Table S4. PRM-based targeted proteome analysis verified dysregulated proteins in early AD and along with the AD disease progression
+R0334;PMC;mmc6.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10794110/bin/mmc6.pdf;Table S5. The demographic data of the used subset from the validation cohort
+R0334;PMC;mmc7.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10794110/bin/mmc7.pdf;Document S2. Article plus supplemental information
+R0389;PMC;DAD2-15-e12402-s002.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9936136/bin/DAD2-15-e12402-s002.xlsx;SUPPORTING INFORMATION
+R0389;PMC;DAD2-15-e12402-s001.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9936136/bin/DAD2-15-e12402-s001.xlsx;SUPPORTING INFORMATION
+R0389;PMC;DAD2-15-e12402-s003.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9936136/bin/DAD2-15-e12402-s003.pdf;SUPPORTING INFORMATION
+R0414;PMC;Table1.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10728729/bin/Table1.xlsx;Click here for additional data file.
+R0414;PMC;DataSheet2.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10728729/bin/DataSheet2.docx;Click here for additional data file.
+R0414;PMC;DataSheet1.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10728729/bin/DataSheet1.docx;Click here for additional data file.
+R0415;PMC;13024_2023_657_MOESM1_ESM.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10543321/bin/13024_2023_657_MOESM1_ESM.xlsx;Supplementary Material 1
+R0415;PMC;13024_2023_657_MOESM2_ESM.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10543321/bin/13024_2023_657_MOESM2_ESM.xlsx;Supplementary Material 2
+R0415;PMC;13024_2023_657_MOESM3_ESM.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10543321/bin/13024_2023_657_MOESM3_ESM.xlsx;Supplementary Material 3
+R0415;PMC;13024_2023_657_MOESM4_ESM.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10543321/bin/13024_2023_657_MOESM4_ESM.docx;Supplementary Material 4
+R0415;PMC;13024_2023_657_MOESM5_ESM.jpg;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10543321/bin/13024_2023_657_MOESM5_ESM.jpg;Supplementary Material 5
+R0415;PMC;13024_2023_657_MOESM6_ESM.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10543321/bin/13024_2023_657_MOESM6_ESM.docx;Supplementary Material 6
+R0427;PMC;mmc1.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8743209/bin/mmc1.docx;
+R0427;PMC;mmc2.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8743209/bin/mmc2.docx;
+R0431;PMC;ijms-23-07907-s001.zip;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9318764/bin/ijms-23-07907-s001.zip;Click here for additional data file.
+R0436;PMC;pone.0279315.s001.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9757566/bin/pone.0279315.s001.docx;Plasma other sphingolipids, sphinganines, gangliosides, free fatty acids, acylcarnitnes, lysophospholipids levels in neurodegenerative diseases.Statistical methods: The metabolite level ratio of IPD, DLB, MSA, AD, or PSP to CNs. Statistical significance was examined using one-tailed Welch’s t tests (P < 0.05). Abbreviations: ceramide-1-phosphate (C1P), sphinganine-1-phosphate (SG1P), lysophosphatidic acid (LPA), lysophosphatidylcholine (LPC), lysophosphatidylethanolamine (LPE), lysophosphatidylglycerol (LPG), lysophosphatidylinositol (LPI), lysophosphatidylserine (LPS).(DOCX)
+R0436;PMC;pone.0279315.s002.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9757566/bin/pone.0279315.s002.docx;Plasma platelet-activating factor, acylethanolamine, thyroid hormone, cholic acids, steroids levels in neurodegenerative diseases.Statistical methods: The metabolite level ratio of IPD, DLB, MSA, AD, or PSP to CNs. Statistical significance was examined using one-tailed Welch’s t tests (P < 0.05). Abbreviations: platelet-activating factor (PAF).(DOCX)
+R0436;PMC;pone.0279315.s003.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9757566/bin/pone.0279315.s003.docx;Correlation analysis between age and plasma S1P d16:1 levels, plasma S1P d18:1 levels, plasma MonCer d18:1 levels, or plasma LacCer d18:1 levels in DLB and AD.Pearson Correlation Coefficient was used to correlate between age and plasma S1P d16:1 levels, plasma S1P d18:1 levels, plasma MonCer d18:1 levels, or plasma LacCer d18:1 levels (P < 0.05).(DOCX)
+R0436;PMC;pone.0279315.s004.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9757566/bin/pone.0279315.s004.docx;Submitted filename: Response to Reviewers20220918.docx
+R0436;PMC;pone.0279315.s005.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9757566/bin/pone.0279315.s005.docx;Submitted filename: Response to reviewers20221113.docx
+R0436;PMC;pone.0279315.s006.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9757566/bin/pone.0279315.s006.docx;Submitted filename: Response to reviewers20221202.docx
+R0436;PMC;https://journals.plos.org/plosone/s/file?id=wjVg/PLOSOne_formatting_sample_main_body.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9757566/bin/https://journals.plos.org/plosone/s/file?id=wjVg/PLOSOne_formatting_sample_main_body.pdf;https://journals.plos.org/plosone/s/file?id=wjVg/PLOSOne_formatting_sample_main_body.pdf
+R0436;PMC;https://journals.plos.org/plosone/s/file?id=ba62/PLOSOne_formatting_sample_title_authors_affiliations.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9757566/bin/https://journals.plos.org/plosone/s/file?id=ba62/PLOSOne_formatting_sample_title_authors_affiliations.pdf;""" ext-link-type=""uri"" xlink:type=""simple"">https://journals.plos.org/plosone/s/file?id=ba62/PLOSOne_formatting_sample_title_authors_affiliations.pdf"""
+R0449;PMC;awac041_supplementary_data.zip;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9337813/bin/awac041_supplementary_data.zip;Click here for additional data file.
+R0457;PMC;dmm-15-049492-s1.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10655815/bin/dmm-15-049492-s1.pdf;Click here for additional data file.
+R0477;PMC;jpd-12-jpd213031-s001.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9198747/bin/jpd-12-jpd213031-s001.pdf;Supplementary Figure 1
+R0477;PMC;jpd-12-jpd213031-s002.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9198747/bin/jpd-12-jpd213031-s002.xlsx;Supplementary Table 1Univariate analysis of CSF profiling.
+R0477;PMC;jpd-12-jpd213031-s003.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9198747/bin/jpd-12-jpd213031-s003.xlsx;Supplementary Table 2Candidates list for MRM measurement.
+R0477;PMC;jpd-12-jpd213031-s004.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9198747/bin/jpd-12-jpd213031-s004.xlsx;Supplementary Table 3Transitions and collision energies of peptides by MRM.
+R0477;PMC;jpd-12-jpd213031-s005.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9198747/bin/jpd-12-jpd213031-s005.xlsx;Supplementary Table 4Standard curves of 28 peptides with precision and LOD, LLOQ information.
+R0477;PMC;jpd-12-jpd213031-s006.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9198747/bin/jpd-12-jpd213031-s006.xlsx;Supplementary Table 5Univariate analysis of CSF MRM.
+R0477;PMC;jpd-12-jpd213031-s007.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9198747/bin/jpd-12-jpd213031-s007.xlsx;Supplementary Table 6Comparison of female and male MRM univariate analysis.
+R0477;PMC;jpd-12-jpd213031-s008.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9198747/bin/jpd-12-jpd213031-s008.xlsx;Supplementary Table 7Correlation of MRM biomarkers to Aβ, tau, and aSYN
+R0508;PMC;metabolites-11-00860-s001.zip;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8706715/bin/metabolites-11-00860-s001.zip;Click here for additional data file.
+R0531;PMC;ijms-22-10903-s001.zip;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8535253/bin/ijms-22-10903-s001.zip;Click here for additional data file.
+R0539;PMC;DAD2-13-e12167-s001.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8087982/bin/DAD2-13-e12167-s001.docx;Supporting Information
+R0575;biblioteca;;;SI a verificar manualmente (DOI 10.1016/j.csbj.2020.06.001)
+R0582;PMC;DAD2-12-e12028-s001.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7131985/bin/DAD2-12-e12028-s001.docx;Supporting Information
+R0593;biblioteca;;;SI a verificar manualmente (DOI 10.1016/j.jpba.2020.113424)
+R0602;PMC;41598_2020_77526_MOESM1_ESM.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7686309/bin/41598_2020_77526_MOESM1_ESM.docx;Supplementary Information.
+R0622;PMC;41598_2019_50205_MOESM1_ESM.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6760237/bin/41598_2019_50205_MOESM1_ESM.pdf;Supplementary data 1
+R0632;PMC;pone.0223113.s001.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6764690/bin/pone.0223113.s001.docx;"Effects of levodopa on 3-methoxytyrosine levels in MSA and PSP.Abbreviations: MSA: multiple system atrophy, PSP: progressive supranuclear palsy; SEM: standard error of the mean. *p-value obtained by Wilcoxon’s test, comparing each group with controls.(DOCX)"
+R0632;PMC;pone.0223113.s002.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6764690/bin/pone.0223113.s002.docx;Comparison of metabolite levels in this study with those of previous reports.Abbreviations: N.A.: Not applicable.Statistical methods: * The metabolite level ratio of MSA or PSP to controls. **p-value obtained by Wilcoxon’s test, comparing between MSA or PSP and controls.***Data of FA(14:0), (14:1)-1, and (14:1)-2 in this study.**** Data of FA(18:0) in this study. Highlights indicate statistically significant differences in this study.(DOCX)
+R0632;PMC;pone.0223113.s003.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6764690/bin/pone.0223113.s003.xlsx;Supplementary data file.Showing sample list, raw data of detected metabolites, clinical parameters, and results of comparative analysis by Steel-Dwass test.(XLSX)
+R0637;PMC;ACN3-6-698-s001.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6469343/bin/ACN3-6-698-s001.pdf;Figure S1. Protein levels measured by PRM in presymptomatic and symptomatic GRN, C9orf72 and MAPT mutation carriers.
+R0637;PMC;ACN3-6-698-s002.tif;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6469343/bin/ACN3-6-698-s002.tif;Figure S2. Network of enriched Gene Ontology (GO) terms coupled to related proteins.
+R0637;PMC;ACN3-6-698-s003.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6469343/bin/ACN3-6-698-s003.xlsx;Data S1. List of enriched Gene Ontology terms.
+R0637;PMC;ACN3-6-698-s004.doc;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6469343/bin/ACN3-6-698-s004.doc;Data S2. Methods Table S1. Peptide specific settings of the PRM method. Table S2a. PRM settings: Peptide assay characteristics. Table S2b. Peptide quantification information. Table S3a. Differentially abundant proteins (n = 20) in symptomatic GRN mutation carriers versus noncarriers. Table S3b. Differentially abundant proteins (n = 9) in symptomatic versus presymptomatic GRN mutation carriers.
+R0642;PMC;jad-67-jad180855-s001.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6398544/bin/jad-67-jad180855-s001.docx;Supplementary Material
+R0642;PMC;jad-67-jad180855-s002.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6398544/bin/jad-67-jad180855-s002.xlsx;Supplementary Table 1
+R0642;PMC;jad-67-jad180855-s003.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6398544/bin/jad-67-jad180855-s003.xlsx;Supplementary Table 2
+R0642;PMC;jad-67-jad180855-s004.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6398544/bin/jad-67-jad180855-s004.xlsx;Supplementary Table 3
+R0642;PMC;jad-67-jad180855-s005.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6398544/bin/jad-67-jad180855-s005.xlsx;Supplementary Table 4
+R0654;PMC;ACN3-6-537-s001.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6414491/bin/ACN3-6-537-s001.docx;Data S1: The details and related reference of clinical evaluation, neuropsychological assessment and [18F] AV‐45 PET imaging are descripted in supplemental materials. Table S1. Cohort demographics and metabolome characteristics Table S2. Characteristic of training and validation groups.
+R0655;PMC;ANA-86-251-s001.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6772170/bin/ANA-86-251-s001.docx;Supporting Table S1
+R0673;biblioteca;;;SI a verificar manualmente (DOI 10.3389/fneur.2018.00104)
+R0684;PMC;mmc1.xml;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6221294/bin/mmc1.xml;Data Profile
+R0684;PMC;mmc2.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6221294/bin/mmc2.docx;Supplementary data
+R0684;PMC;mmc3.xlsx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6221294/bin/mmc3.xlsx;CSF Multiplex Assay Data
+R0685;PMC;pmed.1002482.s001.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/pmed.1002482.s001.docx;Checklist of items that should be included in reports of observational studies.(DOCX)
+R0685;PMC;pmed.1002482.s002.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/pmed.1002482.s002.docx;Description of methods used to generate cognitive domain-specific composite scores.(DOCX)
+R0685;PMC;pmed.1002482.s003.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/pmed.1002482.s003.docx;ADNI participating institutions/study sites.ADNI, Alzheimer’s Disease Neuroimaging Initiative.(DOCX)
+R0685;PMC;pmed.1002482.s004.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/pmed.1002482.s004.docx;"Full ranking from SVM and RF algorithms from the ITG.ITG, inferior temporal gyrus; RF, random forest; SVM, support vector machine.(DOCX)"
+R0685;PMC;pmed.1002482.s005.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/pmed.1002482.s005.docx;Brain endophenotype associations: Differences by group.(DOCX)
+R0685;PMC;pmed.1002482.s006.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/pmed.1002482.s006.docx;Brain endophenotype associations: Associations with AD pathology.AD, Alzheimer disease.(DOCX)
+R0685;PMC;pmed.1002482.s007.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/pmed.1002482.s007.docx;"Blood endophenotype associations: Risk of progression to incident AD in cognitively normal older individuals (BLSA).AD, Alzheimer disease; BLSA, Baltimore Longitudinal Study of Aging.(DOCX)"
+R0685;PMC;pmed.1002482.s008.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/pmed.1002482.s008.docx;"Sensitivity analyses in subsample matched on storage time.Blood endophenotype associations: risk of progression to incident AD in cognitively normal older individuals (BLSA). AD, Alzheimer disease; BLSA, Baltimore Longitudinal Study of Aging.(DOCX)"
+R0685;PMC;pmed.1002482.s009.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/pmed.1002482.s009.docx;Blood endophenotype associations: Cognitive performance (BLSA).BLSA, Baltimore Longitudinal Study of Aging.(DOCX)
+R0685;PMC;pmed.1002482.s010.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/pmed.1002482.s010.docx;Sensitivity analyses in subsample matched on storage time: Blood endophenotype associations: Cognitive performance (BLSA).BLSA, Baltimore Longitudinal Study of Aging.(DOCX)
+R0685;PMC;pmed.1002482.s011.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/pmed.1002482.s011.docx;"Blood endophenotype associations: AD-like brain atrophy patterns and CSF biomarkers of AD pathology (ADNI).AD, Alzheimer disease; ADNI, Alzheimer’s Disease Neuroimaging Initiative; CSF, cerebrospinal fluid.(DOCX)"
+R0685;PMC;pmed.1002482.s012.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/pmed.1002482.s012.docx;"Blood endophenotype associations: AD-like brain atrophy patterns and CSF biomarkers of AD pathology (ADNI).AD, Alzheimer disease; ADNI, Alzheimer’s Disease Neuroimaging Initiative; CSF, cerebrospinal fluid.(DOCX)"
+R0685;PMC;pmed.1002482.s013.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/pmed.1002482.s013.docx;"Blood endophenotype associations: Risk of progression to incident AD in MCI individuals (ADNI).AD, Alzheimer disease; ADNI, Alzheimer’s Disease Neuroimaging Initiative; MCI, mild cognitive impairment.(DOCX)"
+R0685;PMC;pmed.1002482.s014.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/pmed.1002482.s014.docx;P-values for all brain- and blood-specific AD endophenotypes included in Fig 4.AD, Alzheimer disease.(DOCX)
+R0685;PMC;http://adni.loni.usc.edu/wp-content/uploads/2010/11/BC_Plasma_Proteomics_Data_Primer.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/http://adni.loni.usc.edu/wp-content/uploads/2010/11/BC_Plasma_Proteomics_Data_Primer.pdf;http://adni.loni.usc.edu/wp-content/uploads/2010/11/BC_Plasma_Proteomics_Data_Primer.pdf
+R0685;PMC;http://adni.loni.usc.edu/wp-content/uploads/2012/01/2011Dec28-Biomarkers-Consortium-Data-Primer-FINAL1.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/http://adni.loni.usc.edu/wp-content/uploads/2012/01/2011Dec28-Biomarkers-Consortium-Data-Primer-FINAL1.pdf;http://adni.loni.usc.edu/wp-content/uploads/2012/01/2011Dec28-Biomarkers-Consortium-Data-Primer-FINAL1.pdf
+R0685;PMC;http://adni.loni.usc.edu/wp-content/uploads/how_to_apply/ADNI_Acknowledgment_List.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5784884/bin/http://adni.loni.usc.edu/wp-content/uploads/how_to_apply/ADNI_Acknowledgment_List.pdf;http://adni.loni.usc.edu/wp-content/uploads/how_to_apply/ADNI_Acknowledgment_List.pdf
+R0718;PMC;mmc1.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4879654/bin/mmc1.docx;Supplementary Material
+R0718;PMC;mmc2.pptx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4879654/bin/mmc2.pptx;Figure S1
+R0728;biblioteca;;;SI a verificar manualmente (DOI 10.1007/s11306-016-1084-8)
+R0769;PMC;NIHMS703182-supplement-Supporting_Information.zip;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4739636/bin/NIHMS703182-supplement-Supporting_Information.zip;Supporting Information
+R0769;PMC;http://adni.loni.usc.edu/wp-content/uploads/how_to_apply/ADNI_Acknowledgement_List.pdf;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4739636/bin/http://adni.loni.usc.edu/wp-content/uploads/how_to_apply/ADNI_Acknowledgement_List.pdf;http://adni.loni.usc.edu/wp-content/uploads/how_to_apply/ADNI_Acknowledgement_List.pdf
+R0772;PMC;acn30002-0756-sd1.docx;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4531058/bin/acn30002-0756-sd1.docx;
